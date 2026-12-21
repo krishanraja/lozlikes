@@ -148,9 +148,18 @@ def ideas_md(picked: list[Ranked], ruled_out: list[tuple[Idea, list[str]]], seed
     return "\n".join(lines)
 
 
+def sizes_md(sizes: dict[str, Any] | None) -> list[str]:
+    if not sizes:
+        return []
+    L = ["## Her sizes", "", sizes["summary"], ""]
+    L += [f"- {i['brand']}, {i['item']}: {i['size']}" for i in sizes.get("items", [])]
+    L += ["", f"From {sizes['evidence']}.", ""]
+    return L
+
+
 def brief_md(g: Graph, aff: dict[str, float], traits: list[Trait], picked: list[Ranked],
              ruled_out: list[tuple[Idea, list[str]]], questions: list[str], today: dt.date,
-             ideas: list[Idea] | None = None) -> str:
+             ideas: list[Idea] | None = None, sizes: dict[str, Any] | None = None) -> str:
     """Everything an AI tool needs to suggest good gifts for Loz, in one file, with no code to run."""
     from .ideate import rules as need_rules
 
@@ -167,6 +176,8 @@ def brief_md(g: Graph, aff: dict[str, float], traits: list[Trait], picked: list[
         L.append(f"- **{g.label(t.id)}** ({t.confidence:.0%} sure). {t.statement} For a gift: {'; '.join(t.implies)}."
                  + (f" Avoid: {'; '.join(t.avoid)}." if t.avoid else ""))
     L.append("")
+
+    L += sizes_md(sizes)
 
     L += ["## What she loves, as named", ""]
     loves = [e for e in g.edges if e.src == LOZ and e.rel == "likes" and e.basis in ("observed", "confirmed")]

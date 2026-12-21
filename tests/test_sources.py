@@ -113,6 +113,17 @@ def test_build_writes_the_graph_the_ideas_and_the_history(tmp_path, monkeypatch)
                     "## The current best ideas", "## How to answer"):
         assert section in brief
     assert "Already rejected" in brief and "never search the web for her" in brief
+    assert "## Her sizes" in brief and "UK 8" in brief
     assert "\u2014" not in brief and "\u2013" not in brief
     history = (root / "state" / "history.jsonl").read_text().splitlines()
     assert len(history) == 1, "one row a day, however often it builds"
+
+
+def test_sizes_need_brand_item_and_size(tmp_path):
+    import pytest
+    from lozlikes.points import PointError
+    root = _repo(tmp_path)
+    bad = {"summary": "x", "observed": "2026-12-21", "evidence": "photos", "items": [{"brand": "A", "item": ""}]}
+    (root / "data" / "sizes.json").write_text(json.dumps(bad))
+    with pytest.raises(PointError, match="brand, item and size"):
+        cli.load_sizes(root)

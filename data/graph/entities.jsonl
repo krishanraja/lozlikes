@@ -62,10 +62,28 @@
 {"id": "brand:sambonet", "type": "brand", "label": "Sambonet"}
 {"id": "era:mid-century", "type": "era", "label": "Mid-century"}
 {"id": "object:sommerso-vase", "type": "object", "label": "Murano sommerso glass vase"}
-{"id": "portrait:considered-style", "type": "portrait", "label": "Considered, pared-back style"}
+{"id": "portrait:considered-style", "type": "portrait", "label": "Quality pieces, worn with personality"}
 {"id": "portrait:edge-and-energy", "type": "portrait", "label": "Simplicity with an edge"}
 {"id": "portrait:playful", "type": "portrait", "label": "Playful, and makes others play"}
 {"id": "portrait:host-not-guest", "type": "portrait", "label": "Designs for others, rarely the guest"}
-{"id": "portrait:light-at-home", "type": "portrait", "label": "Things that play with light at home"}
+{"id": "portrait:light-at-home", "type": "portrait", "label": "Things that catch the light"}
 {"id": "portrait:australian-roots", "type": "portrait", "label": "Australian roots"}
 {"id": "portrait:straight-talker", "type": "portrait", "label": "Says it straight"}
+{"id": "brand:bec-and-bridge", "type": "brand", "label": "Bec + Bridge"}
+{"id": "brand:camilla-and-marc", "type": "brand", "label": "Camilla and Marc"}
+{"id": "brand:blanca", "type": "brand", "label": "Blanca"}
+{"id": "material:cashmere", "type": "material", "label": "Cashmere"}
+{"id": "material:satin", "type": "material", "label": "Satin"}
+{"id": "material:seersucker", "type": "material", "label": "Seersucker"}
+{"id": "material:crochet", "type": "material", "label": "Crochet"}
+{"id": "material:lurex", "type": "material", "label": "Lurex thread"}
+{"id": "style:polka-dots", "type": "style", "label": "Polka dots"}
+{"id": "style:pinstripe", "type": "style", "label": "Pinstripes"}
+{"id": "style:geometric-print", "type": "style", "label": "Geometric print"}
+{"id": "style:bold-print", "type": "style", "label": "Bold multicoloured print"}
+{"id": "style:check", "type": "style", "label": "Check"}
+{"id": "style:shimmer", "type": "style", "label": "Shimmer and sheen"}
+{"id": "colour:red", "type": "colour", "label": "Red"}
+{"id": "colour:cream", "type": "colour", "label": "Cream"}
+{"id": "colour:champagne", "type": "colour", "label": "Champagne"}
+{"id": "portrait:print-and-texture", "type": "portrait", "label": "Print, stripe and texture"}

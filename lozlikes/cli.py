@@ -50,6 +50,7 @@ def load_all(root: Path) -> tuple[dict[str, Any], list[points.Point], graph.Grap
     pts = points.load(root / "data" / "points.jsonl", cfg["sources"])
     g = graph.load(root, pts, cfg)
     portrait.load(root, g)  # validated here; build reads it again
+    load_sizes(root)
     ideas = ideate.load_ideas(root, g)
     return cfg, pts, g, ideas
 
@@ -60,6 +61,21 @@ def check(root: Path) -> int:
     print(f"ok: {len(pts)} observations, {len(g.entities)} nodes, {len(g.edges)} links, "
           f"{len(traits)} portrait statements, {len(ideas)} ideas")
     return 0
+
+
+def load_sizes(root: Path) -> dict[str, Any] | None:
+    """Her sizes, read from her labels. Optional; validated when present."""
+    path = root / "data" / "sizes.json"
+    if not path.exists():
+        return None
+    data = json.loads(path.read_text())
+    for key in ("summary", "observed", "evidence", "items"):
+        if not data.get(key):
+            raise points.PointError(f"sizes.json: {key} is missing")
+    for n, item in enumerate(data["items"]):
+        if not all(str(item.get(k, "")).strip() for k in ("brand", "item", "size")):
+            raise points.PointError(f"sizes.json: item {n} needs brand, item and size")
+    return data
 
 
 def _record_history(root: Path, today: dt.date, s: dict[str, Any]) -> list[dict[str, Any]]:
@@ -86,7 +102,7 @@ def build(root: Path) -> int:
     history = _record_history(root, today, render.stats(g))
     (root / "GRAPH.md").write_text(render.graph_md(g, aff, traits, expand, qs, today, history))
     (root / "IDEAS.md").write_text(render.ideas_md(picked, ruled_out, seeds, g, aff, today))
-    (root / "BRIEF.md").write_text(render.brief_md(g, aff, traits, picked, ruled_out, qs, today, ideas))
+    (root / "BRIEF.md").write_text(render.brief_md(g, aff, traits, picked, ruled_out, qs, today, ideas, load_sizes(root)))
     _summary(f"- built: {len(g.entities)} nodes, {len(g.edges)} links, {len(picked)} ideas ranked, "
              f"{len(ruled_out)} ruled out, {len(seeds)} seeds, {len(qs)} questions")
     return 0

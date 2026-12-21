@@ -4,9 +4,33 @@
 
 As of 2026-12-21. Every idea serves something true about who she is (GRAPH.md, Who she is), and passes the critic: no mash-ups, likes kept in their context, her rules kept. Ranked by how close it sits to her in the graph.
 
-## 1. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon
+## 1. Anine Bing's Scott silk-blend shirt in champagne, size S, from Anine Bing at 3 Grosvenor Street, Mayfair
 
-Serves: Things that play with light at home. Size: big. Score 1.25. [Link](https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green)
+Serves: Things that catch the light, Quality pieces, worn with personality. Size: medium. Score 1.60. [Link](https://www.aninebing.com/)
+
+A label she already wears, in the champagne sheen her wardrobe keeps returning to.
+
+About €295 in Europe; check stock and the UK price in store.
+
+Evidence:
+- Anine Bing: She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A)
+- Shimmer and sheen: She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
+- Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
+
+## 2. A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols
+
+Serves: Australian roots, Print, stripe and texture. Size: medium. Score 1.29. [Link](https://www.selfridges.com/GB/en/cat/bec-bridge/)
+
+An Australian label already in her wardrobe, in the kind of pattern she actually wears.
+
+Evidence:
+- Bec + Bridge: She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4
+- Australia: Studied Media and Communications at Swinburne University of Technology in Melbourne. Likely Australian (Loz is the Australian nickname for Lauren). Inferred, not confirmed
+- Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
+
+## 3. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon
+
+Serves: Things that catch the light. Size: big. Score 1.26. [Link](https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green)
 
 A lamp is green glass doing what she loves it for: light passing through colour, at home.
 
@@ -17,61 +41,58 @@ Evidence:
 - Green: She likes coloured glass, green most of all
 - Decor: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
 
-## 2. A St Agni piece in a block colour
+## 4. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up
 
-Serves: Considered, pared-back style. Size: medium. Score 1.19.
+Serves: Simplicity with an edge, Playful, and makes others play. Size: small. Score 1.19.
+
+Evidence:
+- Disco ball: She likes disco balls
+- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+- Playful, interactive: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
+
+## 5. A St Agni piece in a block colour
+
+Serves: Quality pieces, worn with personality. Size: medium. Score 1.05.
 
 Evidence:
 - St Agni: She likes clothes from St Agni, the Australian label
 - Block colours: In clothes she goes for block colours
 - Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 3. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up
+## 6. A well made stainless steel homewares piece: a cutlery set or serving plates
 
-Serves: Simplicity with an edge, Playful, and makes others play. Size: small. Score 1.18.
-
-Evidence:
-- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-- Disco ball: She likes disco balls
-- Playful, interactive: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
-
-## 4. A well made stainless steel homewares piece: a cutlery set or serving plates
-
-Serves: Considered, pared-back style. Size: medium. Score 0.80.
+Serves: Quality pieces, worn with personality. Size: medium. Score 0.76.
 
 Evidence:
 - Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
 - Hosting, bringing people together: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
 - Homewares: Homewares goes with Stainless steel, and She likes stainless steel at home: cutlery, plates and other homewares
 
-## 5. A piece of Catbird jewellery
+## 7. A mid-century Murano sommerso vase with green layered through clear glass
 
-Serves: Considered, pared-back style. Size: medium. Score 0.68.
-
-Evidence:
-- Catbird: She likes jewellery from Catbird, the jeweller
-- Jewellery: Jewellery includes Catbird, and She likes jewellery from Catbird, the jeweller
-
-## 6. A mid-century Murano sommerso vase with green layered through clear glass
-
-Serves: Things that play with light at home. Size: medium. Score 0.67. [Link](https://www.originalmuranoglass.com/sommerso-collections/results,89-168/)
+Serves: Things that catch the light. Size: medium. Score 0.68. [Link](https://www.originalmuranoglass.com/sommerso-collections/results,89-168/)
 
 Evidence:
 - Coloured glass: She likes coloured glass, green most of all
 - Green: She likes coloured glass, green most of all
 - Murano sommerso glass vase: Murano sommerso glass vase has Coloured glass, and She likes coloured glass, green most of all
 
-## 7. A piece from Anine Bing
+## 8. A Catbird Forever bracelet: a fine 14k gold chain welded on at Catbird in New York, booked for when she lands and given in London as a card that says so
 
-Serves: Considered, pared-back style, Simplicity with an edge. Size: medium. Score 0.65. [Link](https://www.aninebing.com/)
+Serves: Quality pieces, worn with personality. Size: medium. Score 0.66. [Link](https://www.catbirdnyc.com/)
+
+Her favourite jeweller, made permanent, and it travels as a card: nothing to pack or break.
+
+From about $98 for the chain. Book the appointment on Catbird's site.
 
 Evidence:
-- Anine Bing: She likes clothes from Anine Bing
-- Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
+- Catbird: She likes jewellery from Catbird, the jeweller
+- New York: Lives in New York City
+- Jewellery: Jewellery includes Catbird, and She likes jewellery from Catbird, the jeweller
 
-## 8. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them
+## 9. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them
 
-Serves: Playful, and makes others play. Size: small. Score 0.57. [Link](https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us)
+Serves: Playful, and makes others play. Size: small. Score 0.56. [Link](https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us)
 
 A small, unpretentious joy chosen exactly right, with a wink in how she finds it.
 
@@ -81,7 +102,7 @@ Evidence:
 - Kinder chocolate: She likes Kinder chocolate
 - Food: Food includes Kinder chocolate, and She likes Kinder chocolate
 
-## 9. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan
+## 10. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan
 
 Serves: Designs for others, rarely the guest. Size: medium. Score 0.56.
 
@@ -90,27 +111,18 @@ Evidence:
 - Being seen and cared for: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
 - Experiences: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / Skills she lists: experiential marketing, experience design, guest experience, brand development
 
-## 10. A disco ball for the home
+## 11. A disco ball for the home
 
-Serves: Playful, and makes others play, Things that play with light at home. Size: small. Score 0.42.
+Serves: Playful, and makes others play, Things that catch the light. Size: small. Score 0.42.
 
 Evidence:
 - Disco ball: She likes disco balls
 - Playful, interactive: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
 - Decor: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
 
-## 11. Georg Jensen's Arne Jacobsen cutlery in matte stainless steel, the pared-back mid-century Danish design
-
-Serves: Considered, pared-back style. Size: medium. Score 0.38. [Link](https://www.georgjensen.com/en-us/dining-and-bar/cutlery/arne-jacobsen-5-pcs.-set-%28012-017-021-022-031%29/3355555.html)
-
-Evidence:
-- Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
-- Georg Jensen: Georg Jensen has Stainless steel, and She likes stainless steel at home: cutlery, plates and other homewares
-- Minimal, pared back: Minimal, pared back is a quality of Anine Bing, and She likes clothes from Anine Bing
-
 ## 12. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
 
-Serves: Simplicity with an edge. Size: small. Score 0.37.
+Serves: Simplicity with an edge. Size: small. Score 0.41.
 
 Evidence:
 - Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
@@ -121,16 +133,16 @@ Evidence:
 
 Directions no idea serves yet. They become ideas only when Krish asks (docs/ideate.md).
 
+- Serve: Print, stripe and texture: A piece with a confident print, stripe or texture from a label she wears
 - Serve: Says it straight: A card or note that says the true thing plainly, no gushing
+- Serve: Australian roots: A piece from an Australian label she already wears
+- Serve: Australian roots: A taste of home, if Krish confirms she is Australian
+- Serve: Things that catch the light: A piece with sheen or shimmer: satin, silk, lurex or a crystal detail
+- Serve: Things that catch the light: One beautiful object for home that works with light: glass, mirror or a lamp
 - Lookalike: Mejuri: like Catbird
-- Serve: Australian roots: Something from home, if Krish confirms she is Australian
-- Serve: Designs for others, rarely the guest: An experience where every detail is handled for her and she only has to turn up
-- Serve: Designs for others, rarely the guest: Being looked after with the same care she gives others
 - Serve: Simplicity with an edge: A night that turns up: music, light, somewhere to dance or listen
 - Serve: Simplicity with an edge: Music with a pulse, given as an evening rather than an object
-- Serve: Considered, pared-back style: One excellent classic from a maker she already trusts, or that maker's true peer
-- Serve: Considered, pared-back style: Quality over quantity: one thing she will use for years
-- Serve: Things that play with light at home: One beautiful object for home that works with light: glass, mirror or a lamp
+- Serve: Designs for others, rarely the guest: An experience where every detail is handled for her and she only has to turn up
 
 ## Ruled out, and why
 

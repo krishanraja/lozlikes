@@ -7,26 +7,59 @@ As of 2026-12-21. Generated from the graph each week. If you are an AI tool help
 ## Who she is
 
 - **Designs for others, rarely the guest** (80% sure). She designs experiences for other people down to the details most people never see, so she rarely gets to be the guest herself. For a gift: An experience where every detail is handled for her and she only has to turn up; Being looked after with the same care she gives others. Avoid: Anything that gives her work: planning, assembling, hosting.
-- **Considered, pared-back style** (75% sure). What she wears and lives with is considered and unfussy: strong simple shapes, good materials, one clear colour rather than pattern. She buys the classic done well, not the novelty. For a gift: One excellent classic from a maker she already trusts, or that maker's true peer; Quality over quantity: one thing she will use for years. Avoid: Novelty versions of things she loves; Two of her likes glued into one object; Logos, busy prints, anything shouty.
+- **Print, stripe and texture** (80% sure). Her wardrobe is full of print, stripe and texture: polka dots, pinstripes, a honeycomb print, a bold multicoloured patchwork, seersucker, crochet and check. Pattern is part of how she dresses. For a gift: A piece with a confident print, stripe or texture from a label she wears. Avoid: Another plain basic she already has.
+- **Australian roots** (70% sure). Her wardrobe is full of Australian labels (St Agni, Bec + Bridge, Camilla and Marc, Blanca), she studied in Melbourne and goes by Loz. She very likely grew up in Australia and still dresses like it. For a gift: A piece from an Australian label she already wears; A taste of home, if Krish confirms she is Australian.
+- **Quality pieces, worn with personality** (70% sure). She invests in a few quality pieces (Anine Bing cashmere, Australian labels, Catbird gold) and wears them with personality, not strict minimalism. For a gift: One quality piece from a label she already wears, chosen with some personality; Quality over quantity: one thing she will wear for years. Avoid: Novelty versions of things she loves; Two of her likes glued into one object; Logos and anything shouty.
 - **Says it straight** (70% sure). She co-founded a consultancy called Cut the Crap, wants her brief to lead with the point, and has little time for excuses. She values plain, direct words. For a gift: A card or note that says the true thing plainly, no gushing. Avoid: Flowery, generic or over-written words.
+- **Things that catch the light** (65% sure). At home and in what she wears she is drawn to things that catch the light: coloured glass, a disco ball, the sheen of steel, satin, crystal buttons and gold lurex thread. Green is her colour in glass. For a gift: A piece with sheen or shimmer: satin, silk, lurex or a crystal detail; One beautiful object for home that works with light: glass, mirror or a lamp. Avoid: Carrying green into clothes or jewellery: it is evidenced only in glass.
 - **Playful, and makes others play** (65% sure). She brings play into a room: guests drawing on the tables, a disco ball, a childhood chocolate she still loves. Fun without fuss, never precious. For a gift: Something with a wink that makes a room or a day more fun; A small, unpretentious joy, chosen exactly right. Avoid: Solemn luxury for its own sake.
 - **Simplicity with an edge** (55% sure). Under the calm basics there is energy: the rock and roll edge of Anine Bing, the driving pulse of Chase, a disco ball's glitter. She likes things that turn a night up. For a gift: A night that turns up: music, light, somewhere to dance or listen; Music with a pulse, given as an evening rather than an object. Avoid: Twee, cute or sentimental-for-its-own-sake.
-- **Things that play with light at home** (50% sure). At home she is drawn to things that catch and throw light: coloured glass, a disco ball, the sheen of steel. Green is her colour in glass. For a gift: One beautiful object for home that works with light: glass, mirror or a lamp. Avoid: Carrying green into clothes or jewellery: it is evidenced only in glass.
-- **Australian roots** (45% sure). She probably grew up in Australia and still wears it: an Australian label she loves, a Melbourne degree, the nickname Loz. For a gift: Something from home, if Krish confirms she is Australian.
+
+## Her sizes
+
+Fitted pieces: UK 8, AU 8, US 4 to 6, EU 36. Shirts and blouses: S. Relaxed knits: M. Chinese size tags 165/84A and 165/88A suggest a frame of about 165 cm.
+
+- Anine Bing, cashmere knit: M (165/88A)
+- Bec + Bridge, seersucker pinstripe piece: AU 8, UK 8, US 4
+- Camilla and Marc, honeycomb print piece: 8
+- Blanca, seersucker lurex-stripe shirt: S
+- Zara, polka-dot satin blouse: S (EU/US), MEX 26
+- Zara, crochet knit: M (EU/US), MEX 28
+- H&M, check coat: EUR 36, US 6 (165/84A)
+- Cachet, champagne satin top: US 10 (an outlier; US eveningwear sizing)
+
+From Krish's photos of her wardrobe labels, 21 Dec 2026.
 
 ## What she loves, as named
 
-- Anine Bing: She likes clothes from Anine Bing
+- Anine Bing: She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A)
 - Coloured glass: She likes coloured glass, green most of all
-- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-- Disco ball: She likes disco balls
 - St Agni: She likes clothes from St Agni, the Australian label
+- Disco ball: She likes disco balls
+- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
 - Catbird: She likes jewellery from Catbird, the jeweller
+- Shimmer and sheen: She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Kinder chocolate: She likes Kinder chocolate
-- Green (in Coloured glass only): She likes coloured glass, green most of all
 - Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
+- Green (in Coloured glass only): She likes coloured glass, green most of all
 - Block colours (in Clothes only): In clothes she goes for block colours
+- Bec + Bridge: She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4
+- Blanca: She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
+- Camilla and Marc: She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
+- Lurex thread (in Clothes only): She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
+- Satin (in Clothes only): She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns an ivory satin blouse with black polka dots from Zara, size S
+- Seersucker (in Clothes only): She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
+- Bold multicoloured print (in Clothes only): She owns a button-front piece in a bold, multicoloured patchwork print / She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
+- Cashmere (in Clothes only): She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A)
+- Geometric print (in Clothes only): She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
+- Pinstripes (in Clothes only): She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4
+- Polka dots (in Clothes only): She owns an ivory satin blouse with black polka dots from Zara, size S
 - Decor: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
+- Crochet (in Clothes only): She owns a cream open-crochet knit from Zara, size M
+- Check (in Clothes only): She owns a grey and cream check wool-blend coat from H&M, EUR 36 / US 6 (165/84A)
+- Champagne (in Clothes only): She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10
+- Cream (in Clothes only): She owns a cream open-crochet knit from Zara, size M / She owns an ivory satin blouse with black polka dots from Zara, size S / She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
+- Red (in Clothes only): She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A)
 - Experiences: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / Skills she lists: experiential marketing, experience design, guest experience, brand development
 
 ## Rules every idea must pass
@@ -46,41 +79,44 @@ Already rejected, never propose again in other words:
 
 ## The current best ideas
 
-1. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon. Serves: Things that play with light at home. A lamp is green glass doing what she loves it for: light passing through colour, at home. https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green
-2. A St Agni piece in a block colour. Serves: Considered, pared-back style.
-3. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up. Serves: Simplicity with an edge, Playful, and makes others play.
-4. A well made stainless steel homewares piece: a cutlery set or serving plates. Serves: Considered, pared-back style.
-5. A piece of Catbird jewellery. Serves: Considered, pared-back style.
-6. A mid-century Murano sommerso vase with green layered through clear glass. Serves: Things that play with light at home. https://www.originalmuranoglass.com/sommerso-collections/results,89-168/
-7. A piece from Anine Bing. Serves: Considered, pared-back style, Simplicity with an edge. https://www.aninebing.com/
-8. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them. Serves: Playful, and makes others play. A small, unpretentious joy chosen exactly right, with a wink in how she finds it. https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us
-9. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan. Serves: Designs for others, rarely the guest.
-10. A disco ball for the home. Serves: Playful, and makes others play, Things that play with light at home.
-11. Georg Jensen's Arne Jacobsen cutlery in matte stainless steel, the pared-back mid-century Danish design. Serves: Considered, pared-back style. https://www.georgjensen.com/en-us/dining-and-bar/cutlery/arne-jacobsen-5-pcs.-set-%28012-017-021-022-031%29/3355555.html
+1. Anine Bing's Scott silk-blend shirt in champagne, size S, from Anine Bing at 3 Grosvenor Street, Mayfair. Serves: Things that catch the light, Quality pieces, worn with personality. A label she already wears, in the champagne sheen her wardrobe keeps returning to. https://www.aninebing.com/
+2. A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols. Serves: Australian roots, Print, stripe and texture. An Australian label already in her wardrobe, in the kind of pattern she actually wears. https://www.selfridges.com/GB/en/cat/bec-bridge/
+3. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon. Serves: Things that catch the light. A lamp is green glass doing what she loves it for: light passing through colour, at home. https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green
+4. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up. Serves: Simplicity with an edge, Playful, and makes others play.
+5. A St Agni piece in a block colour. Serves: Quality pieces, worn with personality.
+6. A well made stainless steel homewares piece: a cutlery set or serving plates. Serves: Quality pieces, worn with personality.
+7. A mid-century Murano sommerso vase with green layered through clear glass. Serves: Things that catch the light. https://www.originalmuranoglass.com/sommerso-collections/results,89-168/
+8. A Catbird Forever bracelet: a fine 14k gold chain welded on at Catbird in New York, booked for when she lands and given in London as a card that says so. Serves: Quality pieces, worn with personality. Her favourite jeweller, made permanent, and it travels as a card: nothing to pack or break. https://www.catbirdnyc.com/
+9. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them. Serves: Playful, and makes others play. A small, unpretentious joy chosen exactly right, with a wink in how she finds it. https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us
+10. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan. Serves: Designs for others, rarely the guest.
+11. A disco ball for the home. Serves: Playful, and makes others play, Things that catch the light.
 12. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder. Serves: Simplicity with an edge.
 
 Also on file:
 
 - A thermal bath and massage experience at AIRE Ancient Baths in Tribeca, booked and paid in full, with Krish handling getting her there. Serves: Designs for others, rarely the guest. Someone who designs every detail for others gets an afternoon where every detail is handled for her.
+- A piece from Anine Bing. Serves: Quality pieces, worn with personality, Simplicity with an edge.
+- Georg Jensen's Arne Jacobsen cutlery in matte stainless steel, the pared-back mid-century Danish design. Serves: Quality pieces, worn with personality.
 - Priya Parker's The Art of Gathering, on designing gatherings where people belong. Serves: Designs for others, rarely the guest.
 - A box of the Australian pantry things she grew up with, every item a gluten-free version. Serves: Australian roots, Playful, and makes others play.
 - A bottle from an Australian maker to open together. Serves: Australian roots.
 - A night at a small hotel famous for its service, so she is the guest for once. Serves: Designs for others, rarely the guest.
-- A piece of jewellery engraved with the date of the engagement party. Serves: Considered, pared-back style.
+- A piece of Catbird jewellery. Serves: Quality pieces, worn with personality.
+- A piece of jewellery engraved with the date of the engagement party. Serves: Quality pieces, worn with personality.
 - Fresh flowers every week for a month, arranged rather than bunched. Serves: Designs for others, rarely the guest.
 - A small dinner for her closest friends in New York, all gluten free, with her doing nothing. Serves: Designs for others, rarely the guest.
 - A gluten-free baking or pasta class together. Serves: Playful, and makes others play.
 - A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives. Serves: Designs for others, rarely the guest.
-- A piece of green coloured glass for the home: a vase, carafe or set of tumblers. Serves: Things that play with light at home.
-- Something to host with at home: a statement serving board or table linens from a design-led maker. Serves: Considered, pared-back style.
+- A piece of green coloured glass for the home: a vase, carafe or set of tumblers. Serves: Things that catch the light.
+- Something to host with at home: a statement serving board or table linens from a design-led maker. Serves: Quality pieces, worn with personality.
 - Tickets to an immersive theatre show or experience in New York, the kind she would study as well as enjoy. Serves: Simplicity with an edge, Playful, and makes others play.
 - A letter from Krish that gets straight to the point, no warm-up, about the things she does that nobody sees. Serves: Says it straight.
 - A hands-on class together: ceramics, printmaking or flower arranging. Serves: Playful, and makes others play.
-- A sculptural paper lamp for home, a nod to the party lanterns. Serves: Things that play with light at home.
+- A sculptural paper lamp for home, a nod to the party lanterns. Serves: Things that catch the light.
 - Frame the scribbled butcher paper from the engagement party tables, or a photo of it, as a piece for home. Serves: Playful, and makes others play.
 - A short handwritten note from Krish saying plainly the three things he most admires in her, no gushing, to go with whichever gift he picks. Serves: Says it straight. She values plain, direct words, so the truest thing said straight will land harder than anything flowery.
-- A beautiful planner or notebook set for the documents she writes before every event. Serves: Considered, pared-back style.
-- A skincare or beauty treat from a brand she already uses. Serves: Considered, pared-back style.
+- A beautiful planner or notebook set for the documents she writes before every event. Serves: Quality pieces, worn with personality.
+- A skincare or beauty treat from a brand she already uses. Serves: Quality pieces, worn with personality.
 - A spa day after a big event season. Serves: Designs for others, rarely the guest.
 - A trip home to Australia, or a long weekend somewhere that feels like it. Serves: Australian roots.
 - Will Guidara's Unreasonable Hospitality, on going past service to make guests feel seen. Serves: Designs for others, rarely the guest.
@@ -89,11 +125,11 @@ Also on file:
 ## Not known yet (ask Krish rather than assume)
 
 - Is this her? Under the calm basics there is energy: the rock and roll edge of Anine Bing, the driving pulse of Chase, a disco ball's glitter. She likes things that turn a night up.
-- Is this her? At home she is drawn to things that catch and throw light: coloured glass, a disco ball, the sheen of steel. Green is her colour in glass.
-- Is this her? She probably grew up in Australia and still wears it: an Australian label she loves, a Melbourne degree, the nickname Loz.
-- Decor: what else does she love, beyond Disco ball? One she would never choose helps too.
 - Is this right: Australia? It rests on observed evidence at confidence 0.6.
-- Is this right: Experiences? It rests on observed evidence at confidence 0.7.
+- Is this right: Crochet? It rests on observed evidence at confidence 0.7.
+- Decor: what else does she love, beyond Disco ball? One she would never choose helps too.
+- Is this right: Check? It rests on observed evidence at confidence 0.6.
+- Is this right: Champagne? It rests on observed evidence at confidence 0.7.
 
 ## How to answer
 

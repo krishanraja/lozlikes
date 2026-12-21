@@ -52,7 +52,7 @@
 {"src": "brand:st-agni", "rel": "has", "dst": "style:minimal", "basis": "inferred", "evidence": ["St Agni is known for minimal, pared-back design"], "confidence": 0.7, "added": "2026-12-21"}
 {"src": "person:loz", "rel": "likes", "dst": "style:block-colour", "basis": "observed", "evidence": ["orb-0402f8df-47a"], "confidence": 1.0, "added": "2026-12-21", "context": "category:fashion"}
 {"src": "style:block-colour", "rel": "relates_to", "dst": "category:fashion", "basis": "observed", "evidence": ["orb-0402f8df-47a"], "confidence": 1.0, "added": "2026-12-21"}
-{"src": "person:loz", "rel": "likes", "dst": "brand:anine-bing", "basis": "observed", "evidence": ["orb-04ae5283-ef6"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "brand:anine-bing", "basis": "observed", "evidence": ["orb-04ae5283-ef6", "wd-anine-bing-cashmere"], "confidence": 1.0, "added": "2026-12-21"}
 {"src": "brand:anine-bing", "rel": "is_a", "dst": "category:fashion", "basis": "researched", "evidence": ["https://www.aninebing.com/"], "confidence": 1.0, "added": "2026-12-21"}
 {"src": "brand:catbird", "rel": "has", "dst": "material:gold", "basis": "researched", "evidence": ["https://halfmelt.com/blogs/journal/best-affordable-jewelry-brands"], "confidence": 0.8, "added": "2026-12-21"}
 {"src": "brand:catbird", "rel": "similar_to", "dst": "brand:mejuri", "basis": "researched", "evidence": ["https://www.purewow.com/stories/brands-like-mejuri-for-chic-jewelry/"], "confidence": 0.8, "added": "2026-12-21"}
@@ -101,3 +101,43 @@
 {"src": "trait:directness", "rel": "signals", "dst": "portrait:straight-talker", "basis": "interpreted", "evidence": ["She wants her brief to lead with the point, with no warm-up"], "confidence": 0.9, "added": "2026-12-21"}
 {"src": "trait:ambition", "rel": "signals", "dst": "portrait:straight-talker", "basis": "interpreted", "evidence": ["Her public line: excuses are for losers"], "confidence": 0.5, "added": "2026-12-21"}
 {"src": "interest:brand-storytelling", "rel": "signals", "dst": "portrait:straight-talker", "basis": "interpreted", "evidence": ["She co-founded a consultancy called Cut the Crap"], "confidence": 0.7, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "material:cashmere", "basis": "observed", "evidence": ["wd-anine-bing-cashmere"], "confidence": 0.9, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "colour:red", "basis": "observed", "evidence": ["wd-anine-bing-cashmere"], "confidence": 0.7, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "material:satin", "basis": "observed", "evidence": ["wd-cachet-satin", "wd-zara-polka"], "confidence": 0.9, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "colour:champagne", "basis": "observed", "evidence": ["wd-cachet-satin"], "confidence": 0.7, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "style:shimmer", "basis": "observed", "evidence": ["wd-cachet-satin", "wd-blanca"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "style:polka-dots", "basis": "observed", "evidence": ["wd-zara-polka"], "confidence": 0.8, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "brand:bec-and-bridge", "basis": "observed", "evidence": ["wd-bec-bridge"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "brand:bec-and-bridge", "rel": "is_a", "dst": "category:fashion", "basis": "observed", "evidence": ["wd-bec-bridge"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "brand:bec-and-bridge", "rel": "from", "dst": "place:australia", "basis": "observed", "evidence": ["wd-bec-bridge"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "style:pinstripe", "basis": "observed", "evidence": ["wd-bec-bridge"], "confidence": 0.8, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "material:seersucker", "basis": "observed", "evidence": ["wd-bec-bridge", "wd-blanca"], "confidence": 0.9, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "style:bold-print", "basis": "observed", "evidence": ["wd-bold-print", "wd-camilla-marc"], "confidence": 0.9, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "brand:camilla-and-marc", "basis": "observed", "evidence": ["wd-camilla-marc"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "brand:camilla-and-marc", "rel": "is_a", "dst": "category:fashion", "basis": "observed", "evidence": ["wd-camilla-marc"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "brand:camilla-and-marc", "rel": "from", "dst": "place:australia", "basis": "inferred", "evidence": ["Camilla and Marc is a Sydney fashion label"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "style:geometric-print", "basis": "observed", "evidence": ["wd-camilla-marc"], "confidence": 0.8, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "material:crochet", "basis": "observed", "evidence": ["wd-zara-crochet"], "confidence": 0.7, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "colour:cream", "basis": "observed", "evidence": ["wd-zara-crochet", "wd-zara-polka", "wd-camilla-marc"], "confidence": 0.7, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "person:loz", "rel": "likes", "dst": "brand:blanca", "basis": "observed", "evidence": ["wd-blanca"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "brand:blanca", "rel": "is_a", "dst": "category:fashion", "basis": "observed", "evidence": ["wd-blanca"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "brand:blanca", "rel": "from", "dst": "place:australia", "basis": "researched", "evidence": ["https://blanca.shop/"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "material:lurex", "basis": "observed", "evidence": ["wd-blanca"], "confidence": 0.8, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "material:lurex", "rel": "has", "dst": "style:shimmer", "basis": "observed", "evidence": ["wd-blanca"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "material:satin", "rel": "has", "dst": "style:shimmer", "basis": "inferred", "evidence": ["Satin has a sheen that catches the light"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "style:check", "basis": "observed", "evidence": ["wd-hm-check"], "confidence": 0.6, "added": "2026-12-21", "context": "category:fashion"}
+{"src": "style:polka-dots", "rel": "signals", "dst": "portrait:print-and-texture", "basis": "interpreted", "evidence": ["Polka dots on an ivory satin blouse"], "confidence": 0.85, "added": "2026-12-21"}
+{"src": "style:pinstripe", "rel": "signals", "dst": "portrait:print-and-texture", "basis": "interpreted", "evidence": ["Pinstripes on navy seersucker"], "confidence": 0.85, "added": "2026-12-21"}
+{"src": "style:bold-print", "rel": "signals", "dst": "portrait:print-and-texture", "basis": "interpreted", "evidence": ["A bold multicoloured patchwork print and a honeycomb print"], "confidence": 0.85, "added": "2026-12-21"}
+{"src": "style:geometric-print", "rel": "signals", "dst": "portrait:print-and-texture", "basis": "interpreted", "evidence": ["A cream, black and gold honeycomb print"], "confidence": 0.85, "added": "2026-12-21"}
+{"src": "material:seersucker", "rel": "signals", "dst": "portrait:print-and-texture", "basis": "interpreted", "evidence": ["Two seersucker pieces: she likes texture you can see"], "confidence": 0.85, "added": "2026-12-21"}
+{"src": "material:crochet", "rel": "signals", "dst": "portrait:print-and-texture", "basis": "interpreted", "evidence": ["An open-crochet knit"], "confidence": 0.85, "added": "2026-12-21"}
+{"src": "style:check", "rel": "signals", "dst": "portrait:print-and-texture", "basis": "interpreted", "evidence": ["A check coat"], "confidence": 0.85, "added": "2026-12-21"}
+{"src": "material:cashmere", "rel": "signals", "dst": "portrait:considered-style", "basis": "interpreted", "evidence": ["She buys real cashmere from a label she trusts"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "style:shimmer", "rel": "signals", "dst": "portrait:light-at-home", "basis": "interpreted", "evidence": ["Champagne satin, crystal buttons and gold lurex stripes: shimmer in what she wears"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "material:satin", "rel": "signals", "dst": "portrait:light-at-home", "basis": "interpreted", "evidence": ["Satin is chosen for its sheen"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "material:lurex", "rel": "signals", "dst": "portrait:light-at-home", "basis": "interpreted", "evidence": ["Lurex thread is there to catch the light"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "style:shimmer", "rel": "signals", "dst": "portrait:edge-and-energy", "basis": "interpreted", "evidence": ["Satin, crystals and lurex are dressing for a night that turns up"], "confidence": 0.6, "added": "2026-12-21"}
+{"src": "brand:bec-and-bridge", "rel": "signals", "dst": "portrait:australian-roots", "basis": "interpreted", "evidence": ["Bec + Bridge is Australian, and her piece was made in Australia"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "brand:camilla-and-marc", "rel": "signals", "dst": "portrait:australian-roots", "basis": "interpreted", "evidence": ["Camilla and Marc is a Sydney label"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "brand:blanca", "rel": "signals", "dst": "portrait:australian-roots", "basis": "interpreted", "evidence": ["Blanca is designed in Australia"], "confidence": 0.8, "added": "2026-12-21"}
