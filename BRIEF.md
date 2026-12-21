@@ -122,6 +122,7 @@ Also on file:
 - Tickets to an immersive theatre show or experience in New York, the kind she would study as well as enjoy. Serves: Simplicity with an edge, Playful, and makes others play.
 - A letter from Krish that gets straight to the point, no warm-up, about the things she does that nobody sees. Serves: Says it straight.
 - A hands-on class together: ceramics, printmaking or flower arranging. Serves: Playful, and makes others play.
+- An envelope to open on Christmas Day: her arrival in New York next week, handled. A car booked to meet her at the airport and take her and all her luggage home, and a table booked for her first night at a gluten-free-friendly restaurant she has wanted to try. Serves: Designs for others, rarely the guest, Travel, music and food, together. She looks after everyone else's arrival; this one is designed for her, it weighs nothing, and only Krish has to do anything.
 - A sculptural paper lamp for home, a nod to the party lanterns. Serves: Things that catch the light.
 - Frame the scribbled butcher paper from the engagement party tables, or a photo of it, as a piece for home. Serves: Playful, and makes others play.
 - A short handwritten note from Krish saying plainly the three things he most admires in her, no gushing, to go with whichever gift he picks. Serves: Says it straight. She values plain, direct words, so the truest thing said straight will land harder than anything flowery.
