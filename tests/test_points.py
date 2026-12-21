@@ -79,3 +79,7 @@ def test_no_em_or_en_dashes_in_the_data():
 
 def test_facet_labels_exist_for_every_facet():
     assert all(label.strip() for label in FACETS.values())
+
+
+def test_music_facet_exists():
+    assert FACETS["music"] == "Music and records"

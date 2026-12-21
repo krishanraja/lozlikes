@@ -2,13 +2,13 @@
 
 # What we know Loz likes
 
-As of 2026-12-21. 15 data points.
+As of 2026-12-21. 24 data points.
 
 ## Where it comes from
 
 | Source | Weight | Points | Collected by |
 |---|---|---|---|
-| Krish's own notes from the orb or the Stream, tagged Loz likes in Control Centre | 1.0 | 0 | A Claude session reads the Loz likes tag with read_life_bank and appends points. See docs/vault-feed.md. |
+| Krish's own notes from the orb or the Stream, tagged Loz likes in Control Centre | 1.0 | 9 | A Claude session reads the Loz likes tag with read_life_bank and appends points. See docs/vault-feed.md. |
 | Things Krish and Loz did or decided together, tagged together in Control Centre | 0.6 | 0 | The same Claude session as orb, reading the together tag. |
 | Choices Loz made planning their engagement party (Control Centre planning workflows) | 0.7 | 5 | Seeded by hand from control-center scripts/n8n. Static. |
 | Her public work profile and posts, as Control Centre's contact record holds them | 0.4 | 8 | Seeded by hand from the contact record. Static until a collector is approved. |
@@ -18,12 +18,18 @@ As of 2026-12-21. 15 data points.
 
 | Facet | Pull | Strongest evidence |
 |---|---|---|
+| Design-led, aesthetics | +6.97 | She likes coloured glass, green most of all / She likes jewellery from Catbird, the jeweller |
+| Clothes and accessories | +2.94 | She likes clothes from St Agni, the Australian label / In clothes she goes for block colours |
+| Playful, interactive | +2.48 | She likes Kinder chocolate / She likes disco balls |
+| Decor and styling | +2.43 | She likes coloured glass, green most of all / She likes disco balls |
+| Home | +1.96 | She likes coloured glass, green most of all / She likes stainless steel at home: cutlery, plates and other homewares |
 | Hosting and bringing people together | +1.39 | Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it |
-| Design-led, aesthetics | +1.09 | Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it |
+| Australia, home | +1.05 | She likes clothes from St Agni, the Australian label / Studied Media and Communications at Swinburne University of Technology in Melbourne. Likely Australian (Loz is the Australian nickname for Lauren). Inferred, not confirmed |
+| Jewellery | +0.98 | She likes jewellery from Catbird, the jeweller |
+| Food | +0.98 | She likes Kinder chocolate |
+| Music and records | +0.98 | She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack |
 | Thoughtful detail, the things most people never see | +0.89 | She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' |
-| Playful, interactive | +0.53 | Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables |
 | Making things with her hands | +0.53 | Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables |
-| Decor and styling | +0.47 | She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it |
 | Events and live experiences | +0.41 | Engaged to Krish. Their engagement party was on 5 September 2026: an Indian high chai in a garden marquee in England / President of The Publish Press since January 2026. Runs Press Publish, its events for professional creators: New York (450+ creators) and Los Angeles at the Fox Studio Lot (600+) |
 | An experience rather than a thing | +0.38 | In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / Skills she lists: experiential marketing, experience design, guest experience, brand development |
 | Being seen and cared for | +0.28 | In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' |
@@ -37,7 +43,6 @@ As of 2026-12-21. 15 data points.
 | How media businesses work | +0.10 | Her work brief asks for the business of creators: deals, funding, monetization, creator-as-company, and how media businesses actually work |
 | Drive, action, getting it done | +0.09 | An older public post of hers: 'Excuses are for losers... Just do it' |
 | Travel and trips | +0.08 | Goes to industry events: Cannes Lions in 2026, a panel at SXSW |
-| Australia, home | +0.07 | Studied Media and Communications at Swinburne University of Technology in Melbourne. Likely Australian (Loz is the Australian nickname for Lauren). Inferred, not confirmed |
 
 ## Rules every idea must pass
 
@@ -45,5 +50,4 @@ As of 2026-12-21. 15 data points.
 
 ## What is missing
 
-- None of Krish's own Loz likes notes are here yet. They are the strongest source and they are sealed in Control Centre until the feed in docs/vault-feed.md is switched on.
-- Nothing first hand yet on: Clothes and accessories, Jewellery, Beauty and skincare, Books, Drink, Home, Travel and trips, Rest and wellness. A sentence to the orb about any of these (a brand she wears, a book she loved, a place she keeps mentioning) moves the list more than anything else.
+- Nothing first hand yet on: Beauty and skincare, Books, Drink, Travel and trips, Rest and wellness. A sentence to the orb about any of these (a brand she wears, a book she loved, a place she keeps mentioning) moves the list more than anything else.

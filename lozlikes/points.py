@@ -46,6 +46,7 @@ FACETS: dict[str, str] = {
     "class": "A class or something to learn by doing",
     "subscription": "Something that arrives regularly",
     "keepsake": "A keepsake that holds a memory",
+    "music": "Music and records",
     # Who she is and what she cares about
     "gluten_free": "Gluten free",
     "australia": "Australia, home",

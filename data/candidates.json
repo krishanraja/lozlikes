@@ -269,6 +269,72 @@
    ],
    "band": "small",
    "note": "Ruled out unless the bakery is gluten free."
+  },
+  {
+   "id": "green-glass",
+   "idea": "A piece of green coloured glass for the home: a vase, carafe or set of tumblers",
+   "facets": [
+    "decor",
+    "home",
+    "design"
+   ],
+   "band": "medium"
+  },
+  {
+   "id": "catbird-piece",
+   "idea": "A piece of Catbird jewellery",
+   "facets": [
+    "jewellery",
+    "design"
+   ],
+   "band": "medium"
+  },
+  {
+   "id": "steel-homewares",
+   "idea": "A well made stainless steel homewares piece: a cutlery set or serving plates",
+   "facets": [
+    "home",
+    "design",
+    "hosting"
+   ],
+   "band": "medium"
+  },
+  {
+   "id": "disco-ball",
+   "idea": "A disco ball for the home",
+   "facets": [
+    "decor",
+    "playful"
+   ],
+   "band": "small"
+  },
+  {
+   "id": "chase-vinyl",
+   "idea": "The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder",
+   "facets": [
+    "music",
+    "keepsake"
+   ],
+   "band": "small"
+  },
+  {
+   "id": "st-agni-piece",
+   "idea": "A St Agni piece in a block colour",
+   "facets": [
+    "fashion",
+    "australia",
+    "design"
+   ],
+   "band": "medium"
+  },
+  {
+   "id": "anine-bing-piece",
+   "idea": "A piece from Anine Bing (noted as Annie Bing)",
+   "facets": [
+    "fashion",
+    "design"
+   ],
+   "band": "medium"
   }
  ]
 }
