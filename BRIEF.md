@@ -110,11 +110,14 @@ Also on file:
 - A night at a small hotel famous for its service, so she is the guest for once. Serves: Designs for others, rarely the guest.
 - A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan. Serves: Designs for others, rarely the guest.
 - A disco ball for the home. Serves: Playful, and makes others play, Things that catch the light.
+- A battery mirror-ball motor and a battery LED pinspot so the disco ball she already owns turns and throws moving light. Serves: Things that catch the light, Playful, and makes others play. Makes something she already loves perform: palm-sized, light, and nothing to break.
+- A stainless steel masala dabba from Drummond Street, Southall or Wembley, filled by his mother from her own kitchen with one line per pot on what it goes in, including gluten-free hing. Serves: Travel, music and food, together. His family handing her their kitchen, opened in front of the people who filled it; steel at home, and the gluten-free hing shows the care.
 - Fresh flowers every week for a month, arranged rather than bunched. Serves: Designs for others, rarely the guest.
 - A small dinner for her closest friends in New York, all gluten free, with her doing nothing. Serves: Designs for others, rarely the guest.
 - A gluten-free baking or pasta class together. Serves: Playful, and makes others play.
 - A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives. Serves: Designs for others, rarely the guest.
 - A piece of green coloured glass for the home: a vase, carafe or set of tumblers. Serves: Things that catch the light.
+- A tin of Caran d'Ache Neocolor II wax pastels wrapped in a 1.5 metre sheet of untearable white Tyvek, with her place setting drawn on the inside and 'Guest of honour: Loz'; the sheet becomes the Christmas lunch tablecloth for the whole family to draw on. Serves: Designs for others, rarely the guest, Playful, and makes others play. Her own butcher-paper idea, run for her: for once she is the guest, and it folds into her suitcase afterwards.
 - Something to host with at home: a statement serving board or table linens from a design-led maker. Serves: Quality pieces, worn with personality.
 - Tickets to an immersive theatre show or experience in New York, the kind she would study as well as enjoy. Serves: Simplicity with an edge, Playful, and makes others play.
 - A letter from Krish that gets straight to the point, no warm-up, about the things she does that nobody sees. Serves: Says it straight.

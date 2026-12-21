@@ -146,9 +146,9 @@ Directions no idea serves yet. They become ideas only when Krish asks (docs/idea
 - Serve: Says it straight: A card or note that says the true thing plainly, no gushing
 - Serve: Australian roots: A piece from an Australian label she already wears
 - Serve: Australian roots: A taste of home, if Krish confirms she is Australian
+- Lookalike: Mejuri: like Catbird
 - Serve: Things that catch the light: A piece with sheen or shimmer: satin, silk, lurex or a crystal detail
 - Serve: Things that catch the light: One beautiful object for home that works with light: glass, mirror or a lamp
-- Lookalike: Mejuri: like Catbird
 - Serve: Quality pieces, worn with personality: One quality piece from a label she already wears, chosen with some personality
 
 ## Ruled out, and why
