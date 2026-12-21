@@ -25,10 +25,10 @@ Loz likes, is sealed in Control Centre and not yet read.
 
 ## What is waiting on Krish
 
-1. Press "Let Claude read my idea bank (not my private notes)" on the Control
-   Centre connector page, and rule whether his words may be kept here as said
-   or only paraphrased (docs/vault-feed.md). Then the weekly session is set up.
-2. Set the North Star.
+1. Set the North Star.
+
+The idea bank read is on (Krish opted in on 2026-12-21) and a weekly scheduled
+session brings his Loz likes notes in as paraphrases (docs/vault-feed.md).
 
 The Lozatron feed is switched off (Ruling, Krish, 2026-12-21): Lauren has never
 tapped her brief's buttons, so its key is not worth making yet. Lozatron's own

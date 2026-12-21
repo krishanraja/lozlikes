@@ -21,9 +21,10 @@ measured by the reaction he tells the orb afterwards.
 - **Nothing is bought, booked or sent.** Ideas are for Krish to choose.
 - **No contact details.** Her email, phone and social handles are never stored.
 - **Counts only in logs.** The workflow prints numbers, never a word about her.
-- **His sealed notes stay sealed until he rules.** The orb's Loz likes notes are
-  sealed in Control Centre's vault. They come in only through the feed in
-  `docs/vault-feed.md`, and only once he has ruled on how they may be kept here.
+- **His words stay sealed; only what they tell us comes here.** The orb's Loz
+  likes notes are sealed in Control Centre's vault. They come in only through
+  the feed in `docs/vault-feed.md`, as a short paraphrase with facets and the
+  bank item's id, never his exact words.
 
 ## How it works
 

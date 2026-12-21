@@ -1,28 +1,22 @@
 # The vault feed: Krish's Loz likes notes into this repository
 
-## Why this needs his decision first
+## Where it stands (21 December 2026)
 
-What he tells the orb about Loz is filed in Control Centre's idea bank under the
-tags `loz_likes` and `together`, and every word is sealed by the vault
-(ADR-047). Only Control Centre's production runtime holds the key. The only
-reader a Claude session has is the connector tool `read_life_bank`, and its own
-rule says what it returns is never copied into a repository. lozlikes is a
-private repository, and the bank's founding ruling only forbids a public one,
-but the tool's rule is stricter, so this waits on Krish:
+- **Opted in.** Krish pressed "Let Claude read my idea bank (not my private
+  notes)" on the connector page, so `read_life_bank` is on for his claude.ai
+  link, which Claude Code cloud and scheduled sessions share. A session only
+  sees the tool if it connected after the press.
+- **How it is kept here.** Krish asked Claude to sort the rest, so Claude chose
+  the conservative form: each item comes in as a short paraphrase of what it
+  tells us about Loz, with facets and the bank item's id as evidence, never his
+  exact words. He can change that; record it as `Ruling (Krish, ...)` if he does.
+- **Running.** A scheduled task starts a fresh session each Monday at 06:47 UTC
+  with the prompt below, half an hour before this repository's workflow.
 
-1. **Opt in.** On the Control Centre connector page, press "Let Claude read my
-   idea bank (not my private notes)". That turns on `read_life_bank` for his
-   claude.ai link, which Claude Code cloud and scheduled sessions share.
-2. **Rule on what may be kept here.** Either his words go into
-   `data/points.jsonl` as he said them (private repository), or only a
-   paraphrase and the facets go in, with the bank item's id as evidence. The
-   ruling goes in the commit body as `Ruling (Krish, YYYY-MM-DD): ...`.
+## The route: a weekly scheduled Claude session
 
-## Recommended route: a weekly scheduled Claude session
-
-No new reader of the vault, no new key. Once he has opted in and ruled, a
-scheduled task starts a fresh Claude Code session each Monday at 06:47 UTC,
-half an hour before this repository's workflow runs, with this prompt:
+No new reader of the vault, no new key. The scheduled task's prompt, in
+substance (the task itself holds the exact text):
 
 > In krishanraja/lozlikes, follow AGENTS.md. This is Krish's private life:
 > report nothing to Control Centre's activity log. Call `read_life_bank` with
@@ -31,8 +25,8 @@ half an hour before this repository's workflow runs, with this prompt:
 > `together-<same>` for together) is not already in data/points.jsonl, append
 > one point: source `orb` or `together`; kind `like`, `dislike`, `fact` or
 > `constraint` as the item says; facets only from FACETS in lozlikes/points.py
-> (add a facet there first if none fits, with a test); text per Krish's ruling
-> in docs/vault-feed.md; evidence `Control Centre life_bank <item id>`;
+> (add a facet there first if none fits, with a test); text a short
+> paraphrase of what it tells us about Loz, never his exact words; evidence `Control Centre life_bank <item id>`;
 > observed the item's created_at date. If the read fails, say so and stop:
 > never guess what the bank holds. Run `pytest -q` and
 > `python -m lozlikes build`, commit `data: Loz likes from the orb`, push. Never
