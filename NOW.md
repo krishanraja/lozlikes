@@ -41,8 +41,10 @@ ideas run only when he asks.
   naming another; a session then records the ruling there.
 - Hold: the questions at the end of GRAPH.md. Krish clears each by telling the
   orb, tagged Loz likes; the Monday run adds the answer.
-- Hold: Lozatron taps, off until she taps a button in her brief. How to switch it
-  on is in config.json.
+- Hold: Lozatron taps, off. The buttons are only in the emailed brief, which is
+  itself switched off (checked 2026-12-21), so no tap can arrive. It clears when
+  that email is back and she taps; a session then switches the collector on as
+  config.json says.
 - Optional: delete the old branch `claude/intelligent-carson-ecfyhh`. Everything
   on it is on `main`.
 - North Star check (2026-12-21): holds.
