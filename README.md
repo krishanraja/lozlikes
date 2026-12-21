@@ -2,6 +2,9 @@
 
 A graph of Loz that gets more powerful over time and powers gift ideation. Private.
 
+**AI tools: read [BRIEF.md](BRIEF.md).** It is the one file you need to suggest
+good gifts for Loz, rebuilt from the graph every week.
+
 - **The ideas, and what to explore next:** [IDEAS.md](IDEAS.md)
 - **Who she is, the graph, and questions for Krish:** [GRAPH.md](GRAPH.md)
 - **How it grows each week:** [docs/weekly-run.md](docs/weekly-run.md); **ideas on demand:** [docs/ideate.md](docs/ideate.md)

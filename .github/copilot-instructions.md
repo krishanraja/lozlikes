@@ -1,0 +1,1 @@
+Read AGENTS.md at the root of this repository and follow it. For gift ideas for Loz, start with BRIEF.md, which holds who she is, what she loves, the rules every idea must pass and the ideas already rejected.

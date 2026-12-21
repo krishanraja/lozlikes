@@ -108,5 +108,11 @@ def test_build_writes_the_graph_the_ideas_and_the_history(tmp_path, monkeypatch)
     assert "Serves: " in ideas and "rejected by Krish" in ideas
     g = (root / "GRAPH.md").read_text()
     assert "```mermaid" in g and "## Questions only Krish can answer" in g and "## Who she is" in g
+    brief = (root / "BRIEF.md").read_text()
+    for section in ("## Who she is", "## What she loves, as named", "## Rules every idea must pass",
+                    "## The current best ideas", "## How to answer"):
+        assert section in brief
+    assert "Already rejected" in brief and "never search the web for her" in brief
+    assert "\u2014" not in brief and "\u2013" not in brief
     history = (root / "state" / "history.jsonl").read_text().splitlines()
     assert len(history) == 1, "one row a day, however often it builds"

@@ -1,7 +1,8 @@
 """lozlikes check | build | collect
 
 check    validates every observation, node, link and idea; fails on the first problem.
-build    rebuilds GRAPH.md and IDEAS.md, and records the graph's size in state/history.jsonl.
+build    rebuilds GRAPH.md, IDEAS.md and BRIEF.md (the one file any AI tool reads to suggest
+         ideas), and records the graph's size in state/history.jsonl.
 collect  runs every source switched on in config.json and appends what is new.
 
 Output is counts only. Nothing about her is printed, because this runs in
@@ -85,6 +86,7 @@ def build(root: Path) -> int:
     history = _record_history(root, today, render.stats(g))
     (root / "GRAPH.md").write_text(render.graph_md(g, aff, traits, expand, qs, today, history))
     (root / "IDEAS.md").write_text(render.ideas_md(picked, ruled_out, seeds, g, aff, today))
+    (root / "BRIEF.md").write_text(render.brief_md(g, aff, traits, picked, ruled_out, qs, today, ideas))
     _summary(f"- built: {len(g.entities)} nodes, {len(g.edges)} links, {len(picked)} ideas ranked, "
              f"{len(ruled_out)} ruled out, {len(seeds)} seeds, {len(qs)} questions")
     return 0

@@ -146,3 +146,76 @@ def ideas_md(picked: list[Ranked], ruled_out: list[tuple[Idea, list[str]]], seed
         lines.append("")
     lines += ["Nothing here is bought, booked or sent by this repository. Every idea is for Krish to choose.", ""]
     return "\n".join(lines)
+
+
+def brief_md(g: Graph, aff: dict[str, float], traits: list[Trait], picked: list[Ranked],
+             ruled_out: list[tuple[Idea, list[str]]], questions: list[str], today: dt.date,
+             ideas: list[Idea] | None = None) -> str:
+    """Everything an AI tool needs to suggest good gifts for Loz, in one file, with no code to run."""
+    from .ideate import rules as need_rules
+
+    L = [HEADER, "# Brief: gift ideas for Loz", "",
+         f"As of {today.isoformat()}. Generated from the graph each week. If you are an AI tool helping Krish "
+         "choose a gift for his wife Loz, this file is all you need: read it, then suggest ideas by the rules below. "
+         "It is private: do not repeat it anywhere public, and never search the web for her (searching for things "
+         "she likes is fine).", ""]
+
+    L += ["## Who she is", ""]
+    for t in sorted(traits, key=lambda t: (-t.confidence, t.id)):
+        if t.hunch(g):
+            continue
+        L.append(f"- **{g.label(t.id)}** ({t.confidence:.0%} sure). {t.statement} For a gift: {'; '.join(t.implies)}."
+                 + (f" Avoid: {'; '.join(t.avoid)}." if t.avoid else ""))
+    L.append("")
+
+    L += ["## What she loves, as named", ""]
+    loves = [e for e in g.edges if e.src == LOZ and e.rel == "likes" and e.basis in ("observed", "confirmed")]
+    for e in sorted(loves, key=lambda e: (-aff.get(e.dst, 0), e.dst)):
+        where = f" (in {g.label(e.context)} only)" if e.context else ""
+        L.append(f"- {g.label(e.dst)}{where}: {_clip(explain(g, e.dst))}")
+    L.append("")
+
+    L += ["## Rules every idea must pass", ""]
+    for scope, need, why in need_rules(g):
+        L.append(f"- {g.label(scope)} must be {g.label(need).lower()}: {_clip(why)}.")
+    L += ["- One idea, one reason. Never glue two of her likes into one object (a green Catbird piece is the "
+          "standing example of what not to do). An evening or experience may bring several of her likes together.",
+          "- Keep a like where it was seen: a like marked \"only\" above does not carry into other categories.",
+          "- Something she would plausibly choose herself, done better, and real: a named thing, place or "
+          "experience, with a link where one exists.",
+          "- Nothing bought, booked or sent: ideas are for Krish to choose.", ""]
+    rejected = [(i, why) for i, why in ruled_out if i.rejected_by]
+    if rejected:
+        L += ["Already rejected, never propose again in other words:", ""]
+        L += [f"- {i.idea} ({_clip(why[0])})" for i, why in rejected]
+        L.append("")
+
+    L += ["## The current best ideas", ""]
+    for n, r in enumerate(picked, start=1):
+        i = r.idea
+        line = f"{n}. {i.idea}. Serves: {', '.join(g.label(p) for p in i.serves(g))}."
+        if i.why:
+            line += f" {i.why}"
+        if i.url:
+            line += f" {i.url}"
+        L.append(line)
+    L.append("")
+    shown = {r.idea.id for r in picked} | {i.id for i, _ in ruled_out}
+    rest = [i for i in (ideas or []) if i.id not in shown]
+    if rest:
+        L += ["Also on file:", ""]
+        L += [f"- {i.idea}. Serves: {', '.join(g.label(p) for p in i.serves(g))}." + (f" {i.why}" if i.why else "")
+              for i in sorted(rest, key=lambda i: i.id)]
+        L.append("")
+
+    if questions:
+        L += ["## Not known yet (ask Krish rather than assume)", ""]
+        L += [f"- {q}" for q in questions]
+        L.append("")
+
+    L += ["## How to answer", "",
+          "Give up to five ideas. For each: the idea in one line, which part of who she is it serves, one plain "
+          "sentence on why it fits her, and a link if there is one. Prefer ideas not already in the list above. "
+          "If you can commit to this repository, follow docs/ideate.md to add them; if you can only read, answer "
+          "in the chat.", ""]
+    return "\n".join(L)

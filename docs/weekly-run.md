@@ -16,7 +16,7 @@ The rules in AGENTS.md hold throughout: private, nothing reported to Control
 Centre's activity log, never Krish's exact words, nothing printed about her,
 nothing bought, booked or sent.
 
-1. Pull `claude/intelligent-carson-ecfyhh`.
+1. Pull `main`.
 2. Call `read_life_bank` with tag `loz_likes`, then `together` (limit 100
    each). If the tool is missing or a read fails, change nothing and stop with
    one line saying so.
