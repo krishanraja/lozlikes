@@ -1,7 +1,7 @@
 # The weekly run: additions only
 
 Every Monday at 06:47 UTC a scheduled task wakes the Claude Code session
-"lozlikes: weekly feed", which has this repository and the Control Center
+"lozlikes: weekly feed (main)", which has this repository and the Control Center
 connector. It only adds what Krish told the orb since last week. It does no
 web research and writes no ideas: those run only when he asks
 (docs/ideate.md), so the weekly run costs very little of his Claude usage.
@@ -9,7 +9,7 @@ web research and writes no ideas: those run only when he asks
 It runs unattended: Krish allowed it to read his idea bank without asking
 (21 Dec 2026), so `.claude/settings.json` allows `read_life_bank` and the git
 and Python commands this run uses, and nothing else. If a Monday run still
-stops for approval, switch the session "lozlikes: weekly feed" to Auto in its
+stops for approval, switch the session "lozlikes: weekly feed (main)" to Auto in its
 mode menu.
 
 The rules in AGENTS.md hold throughout: private, nothing reported to Control

@@ -29,8 +29,9 @@
 ## The route: a weekly scheduled Claude session
 
 No new reader of the vault, no new key. The steps the session follows each
-Monday are in docs/weekly-run.md: feed the new notes into the graph, research
-what it knows least about, ideate, check and commit.
+Monday are in docs/weekly-run.md: feed the new notes into the graph, check and
+commit. It does no research and writes no ideas; those run only when Krish asks
+(docs/ideate.md).
 
 ## The alternative: a read route for GitHub Actions
 
