@@ -2,11 +2,17 @@
 
 # The graph of Loz
 
-As of 2026-12-21: 90 nodes, 144 links (inferred 12, interpreted 39, observed 69, researched 24), 50 first-hand links from her, 35 observations.
+As of 2026-12-21: 97 nodes, 162 links (inferred 12, interpreted 44, observed 78, researched 28), 56 first-hand links from her, 40 observations.
 
 ## Who she is
 
 What the things she likes say about her. Each statement is held up by the likes listed under it; a statement with fewer than two is a hunch, shown as a question instead.
+
+**Travel, music and food, together** (confidence 0.90). Their life together is travel, music and food: they met in Ibiza watching Ben Böhmer, have been to 25 countries together and have lived in three.
+
+- Because: How they met, in Ibiza (They met in Ibiza on a dance floor, watching Ben Böhmer); Travel (Twenty-five countries together and three homes in three countries); Music (Music is how their story started); Food (They are both serious foodies); Ben Böhmer (The artist playing when they met)
+- For a gift: The next chapter of their story: a trip, a show or a meal somewhere new, given as a promise in a card; Something that goes back to how they met: Ben Böhmer, Ibiza, a dance floor
+- Avoid: Jewellery: the next piece should be an engagement ring
 
 **Designs for others, rarely the guest** (confidence 0.80). She designs experiences for other people down to the details most people never see, so she rarely gets to be the guest herself.
 
@@ -59,6 +65,7 @@ What the things she likes say about her. Each statement is held up by the likes 
 
 ```mermaid
 graph LR
+  artist_ben_bohmer["Ben Böhmer"]
   brand_anine_bing["Anine Bing"]
   brand_bec_and_bridge["Bec + Bridge"]
   brand_blanca["Blanca"]
@@ -66,9 +73,11 @@ graph LR
   brand_catbird["Catbird"]
   brand_st_agni["St Agni"]
   category_fashion["Clothes"]
+  category_food["Food"]
+  category_music["Music"]
+  category_travel["Travel"]
   colour_green["Green"]
   food_kinder_chocolate["Kinder chocolate"]
-  material_cashmere["Cashmere"]
   material_coloured_glass["Coloured glass"]
   material_lurex["Lurex thread"]
   material_satin["Satin"]
@@ -76,12 +85,9 @@ graph LR
   material_stainless_steel["Stainless steel"]
   object_disco_ball["Disco ball"]
   person_loz["Loz"]
-  portrait_considered_style["Quality pieces, worn with personality"]
-  portrait_light_at_home["Things that catch the light"]
   portrait_print_and_texture["Print, stripe and texture"]
   style_block_colour["Block colours"]
   style_bold_print["Bold multicoloured print"]
-  style_geometric_print["Geometric print"]
   style_shimmer["Shimmer and sheen"]
   work_chase["Chase by Giorgio Moroder"]
   person_loz -->|likes| material_coloured_glass
@@ -89,24 +95,17 @@ graph LR
   material_coloured_glass -->|has| colour_green
   person_loz -->|likes| brand_catbird
   person_loz -->|likes| food_kinder_chocolate
+  food_kinder_chocolate -->|is_a| category_food
   person_loz -->|likes| material_stainless_steel
   person_loz -->|likes| object_disco_ball
   person_loz -->|likes| work_chase
+  work_chase -->|is_a| category_music
   person_loz -->|likes| brand_st_agni
   brand_st_agni -->|is_a| category_fashion
   person_loz -->|likes| style_block_colour
   style_block_colour -->|relates_to| category_fashion
   person_loz -->|likes| brand_anine_bing
   brand_anine_bing -.->|is_a| category_fashion
-  brand_st_agni -->|signals| portrait_considered_style
-  brand_anine_bing -->|signals| portrait_considered_style
-  style_block_colour -->|signals| portrait_considered_style
-  material_stainless_steel -->|signals| portrait_considered_style
-  brand_catbird -->|signals| portrait_considered_style
-  material_coloured_glass -->|signals| portrait_light_at_home
-  object_disco_ball -->|signals| portrait_light_at_home
-  material_stainless_steel -->|signals| portrait_light_at_home
-  person_loz -->|likes| material_cashmere
   person_loz -->|likes| material_satin
   person_loz -->|likes| style_shimmer
   person_loz -->|likes| brand_bec_and_bridge
@@ -115,19 +114,18 @@ graph LR
   person_loz -->|likes| style_bold_print
   person_loz -->|likes| brand_camilla_and_marc
   brand_camilla_and_marc -->|is_a| category_fashion
-  person_loz -->|likes| style_geometric_print
   person_loz -->|likes| brand_blanca
   brand_blanca -->|is_a| category_fashion
   person_loz -->|likes| material_lurex
   material_lurex -->|has| style_shimmer
   material_satin -.->|has| style_shimmer
   style_bold_print -->|signals| portrait_print_and_texture
-  style_geometric_print -->|signals| portrait_print_and_texture
   material_seersucker -->|signals| portrait_print_and_texture
-  material_cashmere -->|signals| portrait_considered_style
-  style_shimmer -->|signals| portrait_light_at_home
-  material_satin -->|signals| portrait_light_at_home
-  material_lurex -->|signals| portrait_light_at_home
+  person_loz -->|likes| artist_ben_bohmer
+  artist_ben_bohmer -.->|is_a| category_music
+  person_loz -->|likes| category_travel
+  person_loz -->|likes| category_music
+  person_loz -->|likes| category_food
 ```
 
 Solid lines are first hand (her, or Krish). Dotted lines are researched or inferred.
@@ -136,31 +134,31 @@ Solid lines are first hand (her, or Krish). Dotted lines are researched or infer
 
 | Node | Kind | Affinity | Why |
 |---|---|---|---|
-| Anine Bing | Brand or maker | 1.00 | She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A) |
-| Coloured glass | Material | 0.97 | She likes coloured glass, green most of all |
-| Print, stripe and texture | Who she is | 0.96 | Print, stripe and texture links to Polka dots, and She owns an ivory satin blouse with black polka dots from Zara, size S |
-| St Agni | Brand or maker | 0.94 | She likes clothes from St Agni, the Australian label |
-| Disco ball | Kind of thing | 0.93 | She likes disco balls |
-| Chase by Giorgio Moroder | Song, album, book or film | 0.93 | She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack |
-| Catbird | Brand or maker | 0.91 | She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece |
-| Shimmer and sheen | Style | 0.84 | She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S |
-| Kinder chocolate | Food or drink | 0.80 | She likes Kinder chocolate |
-| Stainless steel | Material | 0.80 | She likes stainless steel at home: cutlery, plates and other homewares |
-| Green | Colour | 0.80 | She likes coloured glass, green most of all |
-| Block colours | Style | 0.74 | In clothes she goes for block colours |
-| Bec + Bridge | Brand or maker | 0.71 | She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4 |
-| Blanca | Brand or maker | 0.70 | She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S |
-| Camilla and Marc | Brand or maker | 0.68 | She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8 |
+| Chase by Giorgio Moroder | Song, album, book or film | 1.00 | She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack |
+| Anine Bing | Brand or maker | 0.98 | She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A) |
+| Coloured glass | Material | 0.95 | She likes coloured glass, green most of all |
+| Print, stripe and texture | Who she is | 0.94 | Print, stripe and texture links to Polka dots, and She owns an ivory satin blouse with black polka dots from Zara, size S |
+| St Agni | Brand or maker | 0.92 | She likes clothes from St Agni, the Australian label |
+| Disco ball | Kind of thing | 0.92 | She likes disco balls |
+| Catbird | Brand or maker | 0.89 | She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece |
+| Kinder chocolate | Food or drink | 0.85 | She likes Kinder chocolate |
+| Music | Gift category | 0.85 | They both love music |
+| Ben Böhmer | Artist | 0.84 | They met in Ibiza, watching Ben Böhmer play |
+| Shimmer and sheen | Style | 0.83 | She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S |
+| Food | Gift category | 0.81 | They are both serious foodies |
+| Stainless steel | Material | 0.79 | She likes stainless steel at home: cutlery, plates and other homewares |
+| Green | Colour | 0.78 | She likes coloured glass, green most of all |
+| Block colours | Style | 0.73 | In clothes she goes for block colours |
 
 ## Themes she keeps returning to
 
 - **Clothes**: Anine Bing, Bec + Bridge, Blanca, Camilla and Marc, St Agni, Block colours
 - **Australia**: Bec + Bridge, Blanca, Camilla and Marc, St Agni
+- **Music**: Ben Böhmer, Chase by Giorgio Moroder
 - **Shimmer and sheen**: Lurex thread, Satin
 - **Decor**: Coloured glass, Disco ball
 - **Homewares**: Coloured glass, Stainless steel
 - **The 1970s**: Disco ball, Chase by Giorgio Moroder
-- **Minimal, pared back**: Anine Bing, St Agni
 - **Disco**: Disco ball, Chase by Giorgio Moroder
 
 ## Research next (only when Krish asks for ideas)
@@ -170,16 +168,16 @@ High-affinity things the graph knows least about. The on-demand idea run (docs/i
 - Seersucker (material:seersucker): 1 known links
 - Cashmere (material:cashmere): 1 known links
 - Crochet (material:crochet): 1 known links
+- Kinder chocolate (food:kinder-chocolate): 3 known links
 - Lurex thread (material:lurex): 2 known links
-- Satin (material:satin): 2 known links
 
 ## Questions only Krish can answer
 
 Tell the orb, tagged Loz likes. Each answer becomes a first-hand link.
 
 - Is this her? Under the calm basics there is energy: the rock and roll edge of Anine Bing, the driving pulse of Chase, a disco ball's glitter. She likes things that turn a night up.
+- Food: what else does she love, beyond Kinder chocolate? One she would never choose helps too.
 - Is this right: Australia? It rests on observed evidence at confidence 0.6.
 - Is this right: Crochet? It rests on observed evidence at confidence 0.7.
 - Decor: what else does she love, beyond Disco ball? One she would never choose helps too.
 - Is this right: Check? It rests on observed evidence at confidence 0.6.
-- Is this right: Champagne? It rests on observed evidence at confidence 0.7.

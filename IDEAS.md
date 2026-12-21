@@ -6,7 +6,7 @@ As of 2026-12-21. Every idea serves something true about who she is (GRAPH.md, W
 
 ## 1. Anine Bing's Scott silk-blend shirt in champagne, size S, from Anine Bing at 3 Grosvenor Street, Mayfair
 
-Serves: Things that catch the light, Quality pieces, worn with personality. Size: medium. Score 1.60. [Link](https://www.aninebing.com/)
+Serves: Things that catch the light, Quality pieces, worn with personality. Size: medium. Score 1.57. [Link](https://www.aninebing.com/)
 
 A label she already wears, in the champagne sheen her wardrobe keeps returning to.
 
@@ -19,7 +19,7 @@ Evidence:
 
 ## 2. A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols
 
-Serves: Australian roots, Print, stripe and texture. Size: medium. Score 1.29. [Link](https://www.selfridges.com/GB/en/cat/bec-bridge/)
+Serves: Australian roots, Print, stripe and texture. Size: medium. Score 1.27. [Link](https://www.selfridges.com/GB/en/cat/bec-bridge/)
 
 An Australian label already in her wardrobe, in the kind of pattern she actually wears.
 
@@ -30,7 +30,7 @@ Evidence:
 
 ## 3. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon
 
-Serves: Things that catch the light. Size: big. Score 1.26. [Link](https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green)
+Serves: Things that catch the light. Size: big. Score 1.24. [Link](https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green)
 
 A lamp is green glass doing what she loves it for: light passing through colour, at home.
 
@@ -43,43 +43,77 @@ Evidence:
 
 ## 4. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up
 
-Serves: Simplicity with an edge, Playful, and makes others play. Size: small. Score 1.19.
+Serves: Simplicity with an edge, Playful, and makes others play. Size: small. Score 1.23.
 
 Evidence:
-- Disco ball: She likes disco balls
 - Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+- Disco ball: She likes disco balls
 - Playful, interactive: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
 
-## 5. A St Agni piece in a block colour
+## 5. Two tickets to see Ben Böhmer live at the open-air Vrachon Theater in Athens on Sunday 27 June 2027, given in London as a card, with Krish planning the trip and the food around it
 
-Serves: Quality pieces, worn with personality. Size: medium. Score 1.05.
+Serves: Travel, music and food, together, Simplicity with an edge, Designs for others, rarely the guest. Size: small. Score 1.06. [Link](https://ra.co/events/2612621)
+
+The artist they met to, on a summer night outdoors, in a new place: the next chapter of how they started, with nothing to pack or break.
+
+First-release tickets were EUR 32.75 each on RA on 21 Dec 2026. Check whether Greece is already one of their 25 countries.
+
+Evidence:
+- Ben Böhmer: They met in Ibiza, watching Ben Böhmer play
+- Travel: They travel the world together: 25 countries so far, and they have lived in three countries together
+- Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027: Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027 is by Ben Böhmer, and They met in Ibiza, watching Ben Böhmer play
+
+## 6. A St Agni piece in a block colour
+
+Serves: Quality pieces, worn with personality. Size: medium. Score 1.03.
 
 Evidence:
 - St Agni: She likes clothes from St Agni, the Australian label
 - Block colours: In clothes she goes for block colours
 - Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 6. A well made stainless steel homewares piece: a cutlery set or serving plates
+## 7. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them
 
-Serves: Quality pieces, worn with personality. Size: medium. Score 0.76.
+Serves: Playful, and makes others play. Size: small. Score 0.93. [Link](https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us)
+
+A small, unpretentious joy chosen exactly right, with a wink in how she finds it.
+
+Plain Kinder Chocolate only: no gluten ingredients listed. Never Bueno or the Cereals bar, which contain wheat. Read the label for may-contain warnings.
+
+Evidence:
+- Kinder chocolate: She likes Kinder chocolate
+- Food: They are both serious foodies
+
+## 8. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
+
+Serves: Simplicity with an edge. Size: small. Score 0.75.
+
+Evidence:
+- Music: They both love music
+- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+- Midnight Express soundtrack (1978): Midnight Express soundtrack (1978) includes Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+
+## 9. A well made stainless steel homewares piece: a cutlery set or serving plates
+
+Serves: Quality pieces, worn with personality. Size: medium. Score 0.74.
 
 Evidence:
 - Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
 - Hosting, bringing people together: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
 - Homewares: Homewares goes with Stainless steel, and She likes stainless steel at home: cutlery, plates and other homewares
 
-## 7. A mid-century Murano sommerso vase with green layered through clear glass
+## 10. A mid-century Murano sommerso vase with green layered through clear glass
 
-Serves: Things that catch the light. Size: medium. Score 0.68. [Link](https://www.originalmuranoglass.com/sommerso-collections/results,89-168/)
+Serves: Things that catch the light. Size: medium. Score 0.66. [Link](https://www.originalmuranoglass.com/sommerso-collections/results,89-168/)
 
 Evidence:
 - Coloured glass: She likes coloured glass, green most of all
 - Green: She likes coloured glass, green most of all
 - Murano sommerso glass vase: Murano sommerso glass vase has Coloured glass, and She likes coloured glass, green most of all
 
-## 8. A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York
+## 11. A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York
 
-Serves: Print, stripe and texture. Size: medium. Score 0.66. [Link](https://www.libertylondon.com/)
+Serves: Print, stripe and texture. Size: medium. Score 0.65. [Link](https://www.libertylondon.com/)
 
 Print is how she dresses, silk is light and unbreakable, and Liberty is London in one object.
 
@@ -89,48 +123,21 @@ Evidence:
 - Bold multicoloured print: She owns a button-front piece in a bold, multicoloured patchwork print / She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
 - Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 9. A piece of Catbird jewellery
+## 12. A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives
 
-Serves: Quality pieces, worn with personality. Size: medium. Score 0.65.
-
-Evidence:
-- Catbird: She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece
-- Jewellery: Jewellery includes Catbird, and She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece
-
-## 10. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them
-
-Serves: Playful, and makes others play. Size: small. Score 0.56. [Link](https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us)
-
-A small, unpretentious joy chosen exactly right, with a wink in how she finds it.
-
-Plain Kinder Chocolate only: no gluten ingredients listed. Never Bueno or the Cereals bar, which contain wheat. Read the label for may-contain warnings.
+Serves: Designs for others, rarely the guest. Size: medium. Score 0.55.
 
 Evidence:
-- Kinder chocolate: She likes Kinder chocolate
-- Food: Food includes Kinder chocolate, and She likes Kinder chocolate
-
-## 11. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan
-
-Serves: Designs for others, rarely the guest. Size: medium. Score 0.56.
-
-Evidence:
+- Food: They are both serious foodies
 - The details most people never see: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / She owned the vendor and load-in schedule for the engagement party
 - Being seen and cared for: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
-- Experiences: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / Skills she lists: experiential marketing, experience design, guest experience, brand development
-
-## 12. A disco ball for the home
-
-Serves: Playful, and makes others play, Things that catch the light. Size: small. Score 0.42.
-
-Evidence:
-- Disco ball: She likes disco balls
-- Playful, interactive: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
-- Decor: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
 
 ## What to explore next
 
 Directions no idea serves yet. They become ideas only when Krish asks (docs/ideate.md).
 
+- Serve: Travel, music and food, together: Something that goes back to how they met: Ben Böhmer, Ibiza, a dance floor
+- Serve: Travel, music and food, together: The next chapter of their story: a trip, a show or a meal somewhere new, given as a promise in a card
 - Serve: Print, stripe and texture: A piece with a confident print, stripe or texture from a label she wears
 - Serve: Says it straight: A card or note that says the true thing plainly, no gushing
 - Serve: Australian roots: A piece from an Australian label she already wears
@@ -138,15 +145,15 @@ Directions no idea serves yet. They become ideas only when Krish asks (docs/idea
 - Serve: Things that catch the light: A piece with sheen or shimmer: satin, silk, lurex or a crystal detail
 - Serve: Things that catch the light: One beautiful object for home that works with light: glass, mirror or a lamp
 - Lookalike: Mejuri: like Catbird
-- Serve: Simplicity with an edge: A night that turns up: music, light, somewhere to dance or listen
-- Serve: Simplicity with an edge: Music with a pulse, given as an evening rather than an object
-- Serve: Designs for others, rarely the guest: An experience where every detail is handled for her and she only has to turn up
+- Serve: Quality pieces, worn with personality: One quality piece from a label she already wears, chosen with some personality
 
 ## Ruled out, and why
 
+- A piece of jewellery engraved with the date of the engagement party (The next jewellery Krish gives her should be an engagement ring, so no other jewellery for now)
 - A paid membership to A Media Operator, one of the publications her brief reads for how media businesses work (rejected by Claude: a work gift that serves nothing in who she is)
 - Tickets to a creator or media conference she would not book for herself (rejected by Claude: a work gift that serves nothing in who she is)
 - A box of pastries from a famous New York bakery (Gluten intolerant, not coeliac: a shared buffet is fine, but any food gift must be gluten free)
+- A piece of Catbird jewellery (The next jewellery Krish gives her should be an engagement ring, so no other jewellery for now)
 - A small gold Catbird piece set with a green stone (rejected by Krish: "A green catbird item is a stupid idea" (21 Dec 2026): it glues green from her glass onto Catbird)
 - A clean, minimal Anine Bing or St Agni piece in one block of green (rejected by Claude: the same mistake: green is her colour in glass, not in clothes)
 - A Catbird Forever bracelet: a fine 14k gold chain welded on at Catbird in New York, booked for when she lands and given in London as a card that says so (rejected by Krish: "I don't think she regards bracelets as super valuable. She got my niece catbird bracelets." (21 Dec 2026))

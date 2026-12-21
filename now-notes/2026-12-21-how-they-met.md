@@ -1,0 +1,3 @@
+Status: Added what Krish told us: they met in Ibiza watching Ben Böhmer, have been to 25 countries and lived in three together, love music and are serious foodies. A new portrait statement, travel, music and food together (0.9). A rule from Krish: the next jewellery is an engagement ring, so every other jewellery idea is now ruled out automatically. Idea added: two tickets to Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027 (first release EUR 32.75 on RA). 56 tests pass.
+Next: Krish says whether Greece is already one of their 25 countries and the year they met; then the pick is final.
+North Star check (2026-12-21): first-hand links grew; number still proposed.

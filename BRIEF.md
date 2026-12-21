@@ -6,6 +6,7 @@ As of 2026-12-21. Generated from the graph each week. If you are an AI tool help
 
 ## Who she is
 
+- **Travel, music and food, together** (90% sure). Their life together is travel, music and food: they met in Ibiza watching Ben Böhmer, have been to 25 countries together and have lived in three. For a gift: The next chapter of their story: a trip, a show or a meal somewhere new, given as a promise in a card; Something that goes back to how they met: Ben Böhmer, Ibiza, a dance floor. Avoid: Jewellery: the next piece should be an engagement ring.
 - **Designs for others, rarely the guest** (80% sure). She designs experiences for other people down to the details most people never see, so she rarely gets to be the guest herself. For a gift: An experience where every detail is handled for her and she only has to turn up; Being looked after with the same care she gives others. Avoid: Anything that gives her work: planning, assembling, hosting.
 - **Print, stripe and texture** (80% sure). Her wardrobe is full of print, stripe and texture: polka dots, pinstripes, a honeycomb print, a bold multicoloured patchwork, seersucker, crochet and check. Pattern is part of how she dresses. For a gift: A piece with a confident print, stripe or texture from a label she wears. Avoid: Another plain basic she already has.
 - **Australian roots** (70% sure). Her wardrobe is full of Australian labels (St Agni, Bec + Bridge, Camilla and Marc, Blanca), she studied in Melbourne and goes by Loz. She very likely grew up in Australia and still dresses like it. For a gift: A piece from an Australian label she already wears; A taste of home, if Krish confirms she is Australian.
@@ -32,19 +33,23 @@ From Krish's photos of her wardrobe labels, 21 Dec 2026.
 
 ## What she loves, as named
 
+- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
 - Anine Bing: She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A)
 - Coloured glass: She likes coloured glass, green most of all
 - St Agni: She likes clothes from St Agni, the Australian label
 - Disco ball: She likes disco balls
-- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
 - Catbird: She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece
-- Shimmer and sheen: She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Kinder chocolate: She likes Kinder chocolate
+- Music: They both love music
+- Ben Böhmer: They met in Ibiza, watching Ben Böhmer play
+- Shimmer and sheen: She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
+- Food: They are both serious foodies
 - Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
 - Green (in Coloured glass only): She likes coloured glass, green most of all
 - Block colours (in Clothes only): In clothes she goes for block colours
 - Bec + Bridge: She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4
 - Blanca: She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
+- Travel: They travel the world together: 25 countries so far, and they have lived in three countries together
 - Camilla and Marc: She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
 - Lurex thread (in Clothes only): She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Satin (in Clothes only): She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns an ivory satin blouse with black polka dots from Zara, size S
@@ -65,6 +70,7 @@ From Krish's photos of her wardrobe labels, 21 Dec 2026.
 ## Rules every idea must pass
 
 - Food must be gluten free: Gluten intolerant, not coeliac: a shared buffet is fine, but any food gift must be gluten free.
+- Jewellery must be an engagement ring: The next jewellery Krish gives her should be an engagement ring, so no other jewellery for now.
 - One idea, one reason. Never glue two of her likes into one object (a green Catbird piece is the standing example of what not to do). An evening or experience may bring several of her likes together.
 - Keep a like where it was seen: a like marked "only" above does not carry into other categories.
 - Something she would plausibly choose herself, done better, and real: a named thing, place or experience, with a link where one exists.
@@ -84,14 +90,14 @@ Already rejected, never propose again in other words:
 2. A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols. Serves: Australian roots, Print, stripe and texture. An Australian label already in her wardrobe, in the kind of pattern she actually wears. https://www.selfridges.com/GB/en/cat/bec-bridge/
 3. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon. Serves: Things that catch the light. A lamp is green glass doing what she loves it for: light passing through colour, at home. https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green
 4. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up. Serves: Simplicity with an edge, Playful, and makes others play.
-5. A St Agni piece in a block colour. Serves: Quality pieces, worn with personality.
-6. A well made stainless steel homewares piece: a cutlery set or serving plates. Serves: Quality pieces, worn with personality.
-7. A mid-century Murano sommerso vase with green layered through clear glass. Serves: Things that catch the light. https://www.originalmuranoglass.com/sommerso-collections/results,89-168/
-8. A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York. Serves: Print, stripe and texture. Print is how she dresses, silk is light and unbreakable, and Liberty is London in one object. https://www.libertylondon.com/
-9. A piece of Catbird jewellery. Serves: Quality pieces, worn with personality.
-10. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them. Serves: Playful, and makes others play. A small, unpretentious joy chosen exactly right, with a wink in how she finds it. https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us
-11. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan. Serves: Designs for others, rarely the guest.
-12. A disco ball for the home. Serves: Playful, and makes others play, Things that catch the light.
+5. Two tickets to see Ben Böhmer live at the open-air Vrachon Theater in Athens on Sunday 27 June 2027, given in London as a card, with Krish planning the trip and the food around it. Serves: Travel, music and food, together, Simplicity with an edge, Designs for others, rarely the guest. The artist they met to, on a summer night outdoors, in a new place: the next chapter of how they started, with nothing to pack or break. https://ra.co/events/2612621
+6. A St Agni piece in a block colour. Serves: Quality pieces, worn with personality.
+7. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them. Serves: Playful, and makes others play. A small, unpretentious joy chosen exactly right, with a wink in how she finds it. https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us
+8. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder. Serves: Simplicity with an edge.
+9. A well made stainless steel homewares piece: a cutlery set or serving plates. Serves: Quality pieces, worn with personality.
+10. A mid-century Murano sommerso vase with green layered through clear glass. Serves: Things that catch the light. https://www.originalmuranoglass.com/sommerso-collections/results,89-168/
+11. A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York. Serves: Print, stripe and texture. Print is how she dresses, silk is light and unbreakable, and Liberty is London in one object. https://www.libertylondon.com/
+12. A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives. Serves: Designs for others, rarely the guest.
 
 Also on file:
 
@@ -102,12 +108,11 @@ Also on file:
 - A box of the Australian pantry things she grew up with, every item a gluten-free version. Serves: Australian roots, Playful, and makes others play.
 - A bottle from an Australian maker to open together. Serves: Australian roots.
 - A night at a small hotel famous for its service, so she is the guest for once. Serves: Designs for others, rarely the guest.
-- The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder. Serves: Simplicity with an edge.
-- A piece of jewellery engraved with the date of the engagement party. Serves: Quality pieces, worn with personality.
+- A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan. Serves: Designs for others, rarely the guest.
+- A disco ball for the home. Serves: Playful, and makes others play, Things that catch the light.
 - Fresh flowers every week for a month, arranged rather than bunched. Serves: Designs for others, rarely the guest.
 - A small dinner for her closest friends in New York, all gluten free, with her doing nothing. Serves: Designs for others, rarely the guest.
 - A gluten-free baking or pasta class together. Serves: Playful, and makes others play.
-- A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives. Serves: Designs for others, rarely the guest.
 - A piece of green coloured glass for the home: a vase, carafe or set of tumblers. Serves: Things that catch the light.
 - Something to host with at home: a statement serving board or table linens from a design-led maker. Serves: Quality pieces, worn with personality.
 - Tickets to an immersive theatre show or experience in New York, the kind she would study as well as enjoy. Serves: Simplicity with an edge, Playful, and makes others play.
@@ -126,11 +131,11 @@ Also on file:
 ## Not known yet (ask Krish rather than assume)
 
 - Is this her? Under the calm basics there is energy: the rock and roll edge of Anine Bing, the driving pulse of Chase, a disco ball's glitter. She likes things that turn a night up.
+- Food: what else does she love, beyond Kinder chocolate? One she would never choose helps too.
 - Is this right: Australia? It rests on observed evidence at confidence 0.6.
 - Is this right: Crochet? It rests on observed evidence at confidence 0.7.
 - Decor: what else does she love, beyond Disco ball? One she would never choose helps too.
 - Is this right: Check? It rests on observed evidence at confidence 0.6.
-- Is this right: Champagne? It rests on observed evidence at confidence 0.7.
 
 ## How to answer
 

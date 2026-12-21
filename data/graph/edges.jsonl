@@ -142,3 +142,21 @@
 {"src": "brand:camilla-and-marc", "rel": "signals", "dst": "portrait:australian-roots", "basis": "interpreted", "evidence": ["Camilla and Marc is a Sydney label"], "confidence": 0.8, "added": "2026-12-21"}
 {"src": "brand:blanca", "rel": "signals", "dst": "portrait:australian-roots", "basis": "interpreted", "evidence": ["Blanca is designed in Australia"], "confidence": 0.8, "added": "2026-12-21"}
 {"src": "person:loz", "rel": "dislikes", "dst": "object:bracelet", "basis": "observed", "evidence": ["ks-bracelets"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "did", "dst": "event:how-they-met", "basis": "observed", "evidence": ["ks-met-ibiza"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "event:how-they-met", "rel": "from", "dst": "place:ibiza", "basis": "observed", "evidence": ["ks-met-ibiza"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "event:how-they-met", "rel": "relates_to", "dst": "artist:ben-bohmer", "basis": "observed", "evidence": ["ks-met-ibiza"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "event:how-they-met", "rel": "relates_to", "dst": "person:krish", "basis": "observed", "evidence": ["ks-met-ibiza"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "artist:ben-bohmer", "basis": "observed", "evidence": ["ks-met-ibiza"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "artist:ben-bohmer", "rel": "is_a", "dst": "category:music", "basis": "researched", "evidence": ["https://ra.co/dj/benbohmer"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "category:travel", "basis": "observed", "evidence": ["ks-travel"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "category:music", "basis": "observed", "evidence": ["ks-music"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "category:food", "basis": "observed", "evidence": ["ks-foodies"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "needs", "dst": "object:engagement-ring", "basis": "observed", "evidence": ["ks-ring-next"], "confidence": 1.0, "added": "2026-12-21", "scope": "category:jewellery"}
+{"src": "experience:ben-bohmer-athens-2027", "rel": "by", "dst": "artist:ben-bohmer", "basis": "researched", "evidence": ["https://ra.co/events/2612621"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "experience:ben-bohmer-athens-2027", "rel": "from", "dst": "place:athens", "basis": "researched", "evidence": ["https://ra.co/events/2612621"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "experience:ben-bohmer-athens-2027", "rel": "is_a", "dst": "category:experience", "basis": "researched", "evidence": ["https://ra.co/events/2612621"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "event:how-they-met", "rel": "signals", "dst": "portrait:shared-adventures", "basis": "interpreted", "evidence": ["They met in Ibiza on a dance floor, watching Ben Böhmer"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "category:travel", "rel": "signals", "dst": "portrait:shared-adventures", "basis": "interpreted", "evidence": ["Twenty-five countries together and three homes in three countries"], "confidence": 0.95, "added": "2026-12-21"}
+{"src": "category:music", "rel": "signals", "dst": "portrait:shared-adventures", "basis": "interpreted", "evidence": ["Music is how their story started"], "confidence": 0.85, "added": "2026-12-21"}
+{"src": "category:food", "rel": "signals", "dst": "portrait:shared-adventures", "basis": "interpreted", "evidence": ["They are both serious foodies"], "confidence": 0.85, "added": "2026-12-21"}
+{"src": "artist:ben-bohmer", "rel": "signals", "dst": "portrait:shared-adventures", "basis": "interpreted", "evidence": ["The artist playing when they met"], "confidence": 0.9, "added": "2026-12-21"}

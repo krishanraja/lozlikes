@@ -88,3 +88,10 @@
 {"id": "colour:champagne", "type": "colour", "label": "Champagne"}
 {"id": "portrait:print-and-texture", "type": "portrait", "label": "Print, stripe and texture"}
 {"id": "object:bracelet", "type": "object", "label": "Bracelets"}
+{"id": "artist:ben-bohmer", "type": "artist", "label": "Ben Böhmer"}
+{"id": "place:ibiza", "type": "place", "label": "Ibiza"}
+{"id": "event:how-they-met", "type": "event", "label": "How they met, in Ibiza"}
+{"id": "object:engagement-ring", "type": "object", "label": "An engagement ring"}
+{"id": "portrait:shared-adventures", "type": "portrait", "label": "Travel, music and food, together"}
+{"id": "place:athens", "type": "place", "label": "Athens"}
+{"id": "experience:ben-bohmer-athens-2027", "type": "experience", "label": "Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027"}
