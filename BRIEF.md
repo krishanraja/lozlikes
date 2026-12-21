@@ -46,10 +46,10 @@ From Krish's photos of her wardrobe labels, 21 Dec 2026.
 - Food: They are both serious foodies
 - Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
 - Green (in Coloured glass only): She likes coloured glass, green most of all
+- Travel: They travel the world together: 25 countries so far, and they have lived in three countries together
 - Block colours (in Clothes only): In clothes she goes for block colours
 - Bec + Bridge: She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4
 - Blanca: She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
-- Travel: They travel the world together: 25 countries so far, and they have lived in three countries together
 - Camilla and Marc: She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
 - Lurex thread (in Clothes only): She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Satin (in Clothes only): She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns an ivory satin blouse with black polka dots from Zara, size S
@@ -97,7 +97,7 @@ Already rejected, never propose again in other words:
 9. A well made stainless steel homewares piece: a cutlery set or serving plates. Serves: Quality pieces, worn with personality.
 10. A mid-century Murano sommerso vase with green layered through clear glass. Serves: Things that catch the light. https://www.originalmuranoglass.com/sommerso-collections/results,89-168/
 11. A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York. Serves: Print, stripe and texture. Print is how she dresses, silk is light and unbreakable, and Liberty is London in one object. https://www.libertylondon.com/
-12. A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives. Serves: Designs for others, rarely the guest.
+12. A Ben Böhmer album on vinyl, wrapped for Christmas Day, with the two Athens tickets and a note tucked inside the sleeve: country 26. Serves: Travel, music and food, together, Says it straight. Something real to unwrap in front of the family, with the trip hidden inside it: the artist they met to, the next country they will see together. https://ra.co/events/2612621
 
 Also on file:
 
@@ -113,6 +113,7 @@ Also on file:
 - Fresh flowers every week for a month, arranged rather than bunched. Serves: Designs for others, rarely the guest.
 - A small dinner for her closest friends in New York, all gluten free, with her doing nothing. Serves: Designs for others, rarely the guest.
 - A gluten-free baking or pasta class together. Serves: Playful, and makes others play.
+- A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives. Serves: Designs for others, rarely the guest.
 - A piece of green coloured glass for the home: a vase, carafe or set of tumblers. Serves: Things that catch the light.
 - Something to host with at home: a statement serving board or table linens from a design-led maker. Serves: Quality pieces, worn with personality.
 - Tickets to an immersive theatre show or experience in New York, the kind she would study as well as enjoy. Serves: Simplicity with an edge, Playful, and makes others play.

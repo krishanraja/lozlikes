@@ -160,3 +160,5 @@
 {"src": "category:music", "rel": "signals", "dst": "portrait:shared-adventures", "basis": "interpreted", "evidence": ["Music is how their story started"], "confidence": 0.85, "added": "2026-12-21"}
 {"src": "category:food", "rel": "signals", "dst": "portrait:shared-adventures", "basis": "interpreted", "evidence": ["They are both serious foodies"], "confidence": 0.85, "added": "2026-12-21"}
 {"src": "artist:ben-bohmer", "rel": "signals", "dst": "portrait:shared-adventures", "basis": "interpreted", "evidence": ["The artist playing when they met"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "place:athens", "rel": "part_of", "dst": "place:greece", "basis": "inferred", "evidence": ["Athens is the capital of Greece"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "place:greece", "rel": "relates_to", "dst": "category:travel", "basis": "observed", "evidence": ["ks-greece-new"], "confidence": 1.0, "added": "2026-12-21"}

@@ -2,7 +2,7 @@
 
 # The graph of Loz
 
-As of 2026-12-21: 97 nodes, 162 links (inferred 12, interpreted 44, observed 78, researched 28), 56 first-hand links from her, 40 observations.
+As of 2026-12-21: 98 nodes, 164 links (inferred 13, interpreted 44, observed 79, researched 28), 56 first-hand links from her, 41 observations.
 
 ## Who she is
 
@@ -138,17 +138,17 @@ Solid lines are first hand (her, or Krish). Dotted lines are researched or infer
 | Anine Bing | Brand or maker | 0.98 | She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A) |
 | Coloured glass | Material | 0.95 | She likes coloured glass, green most of all |
 | Print, stripe and texture | Who she is | 0.94 | Print, stripe and texture links to Polka dots, and She owns an ivory satin blouse with black polka dots from Zara, size S |
-| St Agni | Brand or maker | 0.92 | She likes clothes from St Agni, the Australian label |
+| St Agni | Brand or maker | 0.93 | She likes clothes from St Agni, the Australian label |
 | Disco ball | Kind of thing | 0.92 | She likes disco balls |
-| Catbird | Brand or maker | 0.89 | She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece |
+| Catbird | Brand or maker | 0.90 | She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece |
 | Kinder chocolate | Food or drink | 0.85 | She likes Kinder chocolate |
 | Music | Gift category | 0.85 | They both love music |
-| Ben Böhmer | Artist | 0.84 | They met in Ibiza, watching Ben Böhmer play |
+| Ben Böhmer | Artist | 0.83 | They met in Ibiza, watching Ben Böhmer play |
 | Shimmer and sheen | Style | 0.83 | She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S |
 | Food | Gift category | 0.81 | They are both serious foodies |
 | Stainless steel | Material | 0.79 | She likes stainless steel at home: cutlery, plates and other homewares |
 | Green | Colour | 0.78 | She likes coloured glass, green most of all |
-| Block colours | Style | 0.73 | In clothes she goes for block colours |
+| Travel | Gift category | 0.73 | They travel the world together: 25 countries so far, and they have lived in three countries together |
 
 ## Themes she keeps returning to
 

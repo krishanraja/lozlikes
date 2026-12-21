@@ -52,11 +52,11 @@ Evidence:
 
 ## 5. Two tickets to see Ben Böhmer live at the open-air Vrachon Theater in Athens on Sunday 27 June 2027, given in London as a card, with Krish planning the trip and the food around it
 
-Serves: Travel, music and food, together, Simplicity with an edge, Designs for others, rarely the guest. Size: small. Score 1.06. [Link](https://ra.co/events/2612621)
+Serves: Travel, music and food, together, Simplicity with an edge, Designs for others, rarely the guest. Size: small. Score 1.07. [Link](https://ra.co/events/2612621)
 
 The artist they met to, on a summer night outdoors, in a new place: the next chapter of how they started, with nothing to pack or break.
 
-First-release tickets were EUR 32.75 each on RA on 21 Dec 2026. Check whether Greece is already one of their 25 countries.
+Greece would be country 26 for them. First-release tickets were EUR 32.75 each on RA on 21 Dec 2026.
 
 Evidence:
 - Ben Böhmer: They met in Ibiza, watching Ben Böhmer play
@@ -86,7 +86,7 @@ Evidence:
 
 ## 8. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
 
-Serves: Simplicity with an edge. Size: small. Score 0.75.
+Serves: Simplicity with an edge. Size: small. Score 0.74.
 
 Evidence:
 - Music: They both love music
@@ -104,7 +104,7 @@ Evidence:
 
 ## 10. A mid-century Murano sommerso vase with green layered through clear glass
 
-Serves: Things that catch the light. Size: medium. Score 0.66. [Link](https://www.originalmuranoglass.com/sommerso-collections/results,89-168/)
+Serves: Things that catch the light. Size: medium. Score 0.67. [Link](https://www.originalmuranoglass.com/sommerso-collections/results,89-168/)
 
 Evidence:
 - Coloured glass: She likes coloured glass, green most of all
@@ -123,22 +123,26 @@ Evidence:
 - Bold multicoloured print: She owns a button-front piece in a bold, multicoloured patchwork print / She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
 - Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 12. A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives
+## 12. A Ben Böhmer album on vinyl, wrapped for Christmas Day, with the two Athens tickets and a note tucked inside the sleeve: country 26
 
-Serves: Designs for others, rarely the guest. Size: medium. Score 0.55.
+Serves: Travel, music and food, together, Says it straight. Size: small. Score 0.56. [Link](https://ra.co/events/2612621)
+
+Something real to unwrap in front of the family, with the trip hidden inside it: the artist they met to, the next country they will see together.
+
+Phone ahead to Phonica Records (Soho) or Rough Trade for stock. Choose the album from the year they met.
 
 Evidence:
-- Food: They are both serious foodies
-- The details most people never see: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / She owned the vendor and load-in schedule for the engagement party
-- Being seen and cared for: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
+- Music: They both love music
+- Ben Böhmer: They met in Ibiza, watching Ben Böhmer play
+- Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027: Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027 is by Ben Böhmer, and They met in Ibiza, watching Ben Böhmer play
 
 ## What to explore next
 
 Directions no idea serves yet. They become ideas only when Krish asks (docs/ideate.md).
 
+- Serve: Print, stripe and texture: A piece with a confident print, stripe or texture from a label she wears
 - Serve: Travel, music and food, together: Something that goes back to how they met: Ben Böhmer, Ibiza, a dance floor
 - Serve: Travel, music and food, together: The next chapter of their story: a trip, a show or a meal somewhere new, given as a promise in a card
-- Serve: Print, stripe and texture: A piece with a confident print, stripe or texture from a label she wears
 - Serve: Says it straight: A card or note that says the true thing plainly, no gushing
 - Serve: Australian roots: A piece from an Australian label she already wears
 - Serve: Australian roots: A taste of home, if Krish confirms she is Australian

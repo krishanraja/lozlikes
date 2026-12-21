@@ -38,3 +38,4 @@
 {"id": "ks-music", "observed": "2026-12-21", "source": "krish-said", "kind": "like", "text": "They both love music.", "evidence": "Krish, in a Claude session, 21 Dec 2026"}
 {"id": "ks-foodies", "observed": "2026-12-21", "source": "krish-said", "kind": "like", "text": "They are both serious foodies.", "evidence": "Krish, in a Claude session, 21 Dec 2026"}
 {"id": "ks-ring-next", "observed": "2026-12-21", "source": "krish-said", "kind": "constraint", "text": "The next jewellery Krish gives her should be an engagement ring, so no other jewellery for now.", "evidence": "Krish, in a Claude session, 21 Dec 2026"}
+{"id": "ks-greece-new", "observed": "2026-12-21", "source": "krish-said", "kind": "fact", "text": "Greece is not yet one of the 25 countries they have been to together.", "evidence": "Krish, in a Claude session, 21 Dec 2026"}
