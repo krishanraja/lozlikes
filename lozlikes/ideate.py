@@ -164,15 +164,24 @@ def seeds(g: Graph, aff: dict[str, float], ideas: list[Idea], limit: int = 12) -
     idea_nodes = {n for i in ideas for n in i.links}
     out: list[Seed] = []
 
-    # Lookalikes: near her in the graph, never named by her, not yet in an idea.
+    # Lookalikes: never named by her, not yet in an idea, and either researched
+    # as similar to something she likes, or sharing a quality with it. A maker
+    # or an album is a parent, not a lookalike, so `by` and `part_of` do not count.
     for nid, ent in g.entities.items():
         if ent.type not in GIFTABLE_TYPES or nid in liked or nid in idea_nodes or aff.get(nid, 0) <= 0:
             continue
-        via = sorted({m for _, m in g.neighbours(nid) if m in liked})
-        if not via:
+        similar = sorted({m for e, m in g.neighbours(nid) if m in liked and e.rel == "similar_to"})
+        if similar:
+            out.append(Seed("lookalike", f"{ent.label}: like {', '.join(g.label(v) for v in similar)}",
+                            (nid, *similar), aff[nid]))
             continue
-        out.append(Seed("lookalike", f"{ent.label}: close to {', '.join(g.label(v) for v in via)}",
-                        (nid, *via), aff[nid]))
+        attrs = {m for e, m in g.neighbours(nid) if g.entities[m].type in ("material", "colour", "style", "era")
+                 and e.rel in ("has", "relates_to")}
+        shared = sorted({x for a in attrs for e, x in g.neighbours(a) if x in liked and x != nid
+                         and g.entities[x].type in GIFTABLE_TYPES})
+        if shared:
+            out.append(Seed("lookalike", f"{ent.label}: shares {', '.join(sorted(g.label(a) for a in attrs))} "
+                            f"with {', '.join(g.label(v) for v in shared)}", (nid, *shared), aff[nid] * 0.8))
 
     # Bridges: an attribute she loves carried into a category she loves, where
     # nothing she likes already has both.

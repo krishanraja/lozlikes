@@ -85,3 +85,14 @@ def test_the_repository_ideas_rank_and_the_gluten_idea_is_ruled_out(config):
     picked, out = ideate.rank_ideas(ideas, g, aff, 12, 0.5)
     assert len(picked) == 12
     assert "nyc-bakery" in {i.id for i, _ in out}
+
+
+def test_a_maker_is_not_a_lookalike_but_a_similar_brand_is(tmp_path):
+    root = repo(tmp_path, [point("p-one")],
+                [ent("food:choc", "Choc"), ent("brand:maker", "Maker"), ent("brand:a", "A"), ent("brand:twin", "Twin")],
+                [edge(LOZ, "likes", "food:choc"), edge("food:choc", "by", "brand:maker"),
+                 edge(LOZ, "likes", "brand:a"),
+                 edge("brand:a", "similar_to", "brand:twin", basis="researched", evidence=("https://example.com",))])
+    g, ideas, aff = loaded(root)
+    looks = [s.text for s in ideate.seeds(g, aff, ideas) if s.kind == "lookalike"]
+    assert looks == ["Twin: like A"]

@@ -120,12 +120,11 @@ The weekly session turns the best of these into concrete ideas. So can you.
 - Bridge: Decor in Stainless steel
 - Bridge: Decor in Block colours
 - Bridge: Homewares in Block colours
-- Lookalike: Ferrero: close to Kinder chocolate
-- Lookalike: Mejuri: close to Catbird
+- Lookalike: Mejuri: like Catbird
 - Bridge: Clothes in The 1970s
 - Bridge: Clothes in New York
-- Lookalike: Reformation: close to Anine Bing
-- Lookalike: Sezane: close to Anine Bing
+- Lookalike: Reformation: like Anine Bing
+- Lookalike: Sezane: like Anine Bing
 
 ## Ruled out
 
