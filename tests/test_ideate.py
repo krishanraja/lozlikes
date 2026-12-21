@@ -1,4 +1,4 @@
-from lozlikes import cli, graph, ideate
+from lozlikes import cli, graph, ideate, portrait
 
 from .conftest import ROOT
 from .helpers import edge, ent, idea, point, repo
@@ -40,37 +40,6 @@ def test_diversity_stops_the_list_repeating_one_node(tmp_path):
     assert [r.idea.id for r in ideate.rank_ideas(ideas, g, aff, 2, 0.0)[0]] == ["a1", "a2"]
 
 
-def test_a_crossover_seed_combines_two_likes_that_share_a_theme(tmp_path):
-    root = repo(tmp_path, [point("p-one")],
-                [ent("object:disco-ball", "Disco ball"), ent("material:glass", "Coloured glass"), ent("category:decor", "Decor")],
-                [edge(LOZ, "likes", "object:disco-ball"), edge(LOZ, "likes", "material:glass"),
-                 edge("object:disco-ball", "is_a", "category:decor"), edge("material:glass", "relates_to", "category:decor")])
-    g, ideas, aff = loaded(root)
-    texts = [s.text for s in ideate.seeds(g, aff, ideas) if s.kind == "cross"]
-    assert texts == ["Coloured glass with Disco ball (both Decor)"]
-
-
-def test_a_seed_an_idea_already_covers_is_dropped(tmp_path):
-    root = repo(tmp_path, [point("p-one")],
-                [ent("object:a"), ent("material:b"), ent("category:decor")],
-                [edge(LOZ, "likes", "object:a"), edge(LOZ, "likes", "material:b"),
-                 edge("object:a", "is_a", "category:decor"), edge("material:b", "relates_to", "category:decor")],
-                [idea("both", ["material:b", "object:a", "category:decor"])])
-    g, ideas, aff = loaded(root)
-    assert not [s for s in ideate.seeds(g, aff, ideas) if s.kind == "cross"]
-
-
-def test_a_material_never_bridges_into_music(tmp_path):
-    root = repo(tmp_path, [point("p-one")],
-                [ent("material:steel"), ent("category:music"), ent("category:homewares"), ent("work:song")],
-                [edge(LOZ, "likes", "material:steel"), edge(LOZ, "likes", "work:song"),
-                 edge("work:song", "is_a", "category:music"), edge(LOZ, "likes", "category:homewares")])
-    g, ideas, aff = loaded(root)
-    bridges = [s.nodes for s in ideate.seeds(g, aff, ideas) if s.kind == "bridge"]
-    assert ("category:homewares", "material:steel") in bridges
-    assert ("category:music", "material:steel") not in bridges
-
-
 def test_research_goes_to_strong_nodes_the_graph_knows_least_about(tmp_path):
     root = repo(tmp_path, [point("p-one")],
                 [ent("brand:known"), ent("brand:bare"), ent("place:x"), ent("category:c")],
@@ -87,12 +56,76 @@ def test_the_repository_ideas_rank_and_the_gluten_idea_is_ruled_out(config):
     assert "nyc-bakery" in {i.id for i, _ in out}
 
 
-def test_a_maker_is_not_a_lookalike_but_a_similar_brand_is(tmp_path):
-    root = repo(tmp_path, [point("p-one")],
-                [ent("food:choc", "Choc"), ent("brand:maker", "Maker"), ent("brand:a", "A"), ent("brand:twin", "Twin")],
-                [edge(LOZ, "likes", "food:choc"), edge("food:choc", "by", "brand:maker"),
-                 edge(LOZ, "likes", "brand:a"),
-                 edge("brand:a", "similar_to", "brand:twin", basis="researched", evidence=("https://example.com",))])
+def _portrait_repo(tmp_path, ideas, extra_edges=(), extra_ents=()):
+    ents = [ent("brand:catbird", "Catbird"), ent("material:glass", "Coloured glass"), ent("colour:green", "Green"),
+            ent("category:jewellery", "Jewellery"), ent("category:decor", "Decor"), ent("category:experience", "Experiences"),
+            ent("portrait:style", "Considered style"), ent("portrait:light", "Light at home"), *extra_ents]
+    edges = [edge(LOZ, "likes", "brand:catbird"), edge(LOZ, "likes", "material:glass"),
+             edge(LOZ, "likes", "colour:green", context="material:glass"),
+             edge("brand:catbird", "is_a", "category:jewellery"), edge("material:glass", "relates_to", "category:decor"),
+             edge("brand:catbird", "signals", "portrait:style", basis="interpreted", evidence=("classic",)),
+             edge("material:glass", "signals", "portrait:style", basis="interpreted", evidence=("considered",)),
+             edge("material:glass", "signals", "portrait:light", basis="interpreted", evidence=("light",)),
+             *extra_edges]
+    root = repo(tmp_path, [point("p-one")], ents, edges, ideas)
+    rows = [{"id": "portrait:style", "statement": "Considered", "confidence": 0.8, "implies": ["One classic done well"],
+             "avoid": [], "added": "2026-12-01", "by": "test"},
+            {"id": "portrait:light", "statement": "Light", "confidence": 0.5, "implies": ["An object that plays with light"],
+             "avoid": [], "added": "2026-12-01", "by": "test"}]
+    (root / "data" / "portrait.jsonl").write_text("".join(__import__("json").dumps(r) + "\n" for r in rows))
+    return root
+
+
+def test_the_green_catbird_piece_is_ruled_out_as_out_of_context(tmp_path):
+    root = _portrait_repo(tmp_path, [idea("green-catbird", ["brand:catbird", "colour:green", "portrait:style"]),
+                                     idea("catbird", ["brand:catbird", "portrait:style"])])
     g, ideas, aff = loaded(root)
-    looks = [s.text for s in ideate.seeds(g, aff, ideas) if s.kind == "lookalike"]
-    assert looks == ["Twin: like A"]
+    picked, out = ideate.rank_ideas(ideas, g, aff, 5, 0.5)
+    assert [r.idea.id for r in picked] == ["catbird"]
+    assert "out of context" in out[0][1][0] and "Coloured glass" in out[0][1][0]
+
+
+def test_gluing_two_likes_into_one_object_is_a_mash_up(tmp_path):
+    root = _portrait_repo(tmp_path, [idea("glass-catbird", ["brand:catbird", "material:glass", "portrait:style"]),
+                                     idea("night", ["brand:catbird", "material:glass", "category:experience", "portrait:style"])])
+    g, ideas, aff = loaded(root)
+    picked, out = ideate.rank_ideas(ideas, g, aff, 5, 0.5)
+    assert [r.idea.id for r in picked] == ["night"], "an experience may bring likes together; an object may not"
+    assert out[0][1][0].startswith("mash-up")
+
+
+def test_a_rejected_idea_stays_on_file_and_never_ranks(tmp_path):
+    rej = dict(idea("nope", ["brand:catbird"]), rejected={"by": "Krish", "reason": "stupid"})
+    root = _portrait_repo(tmp_path, [rej])
+    g, ideas, aff = loaded(root)
+    picked, out = ideate.rank_ideas(ideas, g, aff, 5, 0.5)
+    assert not picked and out[0][1] == ["rejected by Krish: stupid"]
+
+
+def test_once_a_portrait_exists_every_idea_must_serve_it(tmp_path):
+    import pytest
+    from lozlikes.points import PointError
+    root = _portrait_repo(tmp_path, [idea("orphan", ["brand:catbird"])])
+    with pytest.raises(PointError, match="serve her portrait"):
+        loaded(root)
+
+
+def test_a_statement_with_one_signal_is_a_hunch_and_becomes_a_question(tmp_path):
+    root = _portrait_repo(tmp_path, [idea("catbird", ["brand:catbird", "portrait:style"])])
+    g, ideas, aff = loaded(root)
+    traits = {t.id: t for t in portrait.load(root, g)}
+    assert not traits["portrait:style"].hunch(g) and traits["portrait:light"].hunch(g)
+    assert "Is this her? Light" in ideate.questions(g, aff, list(traits.values()))
+    serve = [s.text for s in ideate.seeds(g, aff, ideas, list(traits.values())) if s.kind == "serve"]
+    assert serve == ["Considered style: One classic done well"], "a hunch is never a direction to serve"
+
+
+def test_a_researched_twin_is_a_lookalike_and_a_maker_is_not(tmp_path):
+    root = _portrait_repo(tmp_path, [idea("catbird", ["brand:catbird", "portrait:style"])],
+                          extra_ents=[ent("brand:twin", "Twin"), ent("brand:maker", "Maker")],
+                          extra_edges=[edge("brand:catbird", "similar_to", "brand:twin", basis="researched",
+                                            evidence=("https://example.com",)),
+                                       edge("material:glass", "by", "brand:maker", basis="inferred", evidence=("made by",))])
+    g, ideas, aff = loaded(root)
+    looks = [s.text for s in ideate.seeds(g, aff, ideas, portrait.load(root, g)) if s.kind == "lookalike"]
+    assert looks == ["Twin: like Catbird"]

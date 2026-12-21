@@ -2,23 +2,63 @@
 
 # The graph of Loz
 
-As of 2026-12-21: 64 nodes, 79 links (inferred 10, observed 46, researched 23), 32 first-hand links from her, 24 observations.
+As of 2026-12-21: 71 nodes, 103 links (inferred 10, interpreted 24, observed 46, researched 23), 32 first-hand links from her, 24 observations.
+
+## Who she is
+
+What the things she likes say about her. Each statement is held up by the likes listed under it; a statement with fewer than two is a hunch, shown as a question instead.
+
+**Designs for others, rarely the guest** (confidence 0.80). She designs experiences for other people down to the details most people never see, so she rarely gets to be the guest herself.
+
+- Because: Hosting, bringing people together (She hosts and brings people together, at home and for work); The details most people never see (She owns the details others never see: decor, the load-in schedule, her events); Being seen and cared for (Her own words: a good experience leaves people seen and cared for); Live events (Her job is running events for hundreds of people)
+- For a gift: An experience where every detail is handled for her and she only has to turn up; Being looked after with the same care she gives others
+- Avoid: Anything that gives her work: planning, assembling, hosting
+
+**Considered, pared-back style** (confidence 0.75). What she wears and lives with is considered and unfussy: strong simple shapes, good materials, one clear colour rather than pattern. She buys the classic done well, not the novelty.
+
+- Because: St Agni (St Agni works on a less-is-more idea: strong, simple, classic pieces with precise tailoring); Anine Bing (Anine Bing makes timeless wardrobe building blocks grounded in Scandinavian simplicity); Block colours (Block colour is one clear colour instead of pattern); Stainless steel (Stainless steel at home is plain, durable and functional rather than precious or ornate); Catbird (Catbird is known for everyday solid gold classics worn every day rather than statement jewellery)
+- For a gift: One excellent classic from a maker she already trusts, or that maker's true peer; Quality over quantity: one thing she will use for years
+- Avoid: Novelty versions of things she loves; Two of her likes glued into one object; Logos, busy prints, anything shouty
+
+**Says it straight** (confidence 0.70). She co-founded a consultancy called Cut the Crap, wants her brief to lead with the point, and has little time for excuses. She values plain, direct words.
+
+- Because: Gets to the point (She wants her brief to lead with the point, with no warm-up); Drive (Her public line: excuses are for losers); Brand storytelling (She co-founded a consultancy called Cut the Crap)
+- For a gift: A card or note that says the true thing plainly, no gushing
+- Avoid: Flowery, generic or over-written words
+
+**Playful, and makes others play** (confidence 0.65). She brings play into a room: guests drawing on the tables, a disco ball, a childhood chocolate she still loves. Fun without fuss, never precious.
+
+- Because: Playful, interactive (Her butcher paper idea had guests drawing on the tables); Disco ball (A disco ball at home is a playful choice, not a serious one); Kinder chocolate (Kinder is an unpretentious childhood chocolate; loving it says she does not need things to be precious); Making things with her hands (She likes people making and doing, not only looking)
+- For a gift: Something with a wink that makes a room or a day more fun; A small, unpretentious joy, chosen exactly right
+- Avoid: Solemn luxury for its own sake
+
+**Simplicity with an edge** (confidence 0.55). Under the calm basics there is energy: the rock and roll edge of Anine Bing, the driving pulse of Chase, a disco ball's glitter. She likes things that turn a night up.
+
+- Because: Anine Bing (Anine Bing pairs Scandinavian simplicity with an American rock and roll edge); Chase by Giorgio Moroder (Chase is a driving, nocturnal electronic disco track, music to move to); Disco ball (A disco ball is the light of a night out)
+- For a gift: A night that turns up: music, light, somewhere to dance or listen; Music with a pulse, given as an evening rather than an object
+- Avoid: Twee, cute or sentimental-for-its-own-sake
+
+**Things that play with light at home** (confidence 0.50). At home she is drawn to things that catch and throw light: coloured glass, a disco ball, the sheen of steel. Green is her colour in glass.
+
+- Because: Coloured glass (Coloured glass is about light passing through colour); Disco ball (A disco ball scatters light around a room); Stainless steel (Steel at home has a sheen that reflects light)
+- For a gift: One beautiful object for home that works with light: glass, mirror or a lamp
+- Avoid: Carrying green into clothes or jewellery: it is evidenced only in glass
+
+**Australian roots** (confidence 0.45). She probably grew up in Australia and still wears it: an Australian label she loves, a Melbourne degree, the nickname Loz.
+
+- Because: St Agni (St Agni is an Australian label); Australia (She studied in Melbourne and goes by Loz, an Australian nickname for Lauren)
+- For a gift: Something from home, if Krish confirms she is Australian
 
 ## The graph, nearest 24 nodes
 
 ```mermaid
 graph LR
-  artist_giorgio_moroder["Giorgio Moroder"]
   brand_anine_bing["Anine Bing"]
   brand_catbird["Catbird"]
-  brand_georg_jensen["Georg Jensen"]
   brand_st_agni["St Agni"]
   category_decor["Decor"]
   category_fashion["Clothes"]
-  category_homewares["Homewares"]
   colour_green["Green"]
-  era_1970s["The 1970s"]
-  event_engagement_party["Their engagement party, 5 Sep 2026"]
   food_kinder_chocolate["Kinder chocolate"]
   material_coloured_glass["Coloured glass"]
   material_stainless_steel["Stainless steel"]
@@ -26,7 +66,12 @@ graph LR
   object_sommerso_vase["Murano sommerso glass vase"]
   person_loz["Loz"]
   place_australia["Australia"]
+  portrait_considered_style["Considered, pared-back style"]
+  portrait_host_not_guest["Designs for others, rarely the guest"]
+  portrait_light_at_home["Things that play with light at home"]
+  portrait_playful["Playful, and makes others play"]
   style_block_colour["Block colours"]
+  trait_cared_for["Being seen and cared for"]
   trait_design_led["Design-led"]
   trait_detail["The details most people never see"]
   trait_hands_on["Making things with her hands"]
@@ -39,23 +84,18 @@ graph LR
   person_loz -->|likes| category_decor
   person_loz -->|values| trait_design_led
   person_loz -->|values| trait_detail
-  person_loz -->|did| event_engagement_party
   person_loz -->|from| place_australia
+  person_loz -->|values| trait_cared_for
   person_loz -->|likes| material_coloured_glass
   person_loz -->|likes| colour_green
   material_coloured_glass -->|has| colour_green
-  material_coloured_glass -.->|relates_to| category_homewares
   material_coloured_glass -.->|relates_to| category_decor
   person_loz -->|likes| brand_catbird
   person_loz -->|likes| food_kinder_chocolate
   person_loz -->|likes| material_stainless_steel
-  material_stainless_steel -->|relates_to| category_homewares
   person_loz -->|likes| object_disco_ball
   object_disco_ball -.->|is_a| category_decor
-  object_disco_ball -.->|has| era_1970s
   person_loz -->|likes| work_chase
-  work_chase -->|by| artist_giorgio_moroder
-  work_chase -->|has| era_1970s
   person_loz -->|likes| brand_st_agni
   brand_st_agni -->|is_a| category_fashion
   brand_st_agni -->|from| place_australia
@@ -63,11 +103,24 @@ graph LR
   style_block_colour -->|relates_to| category_fashion
   person_loz -->|likes| brand_anine_bing
   brand_anine_bing -.->|is_a| category_fashion
-  brand_georg_jensen -.->|has| material_stainless_steel
-  brand_georg_jensen -.->|is_a| category_homewares
   object_sommerso_vase -.->|has| material_coloured_glass
   object_sommerso_vase -.->|has| colour_green
   object_sommerso_vase -.->|is_a| category_decor
+  brand_st_agni -->|signals| portrait_considered_style
+  brand_anine_bing -->|signals| portrait_considered_style
+  style_block_colour -->|signals| portrait_considered_style
+  material_stainless_steel -->|signals| portrait_considered_style
+  brand_catbird -->|signals| portrait_considered_style
+  trait_playful -->|signals| portrait_playful
+  object_disco_ball -->|signals| portrait_playful
+  food_kinder_chocolate -->|signals| portrait_playful
+  trait_hands_on -->|signals| portrait_playful
+  trait_hosting -->|signals| portrait_host_not_guest
+  trait_detail -->|signals| portrait_host_not_guest
+  trait_cared_for -->|signals| portrait_host_not_guest
+  material_coloured_glass -->|signals| portrait_light_at_home
+  object_disco_ball -->|signals| portrait_light_at_home
+  material_stainless_steel -->|signals| portrait_light_at_home
 ```
 
 Solid lines are first hand (her, or Krish). Dotted lines are researched or inferred.
@@ -77,20 +130,20 @@ Solid lines are first hand (her, or Krish). Dotted lines are researched or infer
 | Node | Kind | Affinity | Why |
 |---|---|---|---|
 | Anine Bing | Brand or maker | 1.00 | She likes clothes from Anine Bing |
-| Coloured glass | Material | 1.00 | She likes coloured glass, green most of all |
-| Chase by Giorgio Moroder | Song, album, book or film | 0.99 | She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack |
-| Catbird | Brand or maker | 0.95 | She likes jewellery from Catbird, the jeweller |
-| St Agni | Brand or maker | 0.94 | She likes clothes from St Agni, the Australian label |
-| Green | Colour | 0.88 | She likes coloured glass, green most of all |
-| Disco ball | Kind of thing | 0.83 | She likes disco balls |
-| Kinder chocolate | Food or drink | 0.83 | She likes Kinder chocolate |
-| Stainless steel | Material | 0.80 | She likes stainless steel at home: cutlery, plates and other homewares |
+| Coloured glass | Material | 0.98 | She likes coloured glass, green most of all |
+| Chase by Giorgio Moroder | Song, album, book or film | 0.94 | She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack |
+| Disco ball | Kind of thing | 0.94 | She likes disco balls |
+| St Agni | Brand or maker | 0.93 | She likes clothes from St Agni, the Australian label |
+| Catbird | Brand or maker | 0.92 | She likes jewellery from Catbird, the jeweller |
+| Kinder chocolate | Food or drink | 0.82 | She likes Kinder chocolate |
+| Green | Colour | 0.81 | She likes coloured glass, green most of all |
+| Stainless steel | Material | 0.81 | She likes stainless steel at home: cutlery, plates and other homewares |
 | Block colours | Style | 0.75 | In clothes she goes for block colours |
-| Decor | Gift category | 0.55 | She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it |
-| Clothes | Gift category | 0.38 | Clothes includes St Agni, and She likes clothes from St Agni, the Australian label |
-| Murano sommerso glass vase | Kind of thing | 0.37 | Murano sommerso glass vase has Coloured glass, and She likes coloured glass, green most of all |
-| Making things with her hands | What she values | 0.34 | Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables |
-| Hosting, bringing people together | What she values | 0.34 | Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' |
+| Decor | Gift category | 0.49 | She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it |
+| Designs for others, rarely the guest | Who she is | 0.43 | Designs for others, rarely the guest links to Hosting, bringing people together, and Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' |
+| Considered, pared-back style | Who she is | 0.41 | Considered, pared-back style links to St Agni, and She likes clothes from St Agni, the Australian label |
+| Playful, interactive | What she values | 0.40 | Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables |
+| Hosting, bringing people together | What she values | 0.39 | Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' |
 
 ## Themes she keeps returning to
 
@@ -101,23 +154,23 @@ Solid lines are first hand (her, or Krish). Dotted lines are researched or infer
 - **Minimal, pared back**: Anine Bing, St Agni
 - **Disco**: Disco ball, Chase by Giorgio Moroder
 
-## Research next (the weekly session)
+## Research next (only when Krish asks for ideas)
 
-High-affinity things the graph knows least about. The weekly session researches what each one is and what it resembles, with sources.
+High-affinity things the graph knows least about. The on-demand idea run (docs/ideate.md) researches what each one is and what it resembles, with sources.
 
-- Kinder chocolate (food:kinder-chocolate): 2 known links
-- St Agni (brand:st-agni): 3 known links
-- Disco ball (object:disco-ball): 3 known links
-- Coloured glass (material:coloured-glass): 4 known links
-- Stainless steel (material:stainless-steel): 3 known links
+- Kinder chocolate (food:kinder-chocolate): 3 known links
+- Coloured glass (material:coloured-glass): 5 known links
+- St Agni (brand:st-agni): 5 known links
+- Catbird (brand:catbird): 5 known links
+- Stainless steel (material:stainless-steel): 5 known links
 
 ## Questions only Krish can answer
 
 Tell the orb, tagged Loz likes. Each answer becomes a first-hand link.
 
+- Is this her? Under the calm basics there is energy: the rock and roll edge of Anine Bing, the driving pulse of Chase, a disco ball's glitter. She likes things that turn a night up.
+- Is this her? At home she is drawn to things that catch and throw light: coloured glass, a disco ball, the sheen of steel. Green is her colour in glass.
+- Is this her? She probably grew up in Australia and still wears it: an Australian label she loves, a Melbourne degree, the nickname Loz.
 - Decor: what else does she love, beyond Disco ball? One she would never choose helps too.
 - Is this right: Australia? It rests on observed evidence at confidence 0.6.
 - Is this right: Experiences? It rests on observed evidence at confidence 0.7.
-- Jewellery: what else does she love, beyond Catbird? One she would never choose helps too.
-- Food: what else does she love, beyond Kinder chocolate? One she would never choose helps too.
-- Music: what else does she love, beyond Chase by Giorgio Moroder? One she would never choose helps too.

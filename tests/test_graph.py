@@ -28,6 +28,9 @@ def test_the_repository_graph_loads(config):
     (edge("brand:a", "likes", "brand:b"), "start at person:loz"),
     (edge(LOZ, "needs", "brand:a"), "scope"),
     (edge("brand:a", "is_a", "brand:b", scope="brand:b"), "only a needs edge"),
+    (edge(LOZ, "likes", "brand:a", context="brand:nope"), "context"),
+    (edge("brand:a", "is_a", "brand:b", context="brand:b"), "only a likes or dislikes"),
+    (edge("brand:a", "signals", "brand:b", basis="interpreted", evidence=("x",)), "portrait"),
 ])
 def test_a_bad_link_is_refused_with_its_reason(tmp_path, bad, says):
     root = repo(tmp_path, [point("p-one")], [ent("brand:a"), ent("brand:b")], [bad])
@@ -103,3 +106,20 @@ def test_merge_adds_evidence_to_an_existing_link_once(tmp_path):
     assert graph.merge_edges(path, new) == (0, 0)
     g = load(root)
     assert g.edges[0].evidence == ("p-one", "p-two")
+
+
+def test_a_portrait_signal_must_start_at_something_known_about_her(tmp_path):
+    ents = [ent("brand:a"), ent("brand:b"), ent("portrait:p")]
+    ok = [edge(LOZ, "likes", "brand:a"),
+          edge("brand:a", "signals", "portrait:p", basis="interpreted", evidence=("because",))]
+    load(repo(tmp_path / "ok", [point("p-one")], ents, ok))
+    bad = ok + [edge("brand:b", "signals", "portrait:p", basis="interpreted", evidence=("because",))]
+    with pytest.raises(PointError, match="not something known about her"):
+        load(repo(tmp_path / "bad", [point("p-one")], ents, bad))
+
+
+def test_a_signal_carries_its_reasoning_not_an_observation(tmp_path):
+    ents = [ent("brand:a"), ent("portrait:p")]
+    bad = [edge(LOZ, "likes", "brand:a"), edge("brand:a", "signals", "portrait:p")]
+    with pytest.raises(PointError, match="interpreted"):
+        load(repo(tmp_path, [point("p-one")], ents, bad))

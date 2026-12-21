@@ -2,132 +2,135 @@
 
 # Gift ideas for Loz
 
-As of 2026-12-21, ranked by how close each idea sits to her in the graph (GRAPH.md).
+As of 2026-12-21. Every idea serves something true about who she is (GRAPH.md, Who she is), and passes the critic: no mash-ups, likes kept in their context, her rules kept. Ranked by how close it sits to her in the graph.
 
-## 1. A clean, minimal Anine Bing or St Agni piece in one block of green
+## 1. A piece of green coloured glass for the home: a vase, carafe or set of tumblers
 
-Score 1.69. Size: medium.
+Serves: Things that play with light at home. Size: medium. Score 1.20.
 
-Why:
-- Anine Bing (0.41): She likes clothes from Anine Bing
-- St Agni (0.38): She likes clothes from St Agni, the Australian label
-- Green (0.36): She likes coloured glass, green most of all
+Evidence:
+- Coloured glass: She likes coloured glass, green most of all
+- Green: She likes coloured glass, green most of all
+- Decor: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
 
-## 2. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up
+## 2. A St Agni piece in a block colour
 
-Score 1.14. Size: small.
+Serves: Considered, pared-back style. Size: medium. Score 1.19.
 
-Why:
-- Chase by Giorgio Moroder (0.40): She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-- Disco ball (0.34): She likes disco balls
-- Playful, interactive (0.14): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
+Evidence:
+- St Agni: She likes clothes from St Agni, the Australian label
+- Block colours: In clothes she goes for block colours
+- Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 3. A piece of green coloured glass for the home: a vase, carafe or set of tumblers
+## 3. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up
 
-Score 1.11. Size: medium.
+Serves: Simplicity with an edge, Playful, and makes others play. Size: small. Score 1.18.
 
-Why:
-- Coloured glass (0.50): She likes coloured glass, green most of all
-- Decor (0.28): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
-- Green (0.22): She likes coloured glass, green most of all
+Evidence:
+- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+- Disco ball: She likes disco balls
+- Playful, interactive: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
 
-## 4. A piece of Catbird jewellery
+## 4. A well made stainless steel homewares piece: a cutlery set or serving plates
 
-Score 0.80. Size: medium.
+Serves: Considered, pared-back style. Size: medium. Score 0.75.
 
-Why:
-- Catbird (0.67): She likes jewellery from Catbird, the jeweller
-- Jewellery (0.13): Jewellery includes Catbird, and She likes jewellery from Catbird, the jeweller
+Evidence:
+- Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
+- Hosting, bringing people together: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
+- Homewares: Homewares goes with Stainless steel, and She likes stainless steel at home: cutlery, plates and other homewares
 
-## 5. A well made stainless steel homewares piece: a cutlery set or serving plates
+## 5. A piece of Catbird jewellery
 
-Score 0.72. Size: medium.
+Serves: Considered, pared-back style. Size: medium. Score 0.68.
 
-Why:
-- Stainless steel (0.46): She likes stainless steel at home: cutlery, plates and other homewares
-- Hosting, bringing people together (0.19): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
-- Homewares (0.07): Homewares goes with Stainless steel, and She likes stainless steel at home: cutlery, plates and other homewares
+Evidence:
+- Catbird: She likes jewellery from Catbird, the jeweller
+- Jewellery: Jewellery includes Catbird, and She likes jewellery from Catbird, the jeweller
 
 ## 6. A mid-century Murano sommerso vase with green layered through clear glass
 
-Score 0.66. Size: medium. [Link](https://www.originalmuranoglass.com/sommerso-collections/results,89-168/)
+Serves: Things that play with light at home. Size: medium. Score 0.67. [Link](https://www.originalmuranoglass.com/sommerso-collections/results,89-168/)
 
-Why:
-- Coloured glass (0.20): She likes coloured glass, green most of all
-- Murano sommerso glass vase (0.15): Murano sommerso glass vase has Coloured glass, and She likes coloured glass, green most of all
-- Decor (0.11): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
+Evidence:
+- Coloured glass: She likes coloured glass, green most of all
+- Green: She likes coloured glass, green most of all
+- Murano sommerso glass vase: Murano sommerso glass vase has Coloured glass, and She likes coloured glass, green most of all
 
-## 7. A St Agni piece in a block colour
+## 7. A piece from Anine Bing
 
-Score 0.60. Size: medium.
+Serves: Considered, pared-back style, Simplicity with an edge. Size: medium. Score 0.65. [Link](https://www.aninebing.com/)
 
-Why:
-- St Agni (0.27): She likes clothes from St Agni, the Australian label
-- Block colours (0.22): In clothes she goes for block colours
-- Clothes (0.11): Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
+Evidence:
+- Anine Bing: She likes clothes from Anine Bing
+- Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 8. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
+## 8. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan
 
-Score 0.43. Size: small.
+Serves: Designs for others, rarely the guest. Size: medium. Score 0.56.
 
-Why:
-- Chase by Giorgio Moroder (0.25): She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-- Midnight Express soundtrack (1978) (0.08): Midnight Express soundtrack (1978) includes Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-- Giorgio Moroder (0.06): Giorgio Moroder made Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+Evidence:
+- The details most people never see: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / She owned the vendor and load-in schedule for the engagement party
+- Being seen and cared for: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
+- Experiences: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / Skills she lists: experiential marketing, experience design, guest experience, brand development
 
-## 9. A piece from Anine Bing
+## 9. A disco ball for the home
 
-Score 0.42. Size: medium. [Link](https://www.aninebing.com/)
+Serves: Playful, and makes others play, Things that play with light at home. Size: small. Score 0.46.
 
-Why:
-- Anine Bing (0.35): She likes clothes from Anine Bing
-- Clothes (0.07): Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
+Evidence:
+- Disco ball: She likes disco balls
+- Playful, interactive: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
+- Decor: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
 
-## 10. A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives
+## 10. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
 
-Score 0.42. Size: medium.
+Serves: Simplicity with an edge. Size: small. Score 0.37.
 
-Why:
-- The details most people never see (0.12): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / She owned the vendor and load-in schedule for the engagement party
-- New York (0.08): Lives in New York City
-- Being seen and cared for (0.08): In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
+Evidence:
+- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+- Midnight Express soundtrack (1978): Midnight Express soundtrack (1978) includes Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+- Giorgio Moroder: Giorgio Moroder made Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
 
-## 11. A disco ball for the home
+## 11. Georg Jensen's Arne Jacobsen cutlery in matte stainless steel, the pared-back mid-century Danish design
 
-Score 0.42. Size: small.
+Serves: Considered, pared-back style. Size: medium. Score 0.36. [Link](https://www.georgjensen.com/en-us/dining-and-bar/cutlery/arne-jacobsen-5-pcs.-set-%28012-017-021-022-031%29/3355555.html)
 
-Why:
-- Disco ball (0.24): She likes disco balls
-- Playful, interactive (0.10): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
-- Decor (0.08): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
+Evidence:
+- Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
+- Georg Jensen: Georg Jensen has Stainless steel, and She likes stainless steel at home: cutlery, plates and other homewares
+- Minimal, pared back: Minimal, pared back is a quality of Anine Bing, and She likes clothes from Anine Bing
 
-## 12. A small gold Catbird piece set with a green stone
+## 12. A small dinner for her closest friends in New York, all gluten free, with her doing nothing
 
-Score 0.39. Size: medium.
-Check Catbird has a green-stone piece in stock before choosing.
+Serves: Designs for others, rarely the guest. Size: medium. Score 0.35.
 
-Why:
-- Catbird (0.24): She likes jewellery from Catbird, the jeweller
-- Green (0.06): She likes coloured glass, green most of all
-- Gold (0.05): Gold is a quality of Catbird, and She likes jewellery from Catbird, the jeweller
+Evidence:
+- Hosting, bringing people together: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
+- New York: Lives in New York City
+- Food: Food includes Kinder chocolate, and She likes Kinder chocolate
 
-## Seeds: directions the graph suggests that no idea covers yet
+## What to explore next
 
-The weekly session turns the best of these into concrete ideas. So can you.
+Directions no idea serves yet. They become ideas only when Krish asks (docs/ideate.md).
 
-- Crossover: Coloured glass with Disco ball (both Decor)
-- Crossover: Coloured glass with Stainless steel (both Homewares)
-- Bridge: Decor in Stainless steel
-- Bridge: Decor in Block colours
-- Bridge: Homewares in Block colours
+- Serve: Says it straight: A card or note that says the true thing plainly, no gushing
+- Serve: Simplicity with an edge: A night that turns up: music, light, somewhere to dance or listen
+- Serve: Simplicity with an edge: Music with a pulse, given as an evening rather than an object
 - Lookalike: Mejuri: like Catbird
-- Bridge: Clothes in The 1970s
-- Bridge: Clothes in New York
-- Lookalike: Reformation: like Anine Bing
-- Lookalike: Sezane: like Anine Bing
+- Serve: Designs for others, rarely the guest: An experience where every detail is handled for her and she only has to turn up
+- Serve: Designs for others, rarely the guest: Being looked after with the same care she gives others
+- Serve: Australian roots: Something from home, if Krish confirms she is Australian
+- Serve: Things that play with light at home: One beautiful object for home that works with light: glass, mirror or a lamp
+- Serve: Playful, and makes others play: A small, unpretentious joy, chosen exactly right
+- Serve: Playful, and makes others play: Something with a wink that makes a room or a day more fun
 
-## Ruled out
+## Ruled out, and why
 
+- A paid membership to A Media Operator, one of the publications her brief reads for how media businesses work (rejected by Claude: a work gift that serves nothing in who she is)
+- Tickets to a creator or media conference she would not book for herself (rejected by Claude: a work gift that serves nothing in who she is)
 - A box of pastries from a famous New York bakery (Gluten intolerant, not coeliac: a shared buffet is fine, but any food gift must be gluten free)
+- A small gold Catbird piece set with a green stone (rejected by Krish: "A green catbird item is a stupid idea" (21 Dec 2026): it glues green from her glass onto Catbird)
+- A clean, minimal Anine Bing or St Agni piece in one block of green (rejected by Claude: the same mistake: green is her colour in glass, not in clothes)
 
 Nothing here is bought, booked or sent by this repository. Every idea is for Krish to choose.

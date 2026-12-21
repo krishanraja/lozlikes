@@ -1,61 +1,38 @@
-# The weekly run: how the graph of Loz grows
+# The weekly run: additions only
 
-Every Monday at 06:47 UTC the scheduled task "lozlikes: weekly Loz likes feed"
-wakes the Claude Code session "lozlikes: Loz likes feed", which has this
-repository and the Control Center connector. It does these four steps, in
-order. Each one makes the graph stronger; together they are why next week's
-ideas beat this week's.
+Every Monday at 06:47 UTC a scheduled task wakes the Claude Code session
+"lozlikes: weekly feed", which has this repository and the Control Center
+connector. It only adds what Krish told the orb since last week. It does no
+web research and writes no ideas: those run only when he asks
+(docs/ideate.md), so the weekly run costs very little of his Claude usage.
 
 The rules in AGENTS.md hold throughout: private, nothing reported to Control
 Centre's activity log, never Krish's exact words, nothing printed about her,
 nothing bought, booked or sent.
 
-## 1. Feed: what Krish told the orb
+1. Pull `claude/intelligent-carson-ecfyhh`.
+2. Call `read_life_bank` with tag `loz_likes`, then `together` (limit 100
+   each). If the tool is missing or a read fails, change nothing and stop with
+   one line saying so.
+3. If every item's observation id (`orb-<first 12 characters of the item
+   id>`, or `together-<same>`) is already in `data/points.jsonl`, stop at
+   once: one line, "nothing new". No build, no commit.
+4. For each new item (a together item only when it says what she likes,
+   enjoys, dislikes or needs):
+   - the observation: a short paraphrase, `evidence` "Control Centre
+     life_bank <item id>", `observed` the item's date;
+   - the nodes it names (`<type>:<slug>`, types in `lozlikes/graph.py`),
+     reusing nodes that exist;
+   - the links: `person:loz likes <node>` (or `dislikes`, `values`, or `needs`
+     with a `scope`), basis `observed`, evidence the observation id; add
+     `context` when the like holds only somewhere (green in glass); and the
+     structure the note itself states (`is_a`, `from`, `has`, `by`), also
+     observed. Nothing the note does not say.
+   - A reaction to a gift ("she loved it", "not for her") is a `likes` or
+     `dislikes` link on that gift's node.
+5. `python3 -m pytest -q`, `python3 -m lozlikes check`, `python3 -m lozlikes
+   build`. Commit "data: new notes from the orb" and push. End with one line
+   of counts only.
 
-Call `read_life_bank` with tag `loz_likes`, then `together` (limit 100 each).
-If the tool is missing or a read fails, change nothing and stop with one line
-saying so. For each item whose observation id (`orb-<first 12 characters of
-the item id>`, or `together-<same>`) is not in `data/points.jsonl`:
-
-- add the observation: a short paraphrase, `evidence` "Control Centre
-  life_bank <item id>", `observed` the item's date;
-- add the nodes it names to `data/graph/entities.jsonl` (`<type>:<slug>`,
-  types in `lozlikes/graph.py` TYPES), reusing a node that already exists;
-- add the links: `person:loz likes <node>` (or `dislikes`, `values`, `needs`
-  with a `scope` for a rule), basis `observed`, evidence the observation id;
-  and the structure the note states (`is_a` a category, `from` a place, `has`
-  a colour, material, style or era, `by` an artist or maker), also `observed`.
-
-A together item comes in only when it says what she likes, enjoys, dislikes
-or needs. Reactions count most: "she loved it" or "not for her" about a gift
-is a `likes` or `dislikes` link on that gift's node.
-
-## 2. Expand: research what the graph knows least about
-
-Run `python3 -m lozlikes build` and read "Research next" in GRAPH.md. For each
-listed node, at most five a run, research with web search:
-
-- what it is: its category, where it is from, its colours, materials, style
-  and era, as `researched` links whose evidence is the source URL;
-- up to three lookalikes: things someone who loves it would love, each a new
-  node with a `similar_to` link, researched, with the URL that supports it.
-
-Unknown stays unknown. Never add a link a source does not support; general
-knowledge you are sure of may go in as `inferred` with the reason in words.
-Never research her: only the things she likes.
-
-## 3. Ideate: turn the best seeds into gifts
-
-Rebuild, then read "Seeds" in IDEAS.md (crossovers, bridges, lookalikes,
-themes). Turn up to five of the strongest into concrete ideas in
-`data/ideas.jsonl`: a real thing, place or experience, linked to every node it
-draws on, with a `url` where one exists, `by` "weekly-run" and today's date.
-An idea in a category with a rule (food needs gluten free) must link the rule's
-node or it is ruled out.
-
-## 4. Check and commit
-
-`python3 -m pytest -q`, `python3 -m lozlikes check`, `python3 -m lozlikes
-build`. Commit "data: weekly graph growth" and push to
-`claude/intelligent-carson-ecfyhh`. End with one line of counts only: items
-read, observations, nodes and links added, ideas added.
+The portrait is not revised here: reading what new likes say about her is
+part of the on-demand idea run.

@@ -104,8 +104,9 @@ def test_build_writes_the_graph_the_ideas_and_the_history(tmp_path, monkeypatch)
     assert cli.main(["build", "--root", str(root)]) == 0
     assert cli.main(["build", "--root", str(root)]) == 0
     ideas = (root / "IDEAS.md").read_text()
-    assert ideas.startswith("<!-- Generated") and "## 1." in ideas and "## Seeds" in ideas
+    assert ideas.startswith("<!-- Generated") and "## 1." in ideas and "## What to explore next" in ideas
+    assert "Serves: " in ideas and "rejected by Krish" in ideas
     g = (root / "GRAPH.md").read_text()
-    assert "```mermaid" in g and "## Questions only Krish can answer" in g
+    assert "```mermaid" in g and "## Questions only Krish can answer" in g and "## Who she is" in g
     history = (root / "state" / "history.jsonl").read_text().splitlines()
     assert len(history) == 1, "one row a day, however often it builds"

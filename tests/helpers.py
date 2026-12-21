@@ -10,8 +10,10 @@ def repo(tmp: Path, points=(), entities=(), edges=(), ideas=()) -> Path:
     (tmp / "data" / "graph").mkdir(parents=True, exist_ok=True)
     (tmp / "config.json").write_text(json.dumps(CONFIG))
     ents = [{"id": "person:loz", "label": "Loz"}] + list(entities)
+    portrait = [{"id": e["id"], "statement": e["id"], "confidence": 0.7, "implies": ["something"],
+                 "added": "2026-12-01", "by": "test"} for e in ents if e["id"].startswith("portrait:")]
     for name, rows in [("data/points.jsonl", points), ("data/graph/entities.jsonl", ents),
-                       ("data/graph/edges.jsonl", edges), ("data/ideas.jsonl", ideas)]:
+                       ("data/graph/edges.jsonl", edges), ("data/ideas.jsonl", ideas), ("data/portrait.jsonl", portrait)]:
         (tmp / name).write_text("".join(json.dumps(r) + "\n" for r in rows))
     return tmp
 

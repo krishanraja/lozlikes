@@ -18,7 +18,24 @@ added. How an edge is known is never hidden:
   observed    from an observation in data/points.jsonl (evidence: point ids)
   confirmed   Krish said so directly (evidence: a dated note of his ruling)
   researched  from a public source (evidence: at least one https URL)
+  interpreted what a thing she likes says about her (a `signals` link into her
+              portrait; evidence: the reasoning, in words)
   inferred    Claude's general knowledge (evidence: the reason, in words)
+
+THE PORTRAIT
+
+Likes are evidence; the portrait is the conclusion. A `portrait:` node is one
+true-sounding thing about who she is ("considered, pared-back style"), held up
+by `signals` links from the things she likes, each with its reasoning. Its
+statement, confidence, what it implies for a gift and what to avoid live in
+data/portrait.jsonl. Ideas must serve the portrait, so they come from who she
+is, not from gluing two of her likes together.
+
+CONTEXT
+
+A like can hold in one context only: she likes green in coloured glass, which
+says nothing about green jewellery. A `likes` link may carry `context` (a node
+id), and an idea that uses the liked thing outside that context is ruled out.
 
 AFFINITY
 
@@ -60,6 +77,7 @@ TYPES = {
     "trait": "What she values",
     "interest": "Work interest",
     "diet": "Dietary need",
+    "portrait": "Who she is",
 }
 
 # How strongly each relation carries affinity. `needs` is a rule, never a pull;
@@ -76,12 +94,15 @@ REL_WEIGHT = {
     "part_of": 0.5,
     "lives_in": 0.5,
     "relates_to": 0.4,
+    "signals": 0.7,
     "works_in": 0.3,
     "did": 0.3,
     "dislikes": 0.0,
     "needs": 0.0,
 }
-BASIS_WEIGHT = {"observed": 1.0, "confirmed": 1.0, "researched": 0.8, "inferred": 0.6}
+BASIS_WEIGHT = {"observed": 1.0, "confirmed": 1.0, "researched": 0.8, "interpreted": 0.7, "inferred": 0.6}
+# Her own relations: an edge from her with one of these is something known about her directly.
+HER_RELS = ("likes", "values", "from", "lives_in", "works_in", "did")
 
 # Attribute-like types: a theme is one of these that two or more of her likes share.
 ATTRIBUTE_TYPES = ("material", "colour", "style", "era", "place", "category", "trait", "artist")
@@ -112,6 +133,7 @@ class Edge:
     confidence: float
     added: dt.date
     scope: str = ""  # for `needs`: the category the rule applies to
+    context: str = ""  # for `likes`/`dislikes`: where the like holds
 
     @property
     def key(self) -> tuple[str, str, str]:
@@ -193,11 +215,24 @@ def _parse_edge(raw: dict[str, Any], where: str, entities: dict[str, Entity], po
             raise PointError(f"{name}: a needs edge names the category it applies to in scope")
     elif scope:
         raise PointError(f"{name}: only a needs edge has a scope")
-    extra = set(raw) - {"src", "rel", "dst", "basis", "evidence", "confidence", "added", "scope"}
+    context = str(raw.get("context", ""))
+    if context:
+        if rel not in ("likes", "dislikes"):
+            raise PointError(f"{name}: only a likes or dislikes link has a context")
+        if context not in entities:
+            raise PointError(f"{name}: context {context!r} is not a node")
+    if rel == "signals":
+        if entities[dst].type != "portrait":
+            raise PointError(f"{name}: a signals link points into her portrait (a portrait: node)")
+        if basis not in ("interpreted", "confirmed"):
+            raise PointError(f"{name}: a signals link is interpreted (with its reasoning) or confirmed by Krish")
+    elif entities[dst].type == "portrait" or entities[src].type == "portrait":
+        raise PointError(f"{name}: only signals links touch her portrait")
+    extra = set(raw) - {"src", "rel", "dst", "basis", "evidence", "confidence", "added", "scope", "context"}
     if extra:
         raise PointError(f"{name}: unknown fields {sorted(extra)}")
     return Edge(src, rel, dst, basis, tuple(evidence), parse_confidence(raw.get("confidence"), name),
-                parse_date(raw.get("added"), f"{name} added"), scope)
+                parse_date(raw.get("added"), f"{name} added"), scope, context)
 
 
 def load(root: Path, points: Iterable[Point], config: dict[str, Any]) -> Graph:
@@ -219,6 +254,12 @@ def load(root: Path, points: Iterable[Point], config: dict[str, Any]) -> Graph:
             raise PointError(f"edges.jsonl:{n}: {' '.join(edge.key)} appears twice; add evidence to the first")
         seen.add(edge.key)
         edges.append(edge)
+    # A portrait is grounded in what is known about her: every signals link
+    # starts at something she has a direct relation to.
+    hers = {e.dst for e in edges if e.src == LOZ and e.rel in HER_RELS}
+    for e in edges:
+        if e.rel == "signals" and e.src not in hers:
+            raise PointError(f"edges.jsonl: {e.src} signals {e.dst}: {e.src} is not something known about her directly")
     weights = {k: float(v["weight"]) for k, v in config["sources"].items()}
     g = Graph(entities, edges, pmap, weights)
     g.strength = {e.key: edge_strength(g, e) for e in edges}
@@ -353,4 +394,6 @@ def _evidence_text(g: Graph, e: Edge) -> str:
         return " / ".join(g.points[p].text.rstrip(". ") for p in e.evidence)
     if e.basis == "confirmed":
         return f"Krish confirmed it ({e.evidence[0]})"
+    if e.basis == "interpreted":
+        return e.evidence[0]
     return f"{e.basis}: {e.evidence[0]}"

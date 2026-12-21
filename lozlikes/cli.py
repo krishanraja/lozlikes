@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from . import graph, ideate, points, render
+from . import graph, ideate, points, portrait, render
 from .sources import NotWired, ReadFailed
 from .sources import lozatron
 
@@ -48,13 +48,16 @@ def load_all(root: Path) -> tuple[dict[str, Any], list[points.Point], graph.Grap
     cfg = _config(root)
     pts = points.load(root / "data" / "points.jsonl", cfg["sources"])
     g = graph.load(root, pts, cfg)
+    portrait.load(root, g)  # validated here; build reads it again
     ideas = ideate.load_ideas(root, g)
     return cfg, pts, g, ideas
 
 
 def check(root: Path) -> int:
     _, pts, g, ideas = load_all(root)
-    print(f"ok: {len(pts)} observations, {len(g.entities)} nodes, {len(g.edges)} links, {len(ideas)} ideas")
+    traits = portrait.load(root, g)
+    print(f"ok: {len(pts)} observations, {len(g.entities)} nodes, {len(g.edges)} links, "
+          f"{len(traits)} portrait statements, {len(ideas)} ideas")
     return 0
 
 
@@ -72,14 +75,15 @@ def _record_history(root: Path, today: dt.date, s: dict[str, Any]) -> list[dict[
 
 def build(root: Path) -> int:
     cfg, _, g, ideas = load_all(root)
+    traits = portrait.load(root, g)
     today = _today()
     aff = graph.affinity(g)
     picked, ruled_out = ideate.rank_ideas(ideas, g, aff, int(cfg.get("top_ideas", 12)), float(cfg.get("diversity", 0.5)))
-    seeds = ideate.seeds(g, aff, ideas)
+    seeds = ideate.seeds(g, aff, ideas, traits)
     expand = ideate.expand_next(g, aff)
-    qs = ideate.questions(g, aff)
+    qs = ideate.questions(g, aff, traits)
     history = _record_history(root, today, render.stats(g))
-    (root / "GRAPH.md").write_text(render.graph_md(g, aff, expand, qs, today, history))
+    (root / "GRAPH.md").write_text(render.graph_md(g, aff, traits, expand, qs, today, history))
     (root / "IDEAS.md").write_text(render.ideas_md(picked, ruled_out, seeds, g, aff, today))
     _summary(f"- built: {len(g.entities)} nodes, {len(g.edges)} links, {len(picked)} ideas ranked, "
              f"{len(ruled_out)} ruled out, {len(seeds)} seeds, {len(qs)} questions")

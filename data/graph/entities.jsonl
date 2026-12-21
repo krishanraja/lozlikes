@@ -62,3 +62,10 @@
 {"id": "brand:sambonet", "type": "brand", "label": "Sambonet"}
 {"id": "era:mid-century", "type": "era", "label": "Mid-century"}
 {"id": "object:sommerso-vase", "type": "object", "label": "Murano sommerso glass vase"}
+{"id": "portrait:considered-style", "type": "portrait", "label": "Considered, pared-back style"}
+{"id": "portrait:edge-and-energy", "type": "portrait", "label": "Simplicity with an edge"}
+{"id": "portrait:playful", "type": "portrait", "label": "Playful, and makes others play"}
+{"id": "portrait:host-not-guest", "type": "portrait", "label": "Designs for others, rarely the guest"}
+{"id": "portrait:light-at-home", "type": "portrait", "label": "Things that play with light at home"}
+{"id": "portrait:australian-roots", "type": "portrait", "label": "Australian roots"}
+{"id": "portrait:straight-talker", "type": "portrait", "label": "Says it straight"}
