@@ -157,9 +157,57 @@ def sizes_md(sizes: dict[str, Any] | None) -> list[str]:
     return L
 
 
+def occasion_md(occ: dict[str, Any] | None, ideas: list[Idea], today: dt.date) -> list[str]:
+    """The gift moment Krish is shopping for now, at the top of the brief, until it has passed."""
+    if not occ or today > dt.date.fromisoformat(occ["until"]):
+        return []
+    by_id = {i.id: i for i in ideas}
+    L = [f"## Right now: {occ['name']}", "",
+         f"Written {occ['updated']} from {occ['evidence']}. Valid until {occ['until']}. "
+         "If Krish asks for gift help before then, this is the job.", ""]
+    L += [f"- {line}" for line in occ["situation"]]
+    L += ["", "**Every pick must:**", ""] + [f"- {line}" for line in occ["must"]]
+    if occ.get("decided"):
+        L += ["", "**Already decided:**", ""] + [f"- {line}" for line in occ["decided"]]
+    if occ.get("shortlist"):
+        L += ["", "**The shortlist for this trip** (Claude's research so far; improve on it):", ""]
+        for row in occ["shortlist"]:
+            i = by_id[row["idea"]]
+            L.append(f"- {i.idea}." + (f" {i.url}" if i.url else "") + f" {row['note']}")
+    if occ.get("out_for_now"):
+        L += ["", "**Good ideas that do not fit this occasion:**", ""]
+        L += [f"- {by_id[row['idea']].idea}: {row['why']}" for row in occ["out_for_now"]]
+    if occ.get("shops"):
+        L += ["", "**Shops already looked at:**", ""]
+        for s in occ["shops"]:
+            bits = [f"**{s['name']}**"] + [s[k] for k in ("address", "hours") if s.get(k)] + [f"For: {s['for']}"]
+            L.append("- " + ". ".join(bits) + f". Checked: {s['checked']}." + (f" {s['url']}" if s.get("url") else ""))
+    L += ["", f"**What Krish wants from you:** {occ['ask']}", ""]
+    return L
+
+
+def observations_md(pts: list[Any], sources: dict[str, Any]) -> list[str]:
+    """Every observation on file, grouped by where it came from, strongest source first."""
+    L = ["## Everything on file about her", "",
+         "Each line is one observation, in our words (Krish's own notes are paraphrased, never quoted). "
+         "The graph above is built from these.", ""]
+    order = sorted(sources, key=lambda k: -float(sources[k].get("weight", 0)))
+    for key in order:
+        rows = [p for p in pts if p.source == key]
+        if not rows:
+            continue
+        label = sources[key].get("label", key)
+        L += [f"**{label}** (weight {float(sources[key].get('weight', 0)):g}):", ""]
+        L += [f"- {p.text}" for p in sorted(rows, key=lambda p: (p.observed, p.id))]
+        L.append("")
+    return L
+
+
 def brief_md(g: Graph, aff: dict[str, float], traits: list[Trait], picked: list[Ranked],
              ruled_out: list[tuple[Idea, list[str]]], questions: list[str], today: dt.date,
-             ideas: list[Idea] | None = None, sizes: dict[str, Any] | None = None) -> str:
+             ideas: list[Idea] | None = None, sizes: dict[str, Any] | None = None,
+             occasion: dict[str, Any] | None = None, pts: list[Any] | None = None,
+             sources: dict[str, Any] | None = None) -> str:
     """Everything an AI tool needs to suggest good gifts for Loz, in one file, with no code to run."""
     from .ideate import rules as need_rules
 
@@ -168,6 +216,8 @@ def brief_md(g: Graph, aff: dict[str, float], traits: list[Trait], picked: list[
          "choose a gift for his wife Loz, this file is all you need: read it, then suggest ideas by the rules below. "
          "It is private: do not repeat it anywhere public, and never search the web for her (searching for things "
          "she likes is fine).", ""]
+
+    L += occasion_md(occasion, ideas or [], today)
 
     L += ["## Who she is", ""]
     for t in sorted(traits, key=lambda t: (-t.confidence, t.id)):
@@ -219,13 +269,16 @@ def brief_md(g: Graph, aff: dict[str, float], traits: list[Trait], picked: list[
               for i in sorted(rest, key=lambda i: i.id)]
         L.append("")
 
+    if pts and sources:
+        L += observations_md(pts, sources)
+
     if questions:
         L += ["## Not known yet (ask Krish rather than assume)", ""]
         L += [f"- {q}" for q in questions]
         L.append("")
 
     L += ["## How to answer", "",
-          "Give up to five ideas. For each: the idea in one line, which part of who she is it serves, one plain "
+          "If the 'Right now' section is at the top of this file, do what it asks first. Otherwise, give up to five ideas. For each: the idea in one line, which part of who she is it serves, one plain "
           "sentence on why it fits her, and a link if there is one. Prefer ideas not already in the list above. "
           "If you can commit to this repository, follow docs/ideate.md to add them; if you can only read, answer "
           "in the chat.", ""]

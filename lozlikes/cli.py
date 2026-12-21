@@ -52,6 +52,7 @@ def load_all(root: Path) -> tuple[dict[str, Any], list[points.Point], graph.Grap
     portrait.load(root, g)  # validated here; build reads it again
     load_sizes(root)
     ideas = ideate.load_ideas(root, g)
+    load_occasion(root, ideas)
     return cfg, pts, g, ideas
 
 
@@ -78,6 +79,37 @@ def load_sizes(root: Path) -> dict[str, Any] | None:
     return data
 
 
+OCCASION_KEYS = {"name", "updated", "until", "evidence", "situation", "must", "decided", "shortlist",
+                 "out_for_now", "shops", "ask"}
+
+
+def load_occasion(root: Path, ideas: list[ideate.Idea]) -> dict[str, Any] | None:
+    """The gift moment Krish is shopping for now. Optional; validated when present."""
+    path = root / "data" / "occasion.json"
+    if not path.exists():
+        return None
+    data = json.loads(path.read_text())
+    extra = set(data) - OCCASION_KEYS
+    if extra:
+        raise points.PointError(f"occasion.json: unknown fields {sorted(extra)}")
+    for key in ("name", "updated", "until", "evidence", "situation", "must", "ask"):
+        if not data.get(key):
+            raise points.PointError(f"occasion.json: {key} is missing")
+    for key in ("updated", "until"):
+        dt.date.fromisoformat(data[key])
+    known = {i.id for i in ideas}
+    for key, need in (("shortlist", "note"), ("out_for_now", "why")):
+        for row in data.get(key, []):
+            if row.get("idea") not in known:
+                raise points.PointError(f"occasion.json: {key} names an unknown idea {row.get('idea')!r}")
+            if not str(row.get(need, "")).strip():
+                raise points.PointError(f"occasion.json: {key} {row['idea']} needs {need}")
+    for n, shop in enumerate(data.get("shops", [])):
+        if not all(str(shop.get(k, "")).strip() for k in ("name", "for", "checked")):
+            raise points.PointError(f"occasion.json: shop {n} needs name, for and checked")
+    return data
+
+
 def _record_history(root: Path, today: dt.date, s: dict[str, Any]) -> list[dict[str, Any]]:
     path = root / "state" / "history.jsonl"
     rows = [r for _, r in points.read_jsonl(path)]
@@ -91,7 +123,7 @@ def _record_history(root: Path, today: dt.date, s: dict[str, Any]) -> list[dict[
 
 
 def build(root: Path) -> int:
-    cfg, _, g, ideas = load_all(root)
+    cfg, pts, g, ideas = load_all(root)
     traits = portrait.load(root, g)
     today = _today()
     aff = graph.affinity(g)
@@ -102,7 +134,8 @@ def build(root: Path) -> int:
     history = _record_history(root, today, render.stats(g))
     (root / "GRAPH.md").write_text(render.graph_md(g, aff, traits, expand, qs, today, history))
     (root / "IDEAS.md").write_text(render.ideas_md(picked, ruled_out, seeds, g, aff, today))
-    (root / "BRIEF.md").write_text(render.brief_md(g, aff, traits, picked, ruled_out, qs, today, ideas, load_sizes(root)))
+    (root / "BRIEF.md").write_text(render.brief_md(g, aff, traits, picked, ruled_out, qs, today, ideas, load_sizes(root),
+                                                        load_occasion(root, ideas), pts, cfg["sources"]))
     _summary(f"- built: {len(g.entities)} nodes, {len(g.edges)} links, {len(picked)} ideas ranked, "
              f"{len(ruled_out)} ruled out, {len(seeds)} seeds, {len(qs)} questions")
     return 0

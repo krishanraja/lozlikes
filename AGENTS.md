@@ -7,9 +7,12 @@ ideation: gift ideas come from walking it. It is Krish's private family matter.
 ## Any AI tool: ideas on the fly
 
 If you were asked for gift ideas for Loz, read [BRIEF.md](BRIEF.md) first. It
-is generated from the graph every week and holds everything you need: who she
-is, what she loves (and where each like holds), the rules every idea must pass,
-the ideas already rejected, and the current best ideas. Give up to five ideas,
+is generated from the graph every week and holds everything you need: the gift
+moment Krish is shopping for now, if there is one ("Right now", from
+data/occasion.json), who she is, her sizes, what she loves (and where each like
+holds), the rules every idea must pass, the ideas already rejected, the current
+best ideas, and every observation on file. If "Right now" is there, do what it
+asks. Otherwise give up to five ideas,
 each with the part of who she is it serves and one plain sentence on why. You
 need no code to do that. If you can also commit here, follow docs/ideate.md to
 add them, and run `python -m lozlikes check` before you push to `main`.
@@ -54,6 +57,10 @@ links from her (GRAPH.md, `first_hand` in state/history.jsonl), 32 on
   inferred with a reason) and cites its evidence. `lozlikes/graph.py` holds
   the types, the relations and the affinity walk.
 - `data/ideas.jsonl`: concrete gift ideas, each linked to the nodes it draws on.
+- `data/occasion.json`: the gift moment Krish is shopping for now (situation,
+  rules for it, shortlist, shops checked, what he wants back). It leads
+  BRIEF.md until its `until` date, then drops out. Replace it for the next one.
+- `data/sizes.json`: her sizes, read from her labels.
 - `lozlikes/portrait.py`: what her likes say about who she is.
 - `lozlikes/ideate.py`: the critic (rejected, rules, context, mash-ups), the
   ranking, what to explore next, and questions only Krish can answer.

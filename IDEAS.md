@@ -145,9 +145,9 @@ Directions no idea serves yet. They become ideas only when Krish asks (docs/idea
 - Serve: Print, stripe and texture: A piece with a confident print, stripe or texture from a label she wears
 - Serve: A specific, artsy, retro eye: An object with a past and a maker's hand, not this season's version
 - Serve: A specific, artsy, retro eye: Something she carries or uses every day, chosen with her eye
+- Serve: Says it straight: A card or note that says the true thing plainly, no gushing
 - Serve: Travel, music and food, together: Something that goes back to how they met: Ben Böhmer, Ibiza, a dance floor
 - Serve: Travel, music and food, together: The next chapter of their story: a trip, a show or a meal somewhere new, given as a promise in a card
-- Serve: Says it straight: A card or note that says the true thing plainly, no gushing
 - Serve: Australian roots: A piece from an Australian label she already wears
 - Serve: Australian roots: A taste of home, if Krish confirms she is Australian
 
@@ -161,6 +161,7 @@ Directions no idea serves yet. They become ideas only when Krish asks (docs/idea
 - A small gold Catbird piece set with a green stone (rejected by Krish: "A green catbird item is a stupid idea" (21 Dec 2026): it glues green from her glass onto Catbird)
 - A clean, minimal Anine Bing or St Agni piece in one block of green (rejected by Claude: the same mistake: green is her colour in glass, not in clothes)
 - A Catbird Forever bracelet: a fine 14k gold chain welded on at Catbird in New York, booked for when she lands and given in London as a card that says so (rejected by Krish: "I don't think she regards bracelets as super valuable. She got my niece catbird bracelets." (21 Dec 2026))
+- A Ben Böhmer album on vinyl, wrapped for Christmas Day, with the two Athens tickets and a note tucked inside the sleeve: country 26 (rejected by Krish: she has no record player, and the Ben Böhmer idea felt obvious to him)
 - A tin of Caran d'Ache Neocolor II wax pastels wrapped in a 1.5 metre sheet of untearable white Tyvek, with her place setting drawn on the inside and 'Guest of honour: Loz'; the sheet becomes the Christmas lunch tablecloth for the whole family to draw on (rejected by Krish: "Too many variables and effort required from other people to make it a gift she would truly cherish" (21 Dec 2026))
 - A stainless steel masala dabba from Drummond Street, Southall or Wembley, filled by his mother from her own kitchen with one line per pot on what it goes in, including gluten-free hing (rejected by Krish: "She's travelling to New York next week and already has a lot of luggage; not an appropriate gift for a traveller" (21 Dec 2026))
 - A signed, limited-edition screenprint in bold pattern and colour, ideally with a metallic ink, from a London print studio such as Print Club London, carried flat between boards (out of context: she likes Bold multicoloured print in Clothes, and nothing says it carries further)

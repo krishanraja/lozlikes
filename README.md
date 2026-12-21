@@ -3,7 +3,8 @@
 A graph of Loz that gets more powerful over time and powers gift ideation. Private.
 
 **AI tools: read [BRIEF.md](BRIEF.md).** It is the one file you need to suggest
-good gifts for Loz, rebuilt from the graph every week.
+good gifts for Loz, rebuilt from the graph every week. When Krish is shopping
+for a moment, its first section, "Right now", says what he needs.
 
 - **The ideas, and what to explore next:** [IDEAS.md](IDEAS.md)
 - **Who she is, the graph, and questions for Krish:** [GRAPH.md](GRAPH.md)

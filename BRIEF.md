@@ -4,6 +4,60 @@
 
 As of 2026-12-21. Generated from the graph each week. If you are an AI tool helping Krish choose a gift for his wife Loz, this file is all you need: read it, then suggest ideas by the rules below. It is private: do not repeat it anywhere public, and never search the web for her (searching for things she likes is fine).
 
+## Right now: Christmas Day 2026
+
+Written 2026-12-21 from what Krish told a Claude session on 21 December 2026. Valid until 2026-12-25. If Krish asks for gift help before then, this is the job.
+
+- Krish is shopping in London on Tuesday 22 and Wednesday 23 December 2026 and can go anywhere in the city. On 21 December he was around London Bridge.
+- She opens it on Christmas Day in London, in front of Krish's whole family. She will have a present for him, so there must be something to unwrap, not only a card or a booking.
+- She flies home to New York the following week, already carrying a lot of luggage.
+- Budget: a few hundred pounds in total, ideally a couple of things: one to wear, one that means something.
+- He wants it deeply meaningful and valuable, and not obvious. He has turned down ideas for being obvious (Ben Böhmer tickets) and for depending on other people (a family-drawn tablecloth, a spice tin filled by his mother).
+
+**Every pick must:**
+
+- Be small, light and unbreakable: it flies to New York in her luggage. No glass, ceramics, bottles, homewares or anything bulky.
+- Stand on its own: nothing that relies on other people's effort or many moving parts to land.
+- Not be jewellery of any kind: the next jewellery Krish gives her will be an engagement ring.
+- Be gluten free if it is food.
+- Be buyable in person in London on 22 or 23 December. Online orders will not arrive by Christmas Day.
+- Serve who she is (the section below), not just a thing she likes. Never glue two of her likes into one object.
+
+**Already decided:**
+
+- Something to wear: Krish is going to Anine Bing, 3 Grosvenor Street, Mayfair, on 22 December. The leading pick is the Scott silk-blend shirt in champagne, size S; her sizes are further down.
+- Kept for later, not for Christmas Day: Ben Böhmer live in Athens on 27 June 2027. Greece would be their 26th country.
+
+**The shortlist for this trip** (Claude's research so far; improve on it):
+
+- Anine Bing's Scott silk-blend shirt in champagne, size S, from Anine Bing at 3 Grosvenor Street, Mayfair. https://www.aninebing.com/ Champagne matches the sheen her wardrobe keeps returning to (a champagne satin top with crystal buttons, gold lurex thread). If it is not right, any one Anine Bing piece in her size; a knit in M.
+- An original antique map of the Balearics showing Ibiza (spelled Yvice on the old maps), from Altea Gallery in Mayfair: Vandermaelen 1827 at £220 or Santini 1784 at £650, unframed in a folder so it flies flat, to frame in New York. https://www.alteagallery.com/product/vandermaelen-balearics-21116/ Claude's lead for the meaningful one: the island where they met, as a two-hundred-year-old object she keeps. Five minutes' walk from Anine Bing. On the card: 'Where it started', then their 25 countries and three homes, with a blank line for number 26.
+- A short handwritten note from Krish saying plainly the three things he most admires in her, no gushing, to go with whichever gift he picks. Goes with whatever he buys. She runs a consultancy called Cut the Crap: say it straight.
+- Over-ear headphones with a retro, steel-and-leather design for the flight to New York, warm on cold ears. He says what she listens on could be better than AirPods; over-ears keep her ears warm (she is often cold) and suit the flight. UK price and stock not checked.
+- A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York. https://www.libertylondon.com/ Light, warm, a print (her wardrobe is full of them), and a piece of London she takes home. Could be tied on her bag: she is known as the bag lady. Prices not checked.
+- A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols. https://www.selfridges.com/GB/en/cat/bec-bridge/ An Australian label she already wears, UK 8, as the fallback for the clothing piece.
+- An envelope to open on Christmas Day: her arrival in New York next week, handled. A car booked to meet her at the airport and take her and all her luggage home, and a table booked for her first night at a gluten-free-friendly restaurant she has wanted to try. Weightless and caring, but not something she would treasure for years. Needs her flight details.
+
+**Good ideas that do not fit this occasion:**
+
+- A piece of green coloured glass for the home: a vase, carafe or set of tumblers: glass breaks in luggage; keep for a gift delivered in New York
+- The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon: glass, bulky and far over budget
+- A disco ball for the home: she already has one, and it is bulky
+- Georg Jensen's Arne Jacobsen cutlery in matte stainless steel, the pared-back mid-century Danish design: heavy homewares for her luggage
+- The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder: she has no record player
+- A Ben Böhmer album on vinyl, wrapped for Christmas Day, with the two Athens tickets and a note tucked inside the sleeve: country 26: she has no record player, and Krish found the Ben Böhmer idea obvious
+- A bottle from an Australian maker to open together: a bottle in her luggage
+
+**Shops already looked at:**
+
+- **Anine Bing**. 3 Grosvenor Street, Mayfair, W1 (Bond Street station), its only UK store. Open 11am to 7pm on 21 December; check 22 and 23 December. For: The clothing piece. Checked: 21 Dec 2026, store page. https://www.aninebing.com/
+- **Altea Gallery**. 35 St George Street, London W1S 2FN. Normally Monday to Friday 10am to 6pm, Saturday 10am to 4pm; Christmas hours not confirmed, phone first. For: Antique maps of the Balearics with Ibiza. On its website on 21 Dec: Vandermaelen 1827 Balearics and Sardinia £220 (stock 21116); Santini 1784 Majorque, Minorque et Yvice £650 (20247); Lotter 1760 £950 (22199); Seutter 1741 £980 (23095). Checked: 21 Dec 2026, its website. https://www.alteagallery.com/?s=balearic&post_type=product
+- **The Map House**. Knightsbridge. For: London's oldest antique map dealer (since 1907), a second place to look for Ibiza or the Balearics. Checked: 21 Dec 2026: website only; address, hours and stock not checked. https://www.themaphouse.com/
+- **Selfridges**. 400 Oxford Street, W1 (Bond Street station). For: Bec + Bridge clothing and St Agni bags, both labels she wears. Checked: Dec 2026: the brands' Selfridges pages; stock not checked. https://www.selfridges.com/GB/en/cat/bec-bridge/
+- **Liberty**. Regent Street, W1 (Oxford Circus station). For: Liberty print silk scarves. Checked: Dec 2026: prices and stock not checked. https://www.libertylondon.com/
+
+**What Krish wants from you:** Plan his shopping for 22 December. Give him a route, starting from Anine Bing or ending there, and the one or two things to buy. For each, give the shop, address, item, price in pounds, the part of 'Who she is' it serves, what to phone ahead to check, and a fallback if it has gone. Improve on the shortlist if you can, but only with real items in real London shops; check prices, stock and Christmas opening hours on the web, and say plainly what you could not check. End with a few plain lines for the card, which Krish will write himself in his own words.
+
 ## Who she is
 
 - **Travel, music and food, together** (90% sure). Their life together is travel, music and food: they met in Ibiza watching Ben Böhmer, have been to 25 countries together and have lived in three. For a gift: The next chapter of their story: a trip, a show or a meal somewhere new, given as a promise in a card; Something that goes back to how they met: Ben Böhmer, Ibiza, a dance floor. Avoid: Jewellery: the next piece should be an engagement ring; Anything that adds weight or bulk to her luggage: she travels constantly and already carries a lot.
@@ -90,6 +144,7 @@ Already rejected, never propose again in other words:
 - A small gold Catbird piece set with a green stone (rejected by Krish: "A green catbird item is a stupid idea" (21 Dec 2026): it glues green from her glass onto Catbird)
 - A clean, minimal Anine Bing or St Agni piece in one block of green (rejected by Claude: the same mistake: green is her colour in glass, not in clothes)
 - A Catbird Forever bracelet: a fine 14k gold chain welded on at Catbird in New York, booked for when she lands and given in London as a card that says so (rejected by Krish: "I don't think she regards bracelets as super valuable. She got my niece catbird bracelets." (21 Dec 2026))
+- A Ben Böhmer album on vinyl, wrapped for Christmas Day, with the two Athens tickets and a note tucked inside the sleeve: country 26 (rejected by Krish: she has no record player, and the Ben Böhmer idea felt obvious to him)
 - A tin of Caran d'Ache Neocolor II wax pastels wrapped in a 1.5 metre sheet of untearable white Tyvek, with her place setting drawn on the inside and 'Guest of honour: Loz'; the sheet becomes the Christmas lunch tablecloth for the whole family to draw on (rejected by Krish: "Too many variables and effort required from other people to make it a gift she would truly cherish" (21 Dec 2026))
 - A stainless steel masala dabba from Drummond Street, Southall or Wembley, filled by his mother from her own kitchen with one line per pot on what it goes in, including gluten-free hing (rejected by Krish: "She's travelling to New York next week and already has a lot of luggage; not an appropriate gift for a traveller" (21 Dec 2026))
 
@@ -116,7 +171,6 @@ Also on file:
 - Priya Parker's The Art of Gathering, on designing gatherings where people belong. Serves: Designs for others, rarely the guest.
 - A box of the Australian pantry things she grew up with, every item a gluten-free version. Serves: Australian roots, Playful, and makes others play.
 - A bottle from an Australian maker to open together. Serves: Australian roots.
-- A Ben Böhmer album on vinyl, wrapped for Christmas Day, with the two Athens tickets and a note tucked inside the sleeve: country 26. Serves: Travel, music and food, together, Says it straight. Something real to unwrap in front of the family, with the trip hidden inside it: the artist they met to, the next country they will see together.
 - A night at a small hotel famous for its service, so she is the guest for once. Serves: Designs for others, rarely the guest.
 - A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan. Serves: Designs for others, rarely the guest.
 - A disco ball for the home. Serves: Playful, and makes others play, Things that catch the light.
@@ -142,6 +196,78 @@ Also on file:
 - Will Guidara's Unreasonable Hospitality, on going past service to make guests feel seen. Serves: Designs for others, rarely the guest.
 - Two tickets to Vinyl Nights Presents Return to '76 at the New York Transit Museum: a disco dance party on vinyl in the old subway station. Serves: Simplicity with an edge. It gives her energy as a night out: 1970s disco to dance to, somewhere she is a guest, not the host.
 
+## Everything on file about her
+
+Each line is one observation, in our words (Krish's own notes are paraphrased, never quoted). The graph above is built from these.
+
+**Krish's own notes from the orb or the Stream, tagged Loz likes in Control Centre** (weight 1):
+
+- In clothes she goes for block colours.
+- She likes clothes from Anine Bing.
+- She likes coloured glass, green most of all.
+- She likes jewellery from Catbird, the jeweller.
+- She likes Kinder chocolate.
+- She likes stainless steel at home: cutlery, plates and other homewares.
+- She likes disco balls.
+- She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack.
+- She likes clothes from St Agni, the Australian label.
+
+**What Krish tells a Claude session directly** (weight 1):
+
+- She is always listening to something, on AirPods. Krish thinks what she listens on could be better.
+- Her taste is specific, artsy and retro, the way her notepads are.
+- She is known as the bag lady: she always has a canvas bag or a small handbag on her.
+- She has worked at three beauty companies, including e.l.f. and Revlon.
+- She does not regard bracelets as especially valuable.
+- She has bought Catbird bracelets as gifts for Krish's niece.
+- She loves the taste of coffee, but caffeine makes her jittery, so she drinks a lot of decaf coffee pods.
+- What she complains about most is being cold or tired.
+- They are both serious foodies.
+- Greece is not yet one of the 25 countries they have been to together.
+- She keeps notes, cards and letters, clothes with a story, and objects from their trips.
+- They met in Ibiza, watching Ben Böhmer play.
+- They both love music.
+- She does not have a record player.
+- The next jewellery Krish gives her should be an engagement ring, so no other jewellery for now.
+- They travel the world together: 25 countries so far, and they have lived in three countries together.
+- When she treats herself it is something to wear, a great meal or bottle, beauty or wellbeing, or something for home.
+
+**Labels and pieces in her wardrobe, photographed by Krish** (weight 0.9):
+
+- She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A).
+- She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4.
+- She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S.
+- She owns a button-front piece in a bold, multicoloured patchwork print.
+- She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10.
+- She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8.
+- She owns a grey and cream check wool-blend coat from H&M, EUR 36 / US 6 (165/84A).
+- She owns a cream open-crochet knit from Zara, size M.
+- She owns an ivory satin blouse with black polka dots from Zara, size S.
+
+**Choices Loz made planning their engagement party (Control Centre planning workflows)** (weight 0.7):
+
+- Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables.
+- She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it.
+- She owned the vendor and load-in schedule for the engagement party.
+- Gluten intolerant, not coeliac: a shared buffet is fine, but any food gift must be gluten free.
+- Engaged to Krish. Their engagement party was on 5 September 2026: an Indian high chai in a garden marquee in England.
+
+**Her public work profile and posts, as Control Centre's contact record holds them** (weight 0.4):
+
+- In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'.
+- President of The Publish Press since January 2026. Runs Press Publish, its events for professional creators: New York (450+ creators) and Los Angeles at the Fox Studio Lot (600+).
+- Studied Media and Communications at Swinburne University of Technology in Melbourne. Likely Australian (Loz is the Australian nickname for Lauren). Inferred, not confirmed.
+- Career in brands and experiences: senior director of global and US media at e.l.f. Beauty, co-founder of Cut the Crap, head of marketing and guest experience at Pew Pew NYC, general manager at Atelier.
+- Lives in New York City.
+- Skills she lists: experiential marketing, experience design, guest experience, brand development.
+- Goes to industry events: Cannes Lions in 2026, a panel at SXSW.
+- An older public post of hers: 'Excuses are for losers... Just do it'.
+
+**Lozatron, her work news brief: what she asked it to cover and her taps on it** (weight 0.2):
+
+- Her work brief asks for the business of creators: deals, funding, monetization, creator-as-company, and how media businesses actually work.
+- Her rules for the brief: lead with the point, no warm-up, no em dashes, no old news. Write her card the same way.
+
 ## Not known yet (ask Krish rather than assume)
 
 - Is this her? Under the calm basics there is energy: the rock and roll edge of Anine Bing, the driving pulse of Chase, a disco ball's glitter. She likes things that turn a night up.
@@ -153,4 +279,4 @@ Also on file:
 
 ## How to answer
 
-Give up to five ideas. For each: the idea in one line, which part of who she is it serves, one plain sentence on why it fits her, and a link if there is one. Prefer ideas not already in the list above. If you can commit to this repository, follow docs/ideate.md to add them; if you can only read, answer in the chat.
+If the 'Right now' section is at the top of this file, do what it asks first. Otherwise, give up to five ideas. For each: the idea in one line, which part of who she is it serves, one plain sentence on why it fits her, and a link if there is one. Prefer ideas not already in the list above. If you can commit to this repository, follow docs/ideate.md to add them; if you can only read, answer in the chat.
