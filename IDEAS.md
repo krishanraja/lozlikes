@@ -161,5 +161,7 @@ Directions no idea serves yet. They become ideas only when Krish asks (docs/idea
 - A small gold Catbird piece set with a green stone (rejected by Krish: "A green catbird item is a stupid idea" (21 Dec 2026): it glues green from her glass onto Catbird)
 - A clean, minimal Anine Bing or St Agni piece in one block of green (rejected by Claude: the same mistake: green is her colour in glass, not in clothes)
 - A Catbird Forever bracelet: a fine 14k gold chain welded on at Catbird in New York, booked for when she lands and given in London as a card that says so (rejected by Krish: "I don't think she regards bracelets as super valuable. She got my niece catbird bracelets." (21 Dec 2026))
+- A tin of Caran d'Ache Neocolor II wax pastels wrapped in a 1.5 metre sheet of untearable white Tyvek, with her place setting drawn on the inside and 'Guest of honour: Loz'; the sheet becomes the Christmas lunch tablecloth for the whole family to draw on (rejected by Krish: "Too many variables and effort required from other people to make it a gift she would truly cherish" (21 Dec 2026))
+- A stainless steel masala dabba from Drummond Street, Southall or Wembley, filled by his mother from her own kitchen with one line per pot on what it goes in, including gluten-free hing (rejected by Krish: "She's travelling to New York next week and already has a lot of luggage; not an appropriate gift for a traveller" (21 Dec 2026))
 
 Nothing here is bought, booked or sent by this repository. Every idea is for Krish to choose.

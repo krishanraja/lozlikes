@@ -12,13 +12,13 @@ What the things she likes say about her. Each statement is held up by the likes 
 
 - Because: How they met, in Ibiza (They met in Ibiza on a dance floor, watching Ben Böhmer); Travel (Twenty-five countries together and three homes in three countries); Music (Music is how their story started); Food (They are both serious foodies); Ben Böhmer (The artist playing when they met)
 - For a gift: The next chapter of their story: a trip, a show or a meal somewhere new, given as a promise in a card; Something that goes back to how they met: Ben Böhmer, Ibiza, a dance floor
-- Avoid: Jewellery: the next piece should be an engagement ring
+- Avoid: Jewellery: the next piece should be an engagement ring; Anything that adds weight or bulk to her luggage: she travels constantly and already carries a lot
 
 **Designs for others, rarely the guest** (confidence 0.80). She designs experiences for other people down to the details most people never see, so she rarely gets to be the guest herself.
 
 - Because: Hosting, bringing people together (She hosts and brings people together, at home and for work); The details most people never see (She owns the details others never see: decor, the load-in schedule, her events); Being seen and cared for (Her own words: a good experience leaves people seen and cared for); Live events (Her job is running events for hundreds of people)
 - For a gift: An experience where every detail is handled for her and she only has to turn up; Being looked after with the same care she gives others
-- Avoid: Anything that gives her work: planning, assembling, hosting
+- Avoid: Anything that gives her work: planning, assembling, hosting; A gift that depends on other people's effort or many moving parts to land
 
 **Print, stripe and texture** (confidence 0.80). Her wardrobe is full of print, stripe and texture: polka dots, pinstripes, a honeycomb print, a bold multicoloured patchwork, seersucker, crochet and check. Pattern is part of how she dresses.
 
