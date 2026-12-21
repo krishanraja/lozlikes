@@ -17,24 +17,23 @@ Lozatron know.
 ## Where it is right now (as of 2026-12-21)
 
 Objective (Krish, 2026-12-21): a graph of Loz that gets more powerful over
-time and powers ideation. Number not set yet; proposed in AGENTS.md.
+time and powers ideation. Number not set yet; proposed in AGENTS.md
+(first-hand links, 32 today, to 100 by 31 March 2027).
 
-The graph is built: observations, nodes, links with their basis, an affinity
-walk, ranked ideas, and seeds (crossovers, bridges, lookalikes, themes). The
-weekly session feeds Krish's orb notes in, researches, and ideates
-(docs/weekly-run.md). First read of the idea bank: 9 Loz likes notes.
+Live on `main`: 24 observations, 71 nodes, 103 links, a seven-statement
+portrait of who she is, a critic, 41 ideas (5 ruled out with reasons), and
+BRIEF.md, the one file any AI tool reads to suggest ideas with no code. The
+weekly feed adds Krish's orb notes every Monday; ideas run only when he asks.
 
 ## What is waiting on Krish
 
-1. Set the North Star.
-
-The idea bank read is on (Krish opted in on 2026-12-21) and a weekly scheduled
-session brings his Loz likes notes in as paraphrases (docs/vault-feed.md).
-
-The Lozatron feed is switched off (Ruling, Krish, 2026-12-21): Lauren has never
-tapped her brief's buttons, so its key is not worth making yet. Lozatron's own
-learn.yml has the same missing key and fails daily.
+1. Make `main` the default branch: GitHub, lozlikes, Settings, General,
+   Default branch. This environment may not change repository settings.
+   Until then the Monday workflow runs from the old branch.
+2. Then, if he wants it tidy, delete the old branch
+   `claude/intelligent-carson-ecfyhh` (everything on it is on `main`).
+3. Set the North Star number.
 
 ## Read next
 
-- `docs/sources-audit.md`, `docs/vault-feed.md`, `AGENTS.md`.
+- `BRIEF.md`, `AGENTS.md`, `docs/weekly-run.md`, `docs/ideate.md`, `docs/vault-feed.md`.

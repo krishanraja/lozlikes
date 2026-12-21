@@ -10,19 +10,18 @@
   the conservative form: each item comes in as a short paraphrase of what it
   tells us about Loz, as graph nodes and links with the bank item's id as evidence, never his
   exact words. He can change that; record it as `Ruling (Krish, ...)` if he does.
-- **Running.** Two Claude Code sessions have this repository and the Control
-  Center connector:
-  - "lozlikes: weekly feed" (session_013nodCc3fwZHMoEH2hhsEP3, Sonnet, light),
+- **Running.** Two Claude Code sessions have this repository on `main`, the
+  Control Center connector, and Auto mode, so nothing stops to ask:
+  - "lozlikes: weekly feed (main)" (session_013nodCYgj2HAGp2uX1FWTX5, Sonnet),
     woken each Monday at 06:47 UTC by the scheduled task "lozlikes: weekly
-    additions" (trig_01AbzpEaLXXnGBSBeuxXzFTu). It only adds new notes
+    additions" (trig_01EbZv1EpbVb6Co5fFYnxeLm). Additions only
     (docs/weekly-run.md).
-  - "lozlikes: ideas" (session_013nodCaoimHeShGN8zmYn36), woken only when Krish
-    runs the scheduled task "lozlikes: ideas now" (trig_01MvJDTy9QRTaVzSepgjyGsM,
-    no schedule). One pass under a ceiling (docs/ideate.md).
+  - "lozlikes: ideas (main)" (session_013nodCXk4R98zMNxoUpLmCG), woken only
+    when Krish runs "lozlikes: ideas now" (trig_01M6ogzcXf1R3hxR6GZBVNtk, no
+    schedule). One pass under a ceiling (docs/ideate.md).
   A scheduled task that starts a fresh session cannot reach this private
-  repository, which is why both wake a session that has it. The earlier tasks
-  (trig_01ELwbnKK99xzrxY3qKDG3sh and trig_0129KsyW1vycKueA5EE9ktfg) are
-  switched off.
+  repository, which is why both wake a session that has it. Every earlier
+  task is switched off and every earlier session archived.
 - **Do not make a new claude.ai connector link** on the connector page: it
   switches off the old link and the idea bank permission with it. If one is
   ever made, put it into claude.ai and press the idea bank button again.
