@@ -4,9 +4,13 @@
 
 As of 2026-12-21. Every idea serves something true about who she is (GRAPH.md, Who she is), and passes the critic: no mash-ups, likes kept in their context, her rules kept. Ranked by how close it sits to her in the graph.
 
-## 1. A piece of green coloured glass for the home: a vase, carafe or set of tumblers
+## 1. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon
 
-Serves: Things that play with light at home. Size: medium. Score 1.20.
+Serves: Things that play with light at home. Size: big. Score 1.25. [Link](https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green)
+
+A lamp is green glass doing what she loves it for: light passing through colour, at home.
+
+Listed at $3,750; a big gift. Green kept in glass, where she likes it.
 
 Evidence:
 - Coloured glass: She likes coloured glass, green most of all
@@ -33,7 +37,7 @@ Evidence:
 
 ## 4. A well made stainless steel homewares piece: a cutlery set or serving plates
 
-Serves: Considered, pared-back style. Size: medium. Score 0.75.
+Serves: Considered, pared-back style. Size: medium. Score 0.80.
 
 Evidence:
 - Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
@@ -65,7 +69,19 @@ Evidence:
 - Anine Bing: She likes clothes from Anine Bing
 - Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 8. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan
+## 8. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them
+
+Serves: Playful, and makes others play. Size: small. Score 0.57. [Link](https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us)
+
+A small, unpretentious joy chosen exactly right, with a wink in how she finds it.
+
+Plain Kinder Chocolate only: no gluten ingredients listed. Never Bueno or the Cereals bar, which contain wheat. Read the label for may-contain warnings.
+
+Evidence:
+- Kinder chocolate: She likes Kinder chocolate
+- Food: Food includes Kinder chocolate, and She likes Kinder chocolate
+
+## 9. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan
 
 Serves: Designs for others, rarely the guest. Size: medium. Score 0.56.
 
@@ -74,16 +90,25 @@ Evidence:
 - Being seen and cared for: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
 - Experiences: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / Skills she lists: experiential marketing, experience design, guest experience, brand development
 
-## 9. A disco ball for the home
+## 10. A disco ball for the home
 
-Serves: Playful, and makes others play, Things that play with light at home. Size: small. Score 0.46.
+Serves: Playful, and makes others play, Things that play with light at home. Size: small. Score 0.42.
 
 Evidence:
 - Disco ball: She likes disco balls
 - Playful, interactive: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
 - Decor: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
 
-## 10. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
+## 11. Georg Jensen's Arne Jacobsen cutlery in matte stainless steel, the pared-back mid-century Danish design
+
+Serves: Considered, pared-back style. Size: medium. Score 0.38. [Link](https://www.georgjensen.com/en-us/dining-and-bar/cutlery/arne-jacobsen-5-pcs.-set-%28012-017-021-022-031%29/3355555.html)
+
+Evidence:
+- Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
+- Georg Jensen: Georg Jensen has Stainless steel, and She likes stainless steel at home: cutlery, plates and other homewares
+- Minimal, pared back: Minimal, pared back is a quality of Anine Bing, and She likes clothes from Anine Bing
+
+## 12. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
 
 Serves: Simplicity with an edge. Size: small. Score 0.37.
 
@@ -92,38 +117,20 @@ Evidence:
 - Midnight Express soundtrack (1978): Midnight Express soundtrack (1978) includes Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
 - Giorgio Moroder: Giorgio Moroder made Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
 
-## 11. Georg Jensen's Arne Jacobsen cutlery in matte stainless steel, the pared-back mid-century Danish design
-
-Serves: Considered, pared-back style. Size: medium. Score 0.36. [Link](https://www.georgjensen.com/en-us/dining-and-bar/cutlery/arne-jacobsen-5-pcs.-set-%28012-017-021-022-031%29/3355555.html)
-
-Evidence:
-- Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
-- Georg Jensen: Georg Jensen has Stainless steel, and She likes stainless steel at home: cutlery, plates and other homewares
-- Minimal, pared back: Minimal, pared back is a quality of Anine Bing, and She likes clothes from Anine Bing
-
-## 12. A small dinner for her closest friends in New York, all gluten free, with her doing nothing
-
-Serves: Designs for others, rarely the guest. Size: medium. Score 0.35.
-
-Evidence:
-- Hosting, bringing people together: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
-- New York: Lives in New York City
-- Food: Food includes Kinder chocolate, and She likes Kinder chocolate
-
 ## What to explore next
 
 Directions no idea serves yet. They become ideas only when Krish asks (docs/ideate.md).
 
 - Serve: Says it straight: A card or note that says the true thing plainly, no gushing
-- Serve: Simplicity with an edge: A night that turns up: music, light, somewhere to dance or listen
-- Serve: Simplicity with an edge: Music with a pulse, given as an evening rather than an object
 - Lookalike: Mejuri: like Catbird
+- Serve: Australian roots: Something from home, if Krish confirms she is Australian
 - Serve: Designs for others, rarely the guest: An experience where every detail is handled for her and she only has to turn up
 - Serve: Designs for others, rarely the guest: Being looked after with the same care she gives others
-- Serve: Australian roots: Something from home, if Krish confirms she is Australian
+- Serve: Simplicity with an edge: A night that turns up: music, light, somewhere to dance or listen
+- Serve: Simplicity with an edge: Music with a pulse, given as an evening rather than an object
+- Serve: Considered, pared-back style: One excellent classic from a maker she already trusts, or that maker's true peer
+- Serve: Considered, pared-back style: Quality over quantity: one thing she will use for years
 - Serve: Things that play with light at home: One beautiful object for home that works with light: glass, mirror or a lamp
-- Serve: Playful, and makes others play: A small, unpretentious joy, chosen exactly right
-- Serve: Playful, and makes others play: Something with a wink that makes a room or a day more fun
 
 ## Ruled out, and why
 
