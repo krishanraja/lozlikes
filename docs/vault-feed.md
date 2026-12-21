@@ -10,8 +10,17 @@
   the conservative form: each item comes in as a short paraphrase of what it
   tells us about Loz, with facets and the bank item's id as evidence, never his
   exact words. He can change that; record it as `Ruling (Krish, ...)` if he does.
-- **Running.** A scheduled task starts a fresh session each Monday at 06:47 UTC
-  with the prompt below, half an hour before this repository's workflow.
+- **Running.** The Claude Code session "lozlikes: Loz likes feed"
+  (session_013nodCbNBtth9T6Mg46ZNKs, which has this repository and the Control
+  Center connector) did the first read on 21 December 2026: 9 Loz likes items
+  and 2 together items read, 9 points and 7 ideas added. The scheduled task
+  "lozlikes: weekly Loz likes feed" (trig_0129KsyW1vycKueA5EE9ktfg) wakes that
+  same session each Monday at 06:47 UTC. A scheduled task that starts a fresh
+  session cannot reach this private repository, which is why the first task
+  (trig_01ELwbnKK99xzrxY3qKDG3sh) is switched off.
+- **Do not make a new claude.ai connector link** on the connector page: it
+  switches off the old link and the idea bank permission with it. If one is
+  ever made, put it into claude.ai and press the idea bank button again.
 
 ## The route: a weekly scheduled Claude session
 
