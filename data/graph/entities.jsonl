@@ -49,3 +49,16 @@
 {"id": "style:minimal", "type": "style", "label": "Minimal, pared back"}
 {"id": "style:block-colour", "type": "style", "label": "Block colours"}
 {"id": "brand:anine-bing", "type": "brand", "label": "Anine Bing", "note": "https://www.aninebing.com/ (Krish confirmed the label, 21 Dec 2026)"}
+{"id": "material:gold", "type": "material", "label": "Gold"}
+{"id": "brand:mejuri", "type": "brand", "label": "Mejuri"}
+{"id": "place:los-angeles", "type": "place", "label": "Los Angeles"}
+{"id": "brand:toteme", "type": "brand", "label": "Toteme"}
+{"id": "brand:reformation", "type": "brand", "label": "Reformation"}
+{"id": "brand:sezane", "type": "brand", "label": "Sezane"}
+{"id": "brand:ferrero", "type": "brand", "label": "Ferrero"}
+{"id": "place:italy", "type": "place", "label": "Italy"}
+{"id": "brand:georg-jensen", "type": "brand", "label": "Georg Jensen"}
+{"id": "place:denmark", "type": "place", "label": "Denmark"}
+{"id": "brand:sambonet", "type": "brand", "label": "Sambonet"}
+{"id": "era:mid-century", "type": "era", "label": "Mid-century"}
+{"id": "object:sommerso-vase", "type": "object", "label": "Murano sommerso glass vase"}
