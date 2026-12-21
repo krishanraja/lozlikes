@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__5a5f0dc7-bc93-4aa2-b85c-8055a149af0a__read_life_bank",
+      "Bash(git pull:*)",
+      "Bash(git fetch:*)",
+      "Bash(git status:*)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(python3 -m pip install:*)",
+      "Bash(python3 -m pytest:*)",
+      "Bash(python3 -m lozlikes:*)"
+    ]
+  }
+}

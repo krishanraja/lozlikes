@@ -6,6 +6,12 @@ connector. It only adds what Krish told the orb since last week. It does no
 web research and writes no ideas: those run only when he asks
 (docs/ideate.md), so the weekly run costs very little of his Claude usage.
 
+It runs unattended: Krish allowed it to read his idea bank without asking
+(21 Dec 2026), so `.claude/settings.json` allows `read_life_bank` and the git
+and Python commands this run uses, and nothing else. If a Monday run still
+stops for approval, switch the session "lozlikes: weekly feed" to Auto in its
+mode menu.
+
 The rules in AGENTS.md hold throughout: private, nothing reported to Control
 Centre's activity log, never Krish's exact words, nothing printed about her,
 nothing bought, booked or sent.
