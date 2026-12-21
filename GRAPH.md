@@ -2,7 +2,7 @@
 
 # The graph of Loz
 
-As of 2026-12-21: 89 nodes, 143 links (inferred 12, interpreted 39, observed 68, researched 24), 49 first-hand links from her, 33 observations.
+As of 2026-12-21: 90 nodes, 144 links (inferred 12, interpreted 39, observed 69, researched 24), 50 first-hand links from her, 35 observations.
 
 ## Who she is
 
@@ -142,7 +142,7 @@ Solid lines are first hand (her, or Krish). Dotted lines are researched or infer
 | St Agni | Brand or maker | 0.94 | She likes clothes from St Agni, the Australian label |
 | Disco ball | Kind of thing | 0.93 | She likes disco balls |
 | Chase by Giorgio Moroder | Song, album, book or film | 0.93 | She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack |
-| Catbird | Brand or maker | 0.91 | She likes jewellery from Catbird, the jeweller |
+| Catbird | Brand or maker | 0.91 | She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece |
 | Shimmer and sheen | Style | 0.84 | She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S |
 | Kinder chocolate | Food or drink | 0.80 | She likes Kinder chocolate |
 | Stainless steel | Material | 0.80 | She likes stainless steel at home: cutlery, plates and other homewares |

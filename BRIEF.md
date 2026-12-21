@@ -37,7 +37,7 @@ From Krish's photos of her wardrobe labels, 21 Dec 2026.
 - St Agni: She likes clothes from St Agni, the Australian label
 - Disco ball: She likes disco balls
 - Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-- Catbird: She likes jewellery from Catbird, the jeweller
+- Catbird: She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece
 - Shimmer and sheen: She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Kinder chocolate: She likes Kinder chocolate
 - Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
@@ -76,6 +76,7 @@ Already rejected, never propose again in other words:
 - Tickets to a creator or media conference she would not book for herself (rejected by Claude: a work gift that serves nothing in who she is)
 - A small gold Catbird piece set with a green stone (rejected by Krish: "A green catbird item is a stupid idea" (21 Dec 2026): it glues green from her glass onto Catbird)
 - A clean, minimal Anine Bing or St Agni piece in one block of green (rejected by Claude: the same mistake: green is her colour in glass, not in clothes)
+- A Catbird Forever bracelet: a fine 14k gold chain welded on at Catbird in New York, booked for when she lands and given in London as a card that says so (rejected by Krish: "I don't think she regards bracelets as super valuable. She got my niece catbird bracelets." (21 Dec 2026))
 
 ## The current best ideas
 
@@ -86,11 +87,11 @@ Already rejected, never propose again in other words:
 5. A St Agni piece in a block colour. Serves: Quality pieces, worn with personality.
 6. A well made stainless steel homewares piece: a cutlery set or serving plates. Serves: Quality pieces, worn with personality.
 7. A mid-century Murano sommerso vase with green layered through clear glass. Serves: Things that catch the light. https://www.originalmuranoglass.com/sommerso-collections/results,89-168/
-8. A Catbird Forever bracelet: a fine 14k gold chain welded on at Catbird in New York, booked for when she lands and given in London as a card that says so. Serves: Quality pieces, worn with personality. Her favourite jeweller, made permanent, and it travels as a card: nothing to pack or break. https://www.catbirdnyc.com/
-9. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them. Serves: Playful, and makes others play. A small, unpretentious joy chosen exactly right, with a wink in how she finds it. https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us
-10. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan. Serves: Designs for others, rarely the guest.
-11. A disco ball for the home. Serves: Playful, and makes others play, Things that catch the light.
-12. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder. Serves: Simplicity with an edge.
+8. A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York. Serves: Print, stripe and texture. Print is how she dresses, silk is light and unbreakable, and Liberty is London in one object. https://www.libertylondon.com/
+9. A piece of Catbird jewellery. Serves: Quality pieces, worn with personality.
+10. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them. Serves: Playful, and makes others play. A small, unpretentious joy chosen exactly right, with a wink in how she finds it. https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us
+11. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan. Serves: Designs for others, rarely the guest.
+12. A disco ball for the home. Serves: Playful, and makes others play, Things that catch the light.
 
 Also on file:
 
@@ -101,7 +102,7 @@ Also on file:
 - A box of the Australian pantry things she grew up with, every item a gluten-free version. Serves: Australian roots, Playful, and makes others play.
 - A bottle from an Australian maker to open together. Serves: Australian roots.
 - A night at a small hotel famous for its service, so she is the guest for once. Serves: Designs for others, rarely the guest.
-- A piece of Catbird jewellery. Serves: Quality pieces, worn with personality.
+- The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder. Serves: Simplicity with an edge.
 - A piece of jewellery engraved with the date of the engagement party. Serves: Quality pieces, worn with personality.
 - Fresh flowers every week for a month, arranged rather than bunched. Serves: Designs for others, rarely the guest.
 - A small dinner for her closest friends in New York, all gluten free, with her doing nothing. Serves: Designs for others, rarely the guest.

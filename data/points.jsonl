@@ -31,3 +31,5 @@
 {"id": "wd-zara-crochet", "observed": "2026-12-21", "source": "wardrobe", "kind": "like", "text": "She owns a cream open-crochet knit from Zara, size M.", "evidence": "Krish's photos of her wardrobe labels, 21 Dec 2026"}
 {"id": "wd-blanca", "observed": "2026-12-21", "source": "wardrobe", "kind": "like", "text": "She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S.", "evidence": "Krish's photos of her wardrobe labels, 21 Dec 2026"}
 {"id": "wd-hm-check", "observed": "2026-12-21", "source": "wardrobe", "kind": "like", "text": "She owns a grey and cream check wool-blend coat from H&M, EUR 36 / US 6 (165/84A).", "evidence": "Krish's photos of her wardrobe labels, 21 Dec 2026"}
+{"id": "ks-bracelets", "observed": "2026-12-21", "source": "krish-said", "kind": "dislike", "text": "She does not regard bracelets as especially valuable.", "evidence": "Krish, in a Claude session, 21 Dec 2026"}
+{"id": "ks-catbird-niece", "observed": "2026-12-21", "source": "krish-said", "kind": "fact", "text": "She has bought Catbird bracelets as gifts for Krish's niece.", "evidence": "Krish, in a Claude session, 21 Dec 2026"}

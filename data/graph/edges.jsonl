@@ -27,7 +27,7 @@
 {"src": "material:coloured-glass", "rel": "has", "dst": "colour:green", "basis": "observed", "evidence": ["orb-29ac818b-41e"], "confidence": 1.0, "added": "2026-12-21"}
 {"src": "material:coloured-glass", "rel": "relates_to", "dst": "category:homewares", "basis": "inferred", "evidence": ["Coloured glass is bought as vases, carafes and glasses"], "confidence": 0.8, "added": "2026-12-21"}
 {"src": "material:coloured-glass", "rel": "relates_to", "dst": "category:decor", "basis": "inferred", "evidence": ["Coloured glass is bought as vases and decorative pieces"], "confidence": 0.8, "added": "2026-12-21"}
-{"src": "person:loz", "rel": "likes", "dst": "brand:catbird", "basis": "observed", "evidence": ["orb-2a88a046-6a9"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "brand:catbird", "basis": "observed", "evidence": ["orb-2a88a046-6a9", "ks-catbird-niece"], "confidence": 1.0, "added": "2026-12-21"}
 {"src": "brand:catbird", "rel": "is_a", "dst": "category:jewellery", "basis": "observed", "evidence": ["orb-2a88a046-6a9"], "confidence": 1.0, "added": "2026-12-21"}
 {"src": "brand:catbird", "rel": "from", "dst": "place:new-york", "basis": "inferred", "evidence": ["Catbird is a jeweller from Brooklyn, New York"], "confidence": 0.8, "added": "2026-12-21"}
 {"src": "person:loz", "rel": "likes", "dst": "food:kinder-chocolate", "basis": "observed", "evidence": ["orb-41ed43b8-fc1"], "confidence": 1.0, "added": "2026-12-21"}
@@ -141,3 +141,4 @@
 {"src": "brand:bec-and-bridge", "rel": "signals", "dst": "portrait:australian-roots", "basis": "interpreted", "evidence": ["Bec + Bridge is Australian, and her piece was made in Australia"], "confidence": 0.8, "added": "2026-12-21"}
 {"src": "brand:camilla-and-marc", "rel": "signals", "dst": "portrait:australian-roots", "basis": "interpreted", "evidence": ["Camilla and Marc is a Sydney label"], "confidence": 0.8, "added": "2026-12-21"}
 {"src": "brand:blanca", "rel": "signals", "dst": "portrait:australian-roots", "basis": "interpreted", "evidence": ["Blanca is designed in Australia"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "dislikes", "dst": "object:bracelet", "basis": "observed", "evidence": ["ks-bracelets"], "confidence": 0.8, "added": "2026-12-21"}

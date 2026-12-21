@@ -77,20 +77,27 @@ Evidence:
 - Green: She likes coloured glass, green most of all
 - Murano sommerso glass vase: Murano sommerso glass vase has Coloured glass, and She likes coloured glass, green most of all
 
-## 8. A Catbird Forever bracelet: a fine 14k gold chain welded on at Catbird in New York, booked for when she lands and given in London as a card that says so
+## 8. A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York
 
-Serves: Quality pieces, worn with personality. Size: medium. Score 0.66. [Link](https://www.catbirdnyc.com/)
+Serves: Print, stripe and texture. Size: medium. Score 0.66. [Link](https://www.libertylondon.com/)
 
-Her favourite jeweller, made permanent, and it travels as a card: nothing to pack or break.
+Print is how she dresses, silk is light and unbreakable, and Liberty is London in one object.
 
-From about $98 for the chain. Book the appointment on Catbird's site.
+Check prices and prints in store.
 
 Evidence:
-- Catbird: She likes jewellery from Catbird, the jeweller
-- New York: Lives in New York City
-- Jewellery: Jewellery includes Catbird, and She likes jewellery from Catbird, the jeweller
+- Bold multicoloured print: She owns a button-front piece in a bold, multicoloured patchwork print / She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
+- Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 9. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them
+## 9. A piece of Catbird jewellery
+
+Serves: Quality pieces, worn with personality. Size: medium. Score 0.65.
+
+Evidence:
+- Catbird: She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece
+- Jewellery: Jewellery includes Catbird, and She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece
+
+## 10. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them
 
 Serves: Playful, and makes others play. Size: small. Score 0.56. [Link](https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us)
 
@@ -102,7 +109,7 @@ Evidence:
 - Kinder chocolate: She likes Kinder chocolate
 - Food: Food includes Kinder chocolate, and She likes Kinder chocolate
 
-## 10. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan
+## 11. A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan
 
 Serves: Designs for others, rarely the guest. Size: medium. Score 0.56.
 
@@ -111,7 +118,7 @@ Evidence:
 - Being seen and cared for: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
 - Experiences: In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / Skills she lists: experiential marketing, experience design, guest experience, brand development
 
-## 11. A disco ball for the home
+## 12. A disco ball for the home
 
 Serves: Playful, and makes others play, Things that catch the light. Size: small. Score 0.42.
 
@@ -119,15 +126,6 @@ Evidence:
 - Disco ball: She likes disco balls
 - Playful, interactive: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
 - Decor: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
-
-## 12. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
-
-Serves: Simplicity with an edge. Size: small. Score 0.41.
-
-Evidence:
-- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-- Midnight Express soundtrack (1978): Midnight Express soundtrack (1978) includes Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-- Giorgio Moroder: Giorgio Moroder made Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
 
 ## What to explore next
 
@@ -151,5 +149,6 @@ Directions no idea serves yet. They become ideas only when Krish asks (docs/idea
 - A box of pastries from a famous New York bakery (Gluten intolerant, not coeliac: a shared buffet is fine, but any food gift must be gluten free)
 - A small gold Catbird piece set with a green stone (rejected by Krish: "A green catbird item is a stupid idea" (21 Dec 2026): it glues green from her glass onto Catbird)
 - A clean, minimal Anine Bing or St Agni piece in one block of green (rejected by Claude: the same mistake: green is her colour in glass, not in clothes)
+- A Catbird Forever bracelet: a fine 14k gold chain welded on at Catbird in New York, booked for when she lands and given in London as a card that says so (rejected by Krish: "I don't think she regards bracelets as super valuable. She got my niece catbird bracelets." (21 Dec 2026))
 
 Nothing here is bought, booked or sent by this repository. Every idea is for Krish to choose.

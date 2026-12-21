@@ -42,6 +42,12 @@
       "weight": 0.9,
       "collect": false,
       "how": "Krish photographs labels; a session reads them into observations, nodes, links and data/sizes.json."
+    },
+    "krish-said": {
+      "label": "What Krish tells a Claude session directly",
+      "weight": 1.0,
+      "collect": false,
+      "how": "Written by the session he told, as observations with their links."
     }
   }
 }

@@ -87,3 +87,4 @@
 {"id": "colour:cream", "type": "colour", "label": "Cream"}
 {"id": "colour:champagne", "type": "colour", "label": "Champagne"}
 {"id": "portrait:print-and-texture", "type": "portrait", "label": "Print, stripe and texture"}
+{"id": "object:bracelet", "type": "object", "label": "Bracelets"}
