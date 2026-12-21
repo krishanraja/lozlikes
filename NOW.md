@@ -28,10 +28,11 @@ Loz likes, is sealed in Control Centre and not yet read.
 1. Press "Let Claude read my idea bank (not my private notes)" on the Control
    Centre connector page, and rule whether his words may be kept here as said
    or only paraphrased (docs/vault-feed.md). Then the weekly session is set up.
-2. Add the Actions secret `LOZ_SIGNAL_READ_KEY` (the same scoped reader token
-   Lozatron's learn.yml uses). Until then the workflow goes red at its last
-   step, by name, after rebuilding the ideas.
-3. Set the North Star.
+2. Set the North Star.
+
+The Lozatron feed is switched off (Ruling, Krish, 2026-12-21): Lauren has never
+tapped her brief's buttons, so its key is not worth making yet. Lozatron's own
+learn.yml has the same missing key and fails daily.
 
 ## Read next
 

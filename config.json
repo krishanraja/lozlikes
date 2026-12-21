@@ -31,8 +31,8 @@
     "lozatron": {
       "label": "Lozatron, her work news brief: what she asked it to cover and her taps on it",
       "weight": 0.2,
-      "collect": true,
-      "how": "lozlikes.sources.lozatron reads public.loz_recent_signals with the scoped reader token.",
+      "collect": false,
+      "how": "Off until Lauren taps the buttons in her brief (none recorded yet). To switch on: set collect to true and add the LOZ_SIGNAL_READ_KEY secret.",
       "supabase_url": "https://gojpffsrxybbpbdzzrvs.supabase.co",
       "ignore_before": "2026-10-07",
       "ignore_reason": "Every tap recorded on 6 October 2026 came from the build session testing the buttons, not from Lauren."

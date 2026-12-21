@@ -12,7 +12,7 @@ As of 2026-12-21. 15 data points.
 | Things Krish and Loz did or decided together, tagged together in Control Centre | 0.6 | 0 | The same Claude session as orb, reading the together tag. |
 | Choices Loz made planning their engagement party (Control Centre planning workflows) | 0.7 | 5 | Seeded by hand from control-center scripts/n8n. Static. |
 | Her public work profile and posts, as Control Centre's contact record holds them | 0.4 | 8 | Seeded by hand from the contact record. Static until a collector is approved. |
-| Lozatron, her work news brief: what she asked it to cover and her taps on it | 0.2 | 2 | lozlikes.sources.lozatron reads public.loz_recent_signals with the scoped reader token. |
+| Lozatron, her work news brief: what she asked it to cover and her taps on it | 0.2 | 2 | Off until Lauren taps the buttons in her brief (none recorded yet). To switch on: set collect to true and add the LOZ_SIGNAL_READ_KEY secret. |
 
 ## Her profile, strongest first
 

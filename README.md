@@ -21,7 +21,7 @@ first: every food gift must be gluten free.
 | Engagement party planning: her choices | 0.7 | Seeded by hand |
 | Things they did together, tag together | 0.6 | The vault feed |
 | Her public work profile and posts | 0.4 | Seeded by hand |
-| Lozatron, her work news brief | 0.2 | Collected weekly by the workflow |
+| Lozatron, her work news brief | 0.2 | Seeded by hand; the weekly collector is off until she taps |
 
 The workflow (`.github/workflows/lozlikes.yml`) runs every Monday and on every
 data push: it tests, collects, re-ranks and commits. It fails loudly, by name,
