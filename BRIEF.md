@@ -8,7 +8,9 @@ As of 2026-12-21. Generated from the graph each week. If you are an AI tool help
 
 - **Travel, music and food, together** (90% sure). Their life together is travel, music and food: they met in Ibiza watching Ben Böhmer, have been to 25 countries together and have lived in three. For a gift: The next chapter of their story: a trip, a show or a meal somewhere new, given as a promise in a card; Something that goes back to how they met: Ben Böhmer, Ibiza, a dance floor. Avoid: Jewellery: the next piece should be an engagement ring; Anything that adds weight or bulk to her luggage: she travels constantly and already carries a lot.
 - **Designs for others, rarely the guest** (80% sure). She designs experiences for other people down to the details most people never see, so she rarely gets to be the guest herself. For a gift: An experience where every detail is handled for her and she only has to turn up; Being looked after with the same care she gives others. Avoid: Anything that gives her work: planning, assembling, hosting; A gift that depends on other people's effort or many moving parts to land.
+- **Keeps what carries a story** (80% sure). She keeps what carries a story: notes, cards and letters, clothes with a past, objects from their trips. For a gift: A gift whose story is the point, told in Krish's own words; Something from a place that matters to them both. Avoid: A gift with no story attached; Anything she would throw away once used.
 - **Print, stripe and texture** (80% sure). Her wardrobe is full of print, stripe and texture: polka dots, pinstripes, a honeycomb print, a bold multicoloured patchwork, seersucker, crochet and check. Pattern is part of how she dresses. For a gift: A piece with a confident print, stripe or texture from a label she wears. Avoid: Another plain basic she already has.
+- **A specific, artsy, retro eye** (75% sure). Her eye is specific, artsy and retro: the notepads she picks, the bag that is always on her, the 1970s she keeps coming back to. For a gift: An object with a past and a maker's hand, not this season's version; Something she carries or uses every day, chosen with her eye. Avoid: Generic premium; Anything she would have to pretend to like: her taste is specific.
 - **Australian roots** (70% sure). Her wardrobe is full of Australian labels (St Agni, Bec + Bridge, Camilla and Marc, Blanca), she studied in Melbourne and goes by Loz. She very likely grew up in Australia and still dresses like it. For a gift: A piece from an Australian label she already wears; A taste of home, if Krish confirms she is Australian.
 - **Quality pieces, worn with personality** (70% sure). She invests in a few quality pieces (Anine Bing cashmere, Australian labels, Catbird gold) and wears them with personality, not strict minimalism. For a gift: One quality piece from a label she already wears, chosen with some personality; Quality over quantity: one thing she will wear for years. Avoid: Novelty versions of things she loves; Two of her likes glued into one object; Logos and anything shouty.
 - **Says it straight** (70% sure). She co-founded a consultancy called Cut the Crap, wants her brief to lead with the point, and has little time for excuses. She values plain, direct words. For a gift: A card or note that says the true thing plainly, no gushing. Avoid: Flowery, generic or over-written words.
@@ -38,21 +40,26 @@ From Krish's photos of her wardrobe labels, 21 Dec 2026.
 - Coloured glass: She likes coloured glass, green most of all
 - St Agni: She likes clothes from St Agni, the Australian label
 - Disco ball: She likes disco balls
+- Music: They both love music
 - Catbird: She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece
 - Kinder chocolate: She likes Kinder chocolate
-- Music: They both love music
-- Ben Böhmer: They met in Ibiza, watching Ben Böhmer play
 - Shimmer and sheen: She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
+- Ben Böhmer: They met in Ibiza, watching Ben Böhmer play
+- Travel: They travel the world together: 25 countries so far, and they have lived in three countries together
 - Food: They are both serious foodies
 - Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
 - Green (in Coloured glass only): She likes coloured glass, green most of all
-- Travel: They travel the world together: 25 countries so far, and they have lived in three countries together
 - Block colours (in Clothes only): In clothes she goes for block colours
+- Handbags and canvas bags: She is known as the bag lady: she always has a canvas bag or a small handbag on her
 - Bec + Bridge: She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4
+- Notes, cards and letters: She keeps notes, cards and letters, clothes with a story, and objects from their trips
 - Blanca: She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
+- Artsy retro: Her taste is specific, artsy and retro, the way her notepads are
 - Camilla and Marc: She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
+- Notepads: Her taste is specific, artsy and retro, the way her notepads are
 - Lurex thread (in Clothes only): She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Satin (in Clothes only): She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns an ivory satin blouse with black polka dots from Zara, size S
+- Decaf coffee: She loves the taste of coffee, but caffeine makes her jittery, so she drinks a lot of decaf coffee pods
 - Seersucker (in Clothes only): She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Bold multicoloured print (in Clothes only): She owns a button-front piece in a bold, multicoloured patchwork print / She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
 - Cashmere (in Clothes only): She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A)
@@ -89,17 +96,17 @@ Already rejected, never propose again in other words:
 ## The current best ideas
 
 1. Anine Bing's Scott silk-blend shirt in champagne, size S, from Anine Bing at 3 Grosvenor Street, Mayfair. Serves: Things that catch the light, Quality pieces, worn with personality. A label she already wears, in the champagne sheen her wardrobe keeps returning to. https://www.aninebing.com/
-2. A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols. Serves: Australian roots, Print, stripe and texture. An Australian label already in her wardrobe, in the kind of pattern she actually wears. https://www.selfridges.com/GB/en/cat/bec-bridge/
-3. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon. Serves: Things that catch the light. A lamp is green glass doing what she loves it for: light passing through colour, at home. https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green
-4. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up. Serves: Simplicity with an edge, Playful, and makes others play.
-5. Two tickets to see Ben Böhmer live at the open-air Vrachon Theater in Athens on Sunday 27 June 2027, given in London as a card, with Krish planning the trip and the food around it. Serves: Travel, music and food, together, Simplicity with an edge, Designs for others, rarely the guest. The artist they met to, on a summer night outdoors, in a new place: the next chapter of how they started, with nothing to pack or break. https://ra.co/events/2612621
+2. Over-ear headphones with a retro, steel-and-leather design for the flight to New York, warm on cold ears. Serves: A specific, artsy, retro eye, Travel, music and food, together. She is always listening and Krish thinks she could do better than AirPods; over-ears also keep her warm.
+3. A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols. Serves: Australian roots, Print, stripe and texture. An Australian label already in her wardrobe, in the kind of pattern she actually wears. https://www.selfridges.com/GB/en/cat/bec-bridge/
+4. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon. Serves: Things that catch the light. A lamp is green glass doing what she loves it for: light passing through colour, at home. https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green
+5. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up. Serves: Simplicity with an edge, Playful, and makes others play.
 6. A St Agni piece in a block colour. Serves: Quality pieces, worn with personality.
 7. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them. Serves: Playful, and makes others play. A small, unpretentious joy chosen exactly right, with a wink in how she finds it. https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us
-8. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder. Serves: Simplicity with an edge.
+8. Two tickets to see Ben Böhmer live at the open-air Vrachon Theater in Athens on Sunday 27 June 2027, given in London as a card, with Krish planning the trip and the food around it. Serves: Travel, music and food, together, Simplicity with an edge, Designs for others, rarely the guest. The artist they met to, on a summer night outdoors, in a new place: the next chapter of how they started, with nothing to pack or break. https://ra.co/events/2612621
 9. A well made stainless steel homewares piece: a cutlery set or serving plates. Serves: Quality pieces, worn with personality.
 10. A mid-century Murano sommerso vase with green layered through clear glass. Serves: Things that catch the light. https://www.originalmuranoglass.com/sommerso-collections/results,89-168/
 11. A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York. Serves: Print, stripe and texture. Print is how she dresses, silk is light and unbreakable, and Liberty is London in one object. https://www.libertylondon.com/
-12. A Ben Böhmer album on vinyl, wrapped for Christmas Day, with the two Athens tickets and a note tucked inside the sleeve: country 26. Serves: Travel, music and food, together, Says it straight. Something real to unwrap in front of the family, with the trip hidden inside it: the artist they met to, the next country they will see together. https://ra.co/events/2612621
+12. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder. Serves: Simplicity with an edge.
 
 Also on file:
 
@@ -109,6 +116,7 @@ Also on file:
 - Priya Parker's The Art of Gathering, on designing gatherings where people belong. Serves: Designs for others, rarely the guest.
 - A box of the Australian pantry things she grew up with, every item a gluten-free version. Serves: Australian roots, Playful, and makes others play.
 - A bottle from an Australian maker to open together. Serves: Australian roots.
+- A Ben Böhmer album on vinyl, wrapped for Christmas Day, with the two Athens tickets and a note tucked inside the sleeve: country 26. Serves: Travel, music and food, together, Says it straight. Something real to unwrap in front of the family, with the trip hidden inside it: the artist they met to, the next country they will see together.
 - A night at a small hotel famous for its service, so she is the guest for once. Serves: Designs for others, rarely the guest.
 - A day off designed for her start to finish, with the care she puts into her events: every detail sorted, nothing for her to plan. Serves: Designs for others, rarely the guest.
 - A disco ball for the home. Serves: Playful, and makes others play, Things that catch the light.
@@ -122,6 +130,7 @@ Also on file:
 - Tickets to an immersive theatre show or experience in New York, the kind she would study as well as enjoy. Serves: Simplicity with an edge, Playful, and makes others play.
 - A letter from Krish that gets straight to the point, no warm-up, about the things she does that nobody sees. Serves: Says it straight.
 - A hands-on class together: ceramics, printmaking or flower arranging. Serves: Playful, and makes others play.
+- An original antique map of the Balearics showing Ibiza (spelled Yvice on the old maps), from Altea Gallery in Mayfair: Vandermaelen 1827 at £220 or Santini 1784 at £650, unframed in a folder so it flies flat, to frame in New York. Serves: Travel, music and food, together, Keeps what carries a story, A specific, artsy, retro eye. The island where they met, as an object two centuries old: a story she keeps, in an engraved, artsy, retro form, light enough for her luggage.
 - An envelope to open on Christmas Day: her arrival in New York next week, handled. A car booked to meet her at the airport and take her and all her luggage home, and a table booked for her first night at a gluten-free-friendly restaurant she has wanted to try. Serves: Designs for others, rarely the guest, Travel, music and food, together. She looks after everyone else's arrival; this one is designed for her, it weighs nothing, and only Krish has to do anything.
 - A sculptural paper lamp for home, a nod to the party lanterns. Serves: Things that catch the light.
 - Frame the scribbled butcher paper from the engagement party tables, or a photo of it, as a piece for home. Serves: Playful, and makes others play.

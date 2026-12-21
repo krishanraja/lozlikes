@@ -96,3 +96,13 @@
 {"id": "place:athens", "type": "place", "label": "Athens"}
 {"id": "experience:ben-bohmer-athens-2027", "type": "experience", "label": "Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027"}
 {"id": "place:greece", "type": "place", "label": "Greece"}
+{"id": "object:handbag", "type": "object", "label": "Handbags and canvas bags"}
+{"id": "object:notepad", "type": "object", "label": "Notepads"}
+{"id": "object:headphones", "type": "object", "label": "Headphones"}
+{"id": "object:letters", "type": "object", "label": "Notes, cards and letters"}
+{"id": "object:antique-map", "type": "object", "label": "Antique maps"}
+{"id": "food:decaf-coffee", "type": "food", "label": "Decaf coffee"}
+{"id": "style:artsy-retro", "type": "style", "label": "Artsy retro"}
+{"id": "brand:altea-gallery", "type": "brand", "label": "Altea Gallery, antique maps, Mayfair"}
+{"id": "portrait:artsy-retro", "type": "portrait", "label": "A specific, artsy, retro eye"}
+{"id": "portrait:keeps-the-story", "type": "portrait", "label": "Keeps what carries a story"}

@@ -2,7 +2,7 @@
 
 # The graph of Loz
 
-As of 2026-12-21: 98 nodes, 164 links (inferred 13, interpreted 44, observed 79, researched 28), 56 first-hand links from her, 41 observations.
+As of 2026-12-21: 108 nodes, 185 links (confirmed 2, inferred 20, interpreted 48, observed 85, researched 30), 62 first-hand links from her, 49 observations.
 
 ## Who she is
 
@@ -20,11 +20,23 @@ What the things she likes say about her. Each statement is held up by the likes 
 - For a gift: An experience where every detail is handled for her and she only has to turn up; Being looked after with the same care she gives others
 - Avoid: Anything that gives her work: planning, assembling, hosting; A gift that depends on other people's effort or many moving parts to land
 
+**Keeps what carries a story** (confidence 0.80). She keeps what carries a story: notes, cards and letters, clothes with a past, objects from their trips.
+
+- Because: Notes, cards and letters (ks-keeps); Travel (She keeps objects from their trips); Handbags and canvas bags (A bag carried every day becomes part of her story)
+- For a gift: A gift whose story is the point, told in Krish's own words; Something from a place that matters to them both
+- Avoid: A gift with no story attached; Anything she would throw away once used
+
 **Print, stripe and texture** (confidence 0.80). Her wardrobe is full of print, stripe and texture: polka dots, pinstripes, a honeycomb print, a bold multicoloured patchwork, seersucker, crochet and check. Pattern is part of how she dresses.
 
 - Because: Polka dots (Polka dots on an ivory satin blouse); Pinstripes (Pinstripes on navy seersucker); Bold multicoloured print (A bold multicoloured patchwork print and a honeycomb print); Geometric print (A cream, black and gold honeycomb print); Seersucker (Two seersucker pieces: she likes texture you can see); Crochet (An open-crochet knit); Check (A check coat)
 - For a gift: A piece with a confident print, stripe or texture from a label she wears
 - Avoid: Another plain basic she already has
+
+**A specific, artsy, retro eye** (confidence 0.75). Her eye is specific, artsy and retro: the notepads she picks, the bag that is always on her, the 1970s she keeps coming back to.
+
+- Because: Handbags and canvas bags (Known as the bag lady, with a canvas bag or a small handbag always on her); Notepads (Krish names her notepads as the example of her artsy retro taste); Artsy retro (ks-artsy-retro)
+- For a gift: An object with a past and a maker's hand, not this season's version; Something she carries or uses every day, chosen with her eye
+- Avoid: Generic premium; Anything she would have to pretend to like: her taste is specific
 
 **Australian roots** (confidence 0.70). Her wardrobe is full of Australian labels (St Agni, Bec + Bridge, Camilla and Marc, Blanca), she studied in Melbourne and goes by Loz. She very likely grew up in Australia and still dresses like it.
 
@@ -79,15 +91,15 @@ graph LR
   colour_green["Green"]
   food_kinder_chocolate["Kinder chocolate"]
   material_coloured_glass["Coloured glass"]
-  material_lurex["Lurex thread"]
-  material_satin["Satin"]
-  material_seersucker["Seersucker"]
   material_stainless_steel["Stainless steel"]
   object_disco_ball["Disco ball"]
+  object_handbag["Handbags and canvas bags"]
+  object_letters["Notes, cards and letters"]
+  object_notepad["Notepads"]
   person_loz["Loz"]
   portrait_print_and_texture["Print, stripe and texture"]
+  style_artsy_retro["Artsy retro"]
   style_block_colour["Block colours"]
-  style_bold_print["Bold multicoloured print"]
   style_shimmer["Shimmer and sheen"]
   work_chase["Chase by Giorgio Moroder"]
   person_loz -->|likes| material_coloured_glass
@@ -106,26 +118,23 @@ graph LR
   style_block_colour -->|relates_to| category_fashion
   person_loz -->|likes| brand_anine_bing
   brand_anine_bing -.->|is_a| category_fashion
-  person_loz -->|likes| material_satin
   person_loz -->|likes| style_shimmer
   person_loz -->|likes| brand_bec_and_bridge
   brand_bec_and_bridge -->|is_a| category_fashion
-  person_loz -->|likes| material_seersucker
-  person_loz -->|likes| style_bold_print
   person_loz -->|likes| brand_camilla_and_marc
   brand_camilla_and_marc -->|is_a| category_fashion
   person_loz -->|likes| brand_blanca
   brand_blanca -->|is_a| category_fashion
-  person_loz -->|likes| material_lurex
-  material_lurex -->|has| style_shimmer
-  material_satin -.->|has| style_shimmer
-  style_bold_print -->|signals| portrait_print_and_texture
-  material_seersucker -->|signals| portrait_print_and_texture
   person_loz -->|likes| artist_ben_bohmer
   artist_ben_bohmer -.->|is_a| category_music
   person_loz -->|likes| category_travel
   person_loz -->|likes| category_music
   person_loz -->|likes| category_food
+  person_loz -->|likes| object_handbag
+  person_loz -->|likes| object_notepad
+  person_loz -->|likes| style_artsy_retro
+  person_loz -->|likes| object_letters
+  object_handbag -.->|relates_to| category_fashion
 ```
 
 Solid lines are first hand (her, or Krish). Dotted lines are researched or inferred.
@@ -135,24 +144,24 @@ Solid lines are first hand (her, or Krish). Dotted lines are researched or infer
 | Node | Kind | Affinity | Why |
 |---|---|---|---|
 | Chase by Giorgio Moroder | Song, album, book or film | 1.00 | She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack |
-| Anine Bing | Brand or maker | 0.98 | She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A) |
+| Anine Bing | Brand or maker | 0.99 | She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A) |
 | Coloured glass | Material | 0.95 | She likes coloured glass, green most of all |
 | Print, stripe and texture | Who she is | 0.94 | Print, stripe and texture links to Polka dots, and She owns an ivory satin blouse with black polka dots from Zara, size S |
 | St Agni | Brand or maker | 0.93 | She likes clothes from St Agni, the Australian label |
 | Disco ball | Kind of thing | 0.92 | She likes disco balls |
+| Music | Gift category | 0.92 | They both love music |
 | Catbird | Brand or maker | 0.90 | She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece |
 | Kinder chocolate | Food or drink | 0.85 | She likes Kinder chocolate |
-| Music | Gift category | 0.85 | They both love music |
-| Ben Böhmer | Artist | 0.83 | They met in Ibiza, watching Ben Böhmer play |
 | Shimmer and sheen | Style | 0.83 | She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S |
-| Food | Gift category | 0.81 | They are both serious foodies |
+| Ben Böhmer | Artist | 0.83 | They met in Ibiza, watching Ben Böhmer play |
+| Travel | Gift category | 0.81 | They travel the world together: 25 countries so far, and they have lived in three countries together |
+| Food | Gift category | 0.80 | They are both serious foodies |
 | Stainless steel | Material | 0.79 | She likes stainless steel at home: cutlery, plates and other homewares |
-| Green | Colour | 0.78 | She likes coloured glass, green most of all |
-| Travel | Gift category | 0.73 | They travel the world together: 25 countries so far, and they have lived in three countries together |
+| Green | Colour | 0.79 | She likes coloured glass, green most of all |
 
 ## Themes she keeps returning to
 
-- **Clothes**: Anine Bing, Bec + Bridge, Blanca, Camilla and Marc, St Agni, Block colours
+- **Clothes**: Anine Bing, Bec + Bridge, Blanca, Camilla and Marc, St Agni, Handbags and canvas bags, Block colours
 - **Australia**: Bec + Bridge, Blanca, Camilla and Marc, St Agni
 - **Music**: Ben Böhmer, Chase by Giorgio Moroder
 - **Shimmer and sheen**: Lurex thread, Satin
@@ -165,11 +174,11 @@ Solid lines are first hand (her, or Krish). Dotted lines are researched or infer
 
 High-affinity things the graph knows least about. The on-demand idea run (docs/ideate.md) researches what each one is and what it resembles, with sources.
 
+- Decaf coffee (food:decaf-coffee): 1 known links
 - Seersucker (material:seersucker): 1 known links
 - Cashmere (material:cashmere): 1 known links
 - Crochet (material:crochet): 1 known links
-- Kinder chocolate (food:kinder-chocolate): 3 known links
-- Lurex thread (material:lurex): 2 known links
+- Notes, cards and letters (object:letters): 2 known links
 
 ## Questions only Krish can answer
 

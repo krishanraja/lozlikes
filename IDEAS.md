@@ -6,7 +6,7 @@ As of 2026-12-21. Every idea serves something true about who she is (GRAPH.md, W
 
 ## 1. Anine Bing's Scott silk-blend shirt in champagne, size S, from Anine Bing at 3 Grosvenor Street, Mayfair
 
-Serves: Things that catch the light, Quality pieces, worn with personality. Size: medium. Score 1.57. [Link](https://www.aninebing.com/)
+Serves: Things that catch the light, Quality pieces, worn with personality. Size: medium. Score 1.60. [Link](https://www.aninebing.com/)
 
 A label she already wears, in the champagne sheen her wardrobe keeps returning to.
 
@@ -17,9 +17,22 @@ Evidence:
 - Shimmer and sheen: She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 2. A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols
+## 2. Over-ear headphones with a retro, steel-and-leather design for the flight to New York, warm on cold ears
 
-Serves: Australian roots, Print, stripe and texture. Size: medium. Score 1.27. [Link](https://www.selfridges.com/GB/en/cat/bec-bridge/)
+Serves: A specific, artsy, retro eye, Travel, music and food, together. Size: medium. Score 1.33.
+
+She is always listening and Krish thinks she could do better than AirPods; over-ears also keep her warm.
+
+UK price and stock not checked.
+
+Evidence:
+- Music: They both love music
+- Travel: They travel the world together: 25 countries so far, and they have lived in three countries together
+- Headphones: She is always listening to something, on AirPods. Krish thinks what she listens on could be better
+
+## 3. A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols
+
+Serves: Australian roots, Print, stripe and texture. Size: medium. Score 1.29. [Link](https://www.selfridges.com/GB/en/cat/bec-bridge/)
 
 An Australian label already in her wardrobe, in the kind of pattern she actually wears.
 
@@ -28,7 +41,7 @@ Evidence:
 - Australia: Studied Media and Communications at Swinburne University of Technology in Melbourne. Likely Australian (Loz is the Australian nickname for Lauren). Inferred, not confirmed
 - Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 3. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon
+## 4. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon
 
 Serves: Things that catch the light. Size: big. Score 1.24. [Link](https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green)
 
@@ -41,7 +54,7 @@ Evidence:
 - Green: She likes coloured glass, green most of all
 - Decor: She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
 
-## 4. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up
+## 5. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up
 
 Serves: Simplicity with an edge, Playful, and makes others play. Size: small. Score 1.23.
 
@@ -50,22 +63,9 @@ Evidence:
 - Disco ball: She likes disco balls
 - Playful, interactive: Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
 
-## 5. Two tickets to see Ben Böhmer live at the open-air Vrachon Theater in Athens on Sunday 27 June 2027, given in London as a card, with Krish planning the trip and the food around it
-
-Serves: Travel, music and food, together, Simplicity with an edge, Designs for others, rarely the guest. Size: small. Score 1.07. [Link](https://ra.co/events/2612621)
-
-The artist they met to, on a summer night outdoors, in a new place: the next chapter of how they started, with nothing to pack or break.
-
-Greece would be country 26 for them. First-release tickets were EUR 32.75 each on RA on 21 Dec 2026.
-
-Evidence:
-- Ben Böhmer: They met in Ibiza, watching Ben Böhmer play
-- Travel: They travel the world together: 25 countries so far, and they have lived in three countries together
-- Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027: Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027 is by Ben Böhmer, and They met in Ibiza, watching Ben Böhmer play
-
 ## 6. A St Agni piece in a block colour
 
-Serves: Quality pieces, worn with personality. Size: medium. Score 1.03.
+Serves: Quality pieces, worn with personality. Size: medium. Score 1.05.
 
 Evidence:
 - St Agni: She likes clothes from St Agni, the Australian label
@@ -84,14 +84,18 @@ Evidence:
 - Kinder chocolate: She likes Kinder chocolate
 - Food: They are both serious foodies
 
-## 8. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
+## 8. Two tickets to see Ben Böhmer live at the open-air Vrachon Theater in Athens on Sunday 27 June 2027, given in London as a card, with Krish planning the trip and the food around it
 
-Serves: Simplicity with an edge. Size: small. Score 0.74.
+Serves: Travel, music and food, together, Simplicity with an edge, Designs for others, rarely the guest. Size: small. Score 0.86. [Link](https://ra.co/events/2612621)
+
+The artist they met to, on a summer night outdoors, in a new place: the next chapter of how they started, with nothing to pack or break.
+
+Greece would be country 26 for them. First-release tickets were EUR 32.75 each on RA on 21 Dec 2026.
 
 Evidence:
-- Music: They both love music
-- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-- Midnight Express soundtrack (1978): Midnight Express soundtrack (1978) includes Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+- Ben Böhmer: They met in Ibiza, watching Ben Böhmer play
+- Travel: They travel the world together: 25 countries so far, and they have lived in three countries together
+- Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027: Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027 is by Ben Böhmer, and They met in Ibiza, watching Ben Böhmer play
 
 ## 9. A well made stainless steel homewares piece: a cutlery set or serving plates
 
@@ -123,33 +127,29 @@ Evidence:
 - Bold multicoloured print: She owns a button-front piece in a bold, multicoloured patchwork print / She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
 - Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 12. A Ben Böhmer album on vinyl, wrapped for Christmas Day, with the two Athens tickets and a note tucked inside the sleeve: country 26
+## 12. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
 
-Serves: Travel, music and food, together, Says it straight. Size: small. Score 0.56. [Link](https://ra.co/events/2612621)
-
-Something real to unwrap in front of the family, with the trip hidden inside it: the artist they met to, the next country they will see together.
-
-Phone ahead to Phonica Records (Soho) or Rough Trade for stock. Choose the album from the year they met.
+Serves: Simplicity with an edge. Size: small. Score 0.57.
 
 Evidence:
+- Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
 - Music: They both love music
-- Ben Böhmer: They met in Ibiza, watching Ben Böhmer play
-- Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027: Ben Böhmer live at Vrachon Theater, Athens, 27 June 2027 is by Ben Böhmer, and They met in Ibiza, watching Ben Böhmer play
+- Midnight Express soundtrack (1978): Midnight Express soundtrack (1978) includes Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
 
 ## What to explore next
 
 Directions no idea serves yet. They become ideas only when Krish asks (docs/ideate.md).
 
+- Serve: Keeps what carries a story: A gift whose story is the point, told in Krish's own words
+- Serve: Keeps what carries a story: Something from a place that matters to them both
 - Serve: Print, stripe and texture: A piece with a confident print, stripe or texture from a label she wears
+- Serve: A specific, artsy, retro eye: An object with a past and a maker's hand, not this season's version
+- Serve: A specific, artsy, retro eye: Something she carries or uses every day, chosen with her eye
 - Serve: Travel, music and food, together: Something that goes back to how they met: Ben Böhmer, Ibiza, a dance floor
 - Serve: Travel, music and food, together: The next chapter of their story: a trip, a show or a meal somewhere new, given as a promise in a card
 - Serve: Says it straight: A card or note that says the true thing plainly, no gushing
 - Serve: Australian roots: A piece from an Australian label she already wears
 - Serve: Australian roots: A taste of home, if Krish confirms she is Australian
-- Lookalike: Mejuri: like Catbird
-- Serve: Things that catch the light: A piece with sheen or shimmer: satin, silk, lurex or a crystal detail
-- Serve: Things that catch the light: One beautiful object for home that works with light: glass, mirror or a lamp
-- Serve: Quality pieces, worn with personality: One quality piece from a label she already wears, chosen with some personality
 
 ## Ruled out, and why
 

@@ -162,3 +162,24 @@
 {"src": "artist:ben-bohmer", "rel": "signals", "dst": "portrait:shared-adventures", "basis": "interpreted", "evidence": ["The artist playing when they met"], "confidence": 0.9, "added": "2026-12-21"}
 {"src": "place:athens", "rel": "part_of", "dst": "place:greece", "basis": "inferred", "evidence": ["Athens is the capital of Greece"], "confidence": 1.0, "added": "2026-12-21"}
 {"src": "place:greece", "rel": "relates_to", "dst": "category:travel", "basis": "observed", "evidence": ["ks-greece-new"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "object:handbag", "basis": "observed", "evidence": ["ks-bag-lady"], "confidence": 0.95, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "object:notepad", "basis": "observed", "evidence": ["ks-artsy-retro"], "confidence": 0.85, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "style:artsy-retro", "basis": "observed", "evidence": ["ks-artsy-retro"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "food:decaf-coffee", "basis": "observed", "evidence": ["ks-coffee-taste"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "has", "dst": "object:headphones", "basis": "observed", "evidence": ["ks-always-listening"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "object:letters", "basis": "observed", "evidence": ["ks-keeps"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "object:handbag", "rel": "relates_to", "dst": "category:fashion", "basis": "inferred", "evidence": ["A bag is worn"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "object:notepad", "rel": "relates_to", "dst": "category:stationery", "basis": "inferred", "evidence": ["A notepad is stationery"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "object:headphones", "rel": "relates_to", "dst": "category:music", "basis": "inferred", "evidence": ["What she listens on"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "object:letters", "rel": "relates_to", "dst": "category:stationery", "basis": "inferred", "evidence": ["Written on paper"], "confidence": 0.7, "added": "2026-12-21"}
+{"src": "food:decaf-coffee", "rel": "relates_to", "dst": "category:drink", "basis": "inferred", "evidence": ["Coffee is a drink"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "object:antique-map", "rel": "relates_to", "dst": "category:travel", "basis": "inferred", "evidence": ["A map of a place they went"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "object:antique-map", "rel": "relates_to", "dst": "style:artsy-retro", "basis": "inferred", "evidence": ["An engraved antique is retro and artful"], "confidence": 0.6, "added": "2026-12-21"}
+{"src": "brand:altea-gallery", "rel": "relates_to", "dst": "object:antique-map", "basis": "researched", "evidence": ["https://www.alteagallery.com/?s=balearic"], "confidence": 0.95, "added": "2026-12-21"}
+{"src": "brand:altea-gallery", "rel": "from", "dst": "place:england", "basis": "researched", "evidence": ["https://www.alteagallery.com/"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "object:handbag", "rel": "signals", "dst": "portrait:artsy-retro", "basis": "interpreted", "evidence": ["Known as the bag lady, with a canvas bag or a small handbag always on her"], "confidence": 0.75, "added": "2026-12-21"}
+{"src": "object:notepad", "rel": "signals", "dst": "portrait:artsy-retro", "basis": "interpreted", "evidence": ["Krish names her notepads as the example of her artsy retro taste"], "confidence": 0.8, "added": "2026-12-21"}
+{"src": "style:artsy-retro", "rel": "signals", "dst": "portrait:artsy-retro", "basis": "confirmed", "evidence": ["ks-artsy-retro"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "object:letters", "rel": "signals", "dst": "portrait:keeps-the-story", "basis": "confirmed", "evidence": ["ks-keeps"], "confidence": 0.9, "added": "2026-12-21"}
+{"src": "category:travel", "rel": "signals", "dst": "portrait:keeps-the-story", "basis": "interpreted", "evidence": ["She keeps objects from their trips"], "confidence": 0.75, "added": "2026-12-21"}
+{"src": "object:handbag", "rel": "signals", "dst": "portrait:keeps-the-story", "basis": "interpreted", "evidence": ["A bag carried every day becomes part of her story"], "confidence": 0.4, "added": "2026-12-21"}
