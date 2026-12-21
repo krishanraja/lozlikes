@@ -1,0 +1,3 @@
+Status: Built the repository: data points seeded from Control Centre (engagement party planning, her contact record) and Lozatron (her brief's mandate and voice rules), the lookalike model, 34 passing tests, the weekly workflow, and the first IDEAS.md. Lozatron's recorded taps were all build-session tests and were left out. The orb's Loz likes notes (17 open bank items in all tags) are sealed and unread.
+Next: Krish opts in to read_life_bank and rules on keeping his words here; then create the weekly scheduled session in docs/vault-feed.md.
+North Star check (2026-12-21): none set; proposed in AGENTS.md for Krish.

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "half_life_days": 540,
+  "top_ideas": 12,
+  "diversity": 0.5,
+  "sources": {
+    "orb": {
+      "label": "Krish's own notes from the orb or the Stream, tagged Loz likes in Control Centre",
+      "weight": 1.0,
+      "collect": false,
+      "how": "A Claude session reads the Loz likes tag with read_life_bank and appends points. See docs/vault-feed.md."
+    },
+    "together": {
+      "label": "Things Krish and Loz did or decided together, tagged together in Control Centre",
+      "weight": 0.6,
+      "collect": false,
+      "how": "The same Claude session as orb, reading the together tag."
+    },
+    "event-planning": {
+      "label": "Choices Loz made planning their engagement party (Control Centre planning workflows)",
+      "weight": 0.7,
+      "collect": false,
+      "how": "Seeded by hand from control-center scripts/n8n. Static."
+    },
+    "public-profile": {
+      "label": "Her public work profile and posts, as Control Centre's contact record holds them",
+      "weight": 0.4,
+      "collect": false,
+      "how": "Seeded by hand from the contact record. Static until a collector is approved."
+    },
+    "lozatron": {
+      "label": "Lozatron, her work news brief: what she asked it to cover and her taps on it",
+      "weight": 0.2,
+      "collect": true,
+      "how": "lozlikes.sources.lozatron reads public.loz_recent_signals with the scoped reader token.",
+      "supabase_url": "https://gojpffsrxybbpbdzzrvs.supabase.co",
+      "ignore_before": "2026-10-07",
+      "ignore_reason": "Every tap recorded on 6 October 2026 came from the build session testing the buttons, not from Lauren."
+    }
+  }
+}
