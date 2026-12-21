@@ -2,115 +2,130 @@
 
 # Gift ideas for Loz
 
-As of 2026-12-21, ranked against what we know (PROFILE.md).
+As of 2026-12-21, ranked by how close each idea sits to her in the graph (GRAPH.md).
 
-## 1. A piece from Anine Bing (noted as Annie Bing)
+## 1. A piece of green coloured glass for the home: a vase, carafe or set of tumblers
 
-Score 7.00. Size: medium.
-
-Why:
-- Design-led, aesthetics (4.93): She likes coloured glass, green most of all / She likes jewellery from Catbird, the jeweller
-- Clothes and accessories (2.08): She likes clothes from St Agni, the Australian label / In clothes she goes for block colours
-
-## 2. A piece of green coloured glass for the home: a vase, carafe or set of tumblers
-
-Score 4.54. Size: medium.
+Score 1.30. Size: medium.
 
 Why:
-- Design-led, aesthetics (2.01): She likes coloured glass, green most of all / She likes jewellery from Catbird, the jeweller
-- Decor and styling (1.40): She likes coloured glass, green most of all / She likes disco balls
-- Home (1.13): She likes coloured glass, green most of all / She likes stainless steel at home: cutlery, plates and other homewares
+- Coloured glass (0.50): She likes coloured glass, green most of all
+- Green (0.43): She likes coloured glass, green most of all
+- Decor (0.25): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
+
+## 2. A St Agni piece in a block colour
+
+Score 1.24. Size: medium.
+
+Why:
+- St Agni (0.56): She likes clothes from St Agni, the Australian label
+- Block colours (0.43): In clothes she goes for block colours
+- Clothes (0.26): Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
 ## 3. A disco ball for the home
 
-Score 2.61. Size: small.
+Score 0.82. Size: small.
 
 Why:
-- Playful, interactive (1.76): She likes Kinder chocolate / She likes disco balls
-- Decor and styling (0.86): She likes coloured glass, green most of all / She likes disco balls
+- Disco ball (0.48): She likes disco balls
+- Playful, interactive (0.19): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
+- Decor (0.15): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
 
-## 4. A St Agni piece in a block colour
+## 4. A piece of Catbird jewellery
 
-Score 2.46. Size: medium.
-
-Why:
-- Design-led, aesthetics (1.01): She likes coloured glass, green most of all / She likes jewellery from Catbird, the jeweller
-- Clothes and accessories (0.85): She likes clothes from St Agni, the Australian label / In clothes she goes for block colours
-- Australia, home (0.61): She likes clothes from St Agni, the Australian label / Studied Media and Communications at Swinburne University of Technology in Melbourne. Likely Australian (Loz is the Australian nickname for Lauren). Inferred, not confirmed
-
-## 5. Something to host with at home: a statement serving board or table linens from a design-led maker
-
-Score 1.87. Size: medium.
+Score 0.73. Size: medium.
 
 Why:
-- Hosting and bringing people together (0.80): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
-- Home (0.57): She likes coloured glass, green most of all / She likes stainless steel at home: cutlery, plates and other homewares
-- Design-led, aesthetics (0.50): She likes coloured glass, green most of all / She likes jewellery from Catbird, the jeweller
+- Catbird (0.61): She likes jewellery from Catbird, the jeweller
+- Jewellery (0.12): Jewellery includes Catbird, and She likes jewellery from Catbird, the jeweller
 
-## 6. A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives
+## 5. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
 
-Score 1.08. Size: medium.
-
-Why:
-- Food (0.40): She likes Kinder chocolate
-- Thoughtful detail, the things most people never see (0.36): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
-- An experience rather than a thing (0.15): In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / Skills she lists: experiential marketing, experience design, guest experience, brand development
-
-## 7. Frame the scribbled butcher paper from the engagement party tables, or a photo of it, as a piece for home
-
-Score 1.03. Size: small.
-Only if the paper or photos of it were kept.
+Score 0.73. Size: small.
 
 Why:
-- Playful, interactive (0.62): She likes Kinder chocolate / She likes disco balls
-- Decor and styling (0.30): She likes coloured glass, green most of all / She likes disco balls
-- Something they do together (0.10): Engaged to Krish. Their engagement party was on 5 September 2026: an Indian high chai in a garden marquee in England
+- Chase by Giorgio Moroder (0.49): She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+- Giorgio Moroder (0.11): Giorgio Moroder made Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
+- Midnight Express soundtrack (1978) (0.08): Midnight Express soundtrack (1978) includes Chase by Giorgio Moroder, and She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
 
-## 8. A piece of Catbird jewellery
+## 6. A well made stainless steel homewares piece: a cutlery set or serving plates
 
-Score 1.00. Size: medium.
-
-Why:
-- Jewellery (0.69): She likes jewellery from Catbird, the jeweller
-- Design-led, aesthetics (0.31): She likes coloured glass, green most of all / She likes jewellery from Catbird, the jeweller
-
-## 9. A well made stainless steel homewares piece: a cutlery set or serving plates
-
-Score 0.81. Size: medium.
+Score 0.69. Size: medium.
 
 Why:
-- Hosting and bringing people together (0.40): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
-- Home (0.28): She likes coloured glass, green most of all / She likes stainless steel at home: cutlery, plates and other homewares
-- Design-led, aesthetics (0.13): She likes coloured glass, green most of all / She likes jewellery from Catbird, the jeweller
+- Stainless steel (0.44): She likes stainless steel at home: cutlery, plates and other homewares
+- Hosting, bringing people together (0.19): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
+- Homewares (0.06): Homewares goes with Stainless steel, and She likes stainless steel at home: cutlery, plates and other homewares
 
-## 10. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
+## 7. A piece from Anine Bing
 
-Score 0.69. Size: small.
-
-Why:
-- Music and records (0.69): She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-
-## 11. A hands-on class together: ceramics, printmaking or flower arranging
-
-Score 0.64. Size: small.
+Score 0.69. Size: medium. [Link](https://www.aninebing.com/)
 
 Why:
-- Playful, interactive (0.28): She likes Kinder chocolate / She likes disco balls
-- Making things with her hands (0.23): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
-- An experience rather than a thing (0.08): In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / Skills she lists: experiential marketing, experience design, guest experience, brand development
+- Anine Bing (0.53): She likes clothes from Anine Bing
+- Clothes (0.16): Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
-## 12. A box of the Australian pantry things she grew up with, every item a gluten-free version
+## 8. A tasting menu at a New York restaurant that can do the whole menu gluten free, booked with every detail handled before she arrives
 
-Score 0.58. Size: small.
-Assumes she is Australian. Confirm first.
+Score 0.43. Size: medium.
 
 Why:
-- Australia, home (0.26): She likes clothes from St Agni, the Australian label / Studied Media and Communications at Swinburne University of Technology in Melbourne. Likely Australian (Loz is the Australian nickname for Lauren). Inferred, not confirmed
-- Food (0.24): She likes Kinder chocolate
-- Being seen and cared for (0.07): In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
+- The details most people never see (0.12): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / She owned the vendor and load-in schedule for the engagement party
+- New York (0.09): Lives in New York City
+- Being seen and cared for (0.08): In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
 
-## Ruled out by a rule
+## 9. A sculptural paper lamp for home, a nod to the party lanterns
 
-- A box of pastries from a famous New York bakery (Gluten intolerant, not coeliac: a shared buffet is fine, but any food gift must be gluten free.)
+Score 0.35. Size: medium.
+
+Why:
+- Design-led (0.15): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it / Skills she lists: experiential marketing, experience design, guest experience, brand development
+- Their engagement party, 5 Sep 2026 (0.11): Engaged to Krish. Their engagement party was on 5 September 2026: an Indian high chai in a garden marquee in England
+- Decor (0.06): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it
+
+## 10. A hands-on class together: ceramics, printmaking or flower arranging
+
+Score 0.33. Size: small.
+
+Why:
+- Making things with her hands (0.19): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
+- Playful, interactive (0.10): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables
+- Experiences (0.05): In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / Skills she lists: experiential marketing, experience design, guest experience, brand development
+
+## 11. A small dinner for her closest friends in New York, all gluten free, with her doing nothing
+
+Score 0.21. Size: medium.
+
+Why:
+- Hosting, bringing people together (0.07): Her idea for the engagement party: butcher paper over the tablecloths so guests could scribble on the tables / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
+- New York (0.05): Lives in New York City
+- Being seen and cared for (0.04): In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see'
+
+## 12. A beautiful planner or notebook set for the documents she writes before every event
+
+Score 0.17. Size: small.
+
+Why:
+- Design-led (0.08): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it / Skills she lists: experiential marketing, experience design, guest experience, brand development
+- The details most people never see (0.08): She led the look of the engagement party: the paper lanterns, and whether to use the red flower wall or build in front of it / In her words, a good experience leaves people 'creatively inspired', 'seen and cared for' and with 'a sense of belonging', down to 'the hundreds of details most people never see' / She owned the vendor and load-in schedule for the engagement party
+
+## Seeds: directions the graph suggests that no idea covers yet
+
+The weekly session turns the best of these into concrete ideas. So can you.
+
+- Crossover: Coloured glass with Disco ball (both Decor)
+- Crossover: Anine Bing with St Agni (both Clothes)
+- Crossover: Disco ball with Chase by Giorgio Moroder (both The 1970s)
+- Crossover: Coloured glass with Stainless steel (both Homewares)
+- Crossover: Anine Bing with Block colours (both Clothes)
+- Bridge: Decor in Stainless steel
+- Bridge: Clothes in Green
+- Bridge: Decor in Block colours
+- Bridge: Jewellery in Green
+- Bridge: Clothes in New York
+
+## Ruled out
+
+- A box of pastries from a famous New York bakery (Gluten intolerant, not coeliac: a shared buffet is fine, but any food gift must be gluten free)
 
 Nothing here is bought, booked or sent by this repository. Every idea is for Krish to choose.

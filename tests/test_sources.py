@@ -17,11 +17,13 @@ ROWS = [
 ]
 
 
-def test_taps_become_low_weight_interests_and_not_for_me_is_left_out():
+def test_taps_become_low_weight_evidence_and_not_for_me_is_left_out():
     pts = lozatron.to_points(ROWS, dt.date(2026, 10, 7))
     assert [p.confidence for p in pts] == [0.8, 0.5]
-    assert all(p.kind == "interest" and p.source == "lozatron" for p in pts)
-    assert all(set(p.facets) == {"creator_economy", "media_business"} for p in pts)
+    assert all(p.source == "lozatron" for p in pts)
+    edges = lozatron.to_edges(pts)
+    assert {e["dst"] for e in edges} == {"interest:creator-economy", "interest:media-business"}
+    assert all(e["evidence"] == [p.id for p in pts] and e["rel"] == "works_in" for e in edges)
 
 
 def test_build_session_taps_are_ignored():
@@ -66,9 +68,7 @@ def test_an_http_error_is_a_failed_read(monkeypatch):
 def _repo(tmp_path, collect=True):
     import shutil
     from .conftest import ROOT
-    (tmp_path / "data").mkdir()
-    shutil.copy(ROOT / "data" / "candidates.json", tmp_path / "data")
-    shutil.copy(ROOT / "data" / "points.jsonl", tmp_path / "data")
+    shutil.copytree(ROOT / "data", tmp_path / "data")
     cfg = json.loads((ROOT / "config.json").read_text())
     cfg["sources"]["lozatron"]["collect"] = collect
     (tmp_path / "config.json").write_text(json.dumps(cfg))
@@ -93,13 +93,19 @@ def test_collect_appends_once_and_prints_counts_not_words(tmp_path, monkeypatch,
     after = (root / "data" / "points.jsonl").read_text().count("\n")
     assert after == before + 2
     out = capsys.readouterr().out
-    assert "Creator studio" not in out and "new 2" in out and "new 0" in out
+    assert "Creator studio" not in out
+    assert "new observations 2" in out and "links with new evidence 2" in out
+    assert "new observations 0" in out and "links with new evidence 0" in out
 
 
-def test_build_writes_both_files(tmp_path, monkeypatch):
+def test_build_writes_the_graph_the_ideas_and_the_history(tmp_path, monkeypatch):
     monkeypatch.setenv("LOZLIKES_TODAY", "2026-12-21")
     root = _repo(tmp_path)
     assert cli.main(["build", "--root", str(root)]) == 0
+    assert cli.main(["build", "--root", str(root)]) == 0
     ideas = (root / "IDEAS.md").read_text()
-    assert ideas.startswith("<!-- Generated") and "## 1." in ideas
-    assert "What is missing" in (root / "PROFILE.md").read_text()
+    assert ideas.startswith("<!-- Generated") and "## 1." in ideas and "## Seeds" in ideas
+    g = (root / "GRAPH.md").read_text()
+    assert "```mermaid" in g and "## Questions only Krish can answer" in g
+    history = (root / "state" / "history.jsonl").read_text().splitlines()
+    assert len(history) == 1, "one row a day, however often it builds"

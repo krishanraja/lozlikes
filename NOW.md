@@ -16,12 +16,13 @@ Lozatron know.
 
 ## Where it is right now (as of 2026-12-21)
 
-North Star: none set yet; proposed in AGENTS.md for Krish to accept or change.
+Objective (Krish, 2026-12-21): a graph of Loz that gets more powerful over
+time and powers ideation. Number not set yet; proposed in AGENTS.md.
 
-Built and on branch `claude/intelligent-carson-ecfyhh`: 15 seed data points,
-24 gift ideas, the model, 34 tests, and the weekly workflow. IDEAS.md is ranked
-from the seed points only. The strongest source, Krish's own orb notes tagged
-Loz likes, is sealed in Control Centre and not yet read.
+The graph is built: observations, nodes, links with their basis, an affinity
+walk, ranked ideas, and seeds (crossovers, bridges, lookalikes, themes). The
+weekly session feeds Krish's orb notes in, researches, and ideates
+(docs/weekly-run.md). First read of the idea bank: 9 Loz likes notes.
 
 ## What is waiting on Krish
 

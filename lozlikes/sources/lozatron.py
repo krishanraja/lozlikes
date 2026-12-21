@@ -6,9 +6,10 @@ It is called with the scoped reader token (role lozatron_reader, which can run
 that one function and read no table), the same credential Lozatron's own
 learning loop uses. Never the service key.
 
-How a tap becomes a point. "More like this", "keep" and "ask" say she cares
-about the business story, so each becomes an `interest` in the creator economy
-and media business, at Lozatron's low source weight. "Not for me" is a verdict
+How a tap becomes knowledge. "More like this", "keep" and "ask" say she cares
+about the business story, so each becomes an observation, and its id is added
+as evidence to her `works_in` links to the creator economy and media business,
+at Lozatron's low source weight. "Not for me" is a verdict
 on one news story, not on a kind of gift, so it is left out rather than pushed
 against a facet. Taps before `ignore_before` in config.json are left out: every
 tap on 6 October 2026 came from the build session's tests.
@@ -29,7 +30,7 @@ from ..points import Point
 from . import NotWired, ReadFailed
 
 CONFIDENCE = {"more": 0.8, "ask": 0.6, "keep": 0.5}
-FACETS = ("creator_economy", "media_business")
+INTERESTS = ("interest:creator-economy", "interest:media-business")
 VERB = {"more": "More like this", "ask": "Chase this", "keep": "Keep"}
 
 
@@ -81,20 +82,29 @@ def to_points(rows: list[dict[str, Any]], ignore_before: dt.date | None) -> list
             id=f"lozatron-{digest}",
             observed=day,
             source="lozatron",
-            kind="interest",
+            kind="like",
             text=f"{VERB[action]} on the Lozatron story: {title[:200]}",
-            facets=FACETS,
             evidence="lozatron.signals via public.loz_recent_signals",
             confidence=CONFIDENCE[action],
         ))
     return out
 
 
-def collect(cfg: dict[str, Any]) -> list[Point]:
+def to_edges(pts: list[Point]) -> list[dict[str, Any]]:
+    """Her work-interest links, carrying the taps as evidence. Merged into existing links by key."""
+    if not pts:
+        return []
+    added = max(p.observed for p in pts).isoformat()
+    return [{"src": "person:loz", "rel": "works_in", "dst": dst, "basis": "observed",
+             "evidence": [p.id for p in pts], "confidence": 1.0, "added": added} for dst in INTERESTS]
+
+
+def collect(cfg: dict[str, Any]) -> tuple[list[Point], list[dict[str, Any]]]:
     token = os.environ.get("LOZ_SIGNAL_READ_KEY", "").strip()
     base = (os.environ.get("SUPABASE_URL", "") or cfg.get("supabase_url", "")).strip()
     if not token or not base:
         raise NotWired("LOZ_SIGNAL_READ_KEY is not set (the scoped reader token Lozatron's learn.yml uses)")
     ignore = cfg.get("ignore_before")
     ignore_before = dt.date.fromisoformat(ignore) if ignore else None
-    return to_points(fetch(base, token), ignore_before)
+    pts = to_points(fetch(base, token), ignore_before)
+    return pts, to_edges(pts)

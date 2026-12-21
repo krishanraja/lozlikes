@@ -1,6 +1,7 @@
 name: lozlikes
 
-# Brings new data points in and re-ranks the gift ideas.
+# Tests the graph of Loz, collects what is new, rebuilds GRAPH.md and IDEAS.md,
+# and records how much the graph grew.
 #
 # WHEN. Every Monday at 07:17 UTC, on any push that changes the data or the
 # model (a session adding Krish's orb notes is a push), and by hand. Minute 17
@@ -61,7 +62,7 @@ jobs:
         run: python -m lozlikes build
       - name: Commit
         run: |
-          git add data/points.jsonl PROFILE.md IDEAS.md
+          git add data GRAPH.md IDEAS.md state
           if git diff --cached --quiet; then
             echo "No change; nothing to commit." >> "$GITHUB_STEP_SUMMARY"
             exit 0

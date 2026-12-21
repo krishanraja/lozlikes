@@ -1,8 +1,8 @@
-"""lozlikes collect | build | check
+"""lozlikes check | build | collect
 
-collect  runs every source switched on in config.json, appends new points.
-build    rebuilds PROFILE.md and IDEAS.md from data/.
-check    validates data/ and exits non-zero on the first problem.
+check    validates every observation, node, link and idea; fails on the first problem.
+build    rebuilds GRAPH.md and IDEAS.md, and records the graph's size in state/history.jsonl.
+collect  runs every source switched on in config.json and appends what is new.
 
 Output is counts only. Nothing about her is printed, because this runs in
 GitHub Actions and a run log is kept longer and seen more widely than a file.
@@ -17,16 +17,14 @@ import json
 import os
 import sys
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 
-from . import model, points, render
+from . import graph, ideate, points, render
 from .sources import NotWired, ReadFailed
 from .sources import lozatron
 
 ROOT = Path(__file__).resolve().parent.parent
-COLLECTORS: dict[str, Callable[[dict[str, Any]], list[points.Point]]] = {
-    "lozatron": lozatron.collect,
-}
+COLLECTORS = {"lozatron": lozatron.collect}
 
 
 def _config(root: Path) -> dict[str, Any]:
@@ -46,10 +44,50 @@ def _summary(line: str) -> None:
             f.write(line + "\n")
 
 
-def collect(root: Path, strict: bool) -> int:
+def load_all(root: Path) -> tuple[dict[str, Any], list[points.Point], graph.Graph, list[ideate.Idea]]:
     cfg = _config(root)
-    path = root / "data" / "points.jsonl"
-    existing = points.load(path, cfg["sources"])
+    pts = points.load(root / "data" / "points.jsonl", cfg["sources"])
+    g = graph.load(root, pts, cfg)
+    ideas = ideate.load_ideas(root, g)
+    return cfg, pts, g, ideas
+
+
+def check(root: Path) -> int:
+    _, pts, g, ideas = load_all(root)
+    print(f"ok: {len(pts)} observations, {len(g.entities)} nodes, {len(g.edges)} links, {len(ideas)} ideas")
+    return 0
+
+
+def _record_history(root: Path, today: dt.date, s: dict[str, Any]) -> list[dict[str, Any]]:
+    path = root / "state" / "history.jsonl"
+    rows = [r for _, r in points.read_jsonl(path)]
+    row = {"date": today.isoformat(), "nodes": s["nodes"], "edges": s["edges"],
+           "first_hand": s["first_hand"], "observations": s["observations"]}
+    rows = [r for r in rows if r.get("date") != row["date"]] + [row]
+    rows.sort(key=lambda r: r["date"])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("".join(json.dumps(r) + "\n" for r in rows))
+    return rows
+
+
+def build(root: Path) -> int:
+    cfg, _, g, ideas = load_all(root)
+    today = _today()
+    aff = graph.affinity(g)
+    picked, ruled_out = ideate.rank_ideas(ideas, g, aff, int(cfg.get("top_ideas", 12)), float(cfg.get("diversity", 0.5)))
+    seeds = ideate.seeds(g, aff, ideas)
+    expand = ideate.expand_next(g, aff)
+    qs = ideate.questions(g, aff)
+    history = _record_history(root, today, render.stats(g))
+    (root / "GRAPH.md").write_text(render.graph_md(g, aff, expand, qs, today, history))
+    (root / "IDEAS.md").write_text(render.ideas_md(picked, ruled_out, seeds, g, aff, today))
+    _summary(f"- built: {len(g.entities)} nodes, {len(g.edges)} links, {len(picked)} ideas ranked, "
+             f"{len(ruled_out)} ruled out, {len(seeds)} seeds, {len(qs)} questions")
+    return 0
+
+
+def collect(root: Path, strict: bool) -> int:
+    cfg, pts, g, _ = load_all(root)
     problems = 0
     for key, scfg in cfg["sources"].items():
         if not scfg.get("collect"):
@@ -60,7 +98,7 @@ def collect(root: Path, strict: bool) -> int:
             problems += 1
             continue
         try:
-            new = fn(scfg)
+            new_points, new_edges = fn(scfg)
         except NotWired as e:
             _summary(f"- {key}: NOT WIRED. {e}")
             problems += 1
@@ -69,36 +107,19 @@ def collect(root: Path, strict: bool) -> int:
             _summary(f"- {key}: READ FAILED. {e}. Nothing was added; this is unknown, not zero.")
             problems += 1
             continue
-        added = points.append(path, new, existing)
-        existing += added
-        _summary(f"- {key}: read {len(new)}, new {len(added)}")
+        added = points.append(root / "data" / "points.jsonl", new_points, pts)
+        pts += added
+        fresh, grown = graph.merge_edges(root / "data" / "graph" / "edges.jsonl", new_edges)
+        _summary(f"- {key}: read {len(new_points)}, new observations {len(added)}, "
+                 f"new links {fresh}, links with new evidence {grown}")
+    # Whatever was added must still load.
+    load_all(root)
     return 1 if (strict and problems) else 0
-
-
-def build(root: Path) -> int:
-    cfg = _config(root)
-    today = _today()
-    pts = points.load(root / "data" / "points.jsonl", cfg["sources"])
-    cands = model.load_candidates(root / "data" / "candidates.json")
-    prof = model.build_profile(pts, cfg, today)
-    picked, filtered = model.rank(cands, prof, int(cfg.get("top_ideas", 12)), float(cfg.get("diversity", 0.5)))
-    (root / "PROFILE.md").write_text(render.profile_md(prof, cfg, today))
-    (root / "IDEAS.md").write_text(render.ideas_md(picked, filtered, prof, today))
-    _summary(f"- built: {len(pts)} points, {len(prof.weights)} facets, {len(picked)} ideas, {len(filtered)} ruled out")
-    return 0
-
-
-def check(root: Path) -> int:
-    cfg = _config(root)
-    pts = points.load(root / "data" / "points.jsonl", cfg["sources"])
-    cands = model.load_candidates(root / "data" / "candidates.json")
-    print(f"ok: {len(pts)} points, {len(cands)} candidates")
-    return 0
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="lozlikes")
-    ap.add_argument("command", choices=["collect", "build", "check"])
+    ap.add_argument("command", choices=["check", "build", "collect"])
     ap.add_argument("--strict", action="store_true", help="collect: fail when a switched-on source is not wired or fails")
     ap.add_argument("--root", type=Path, default=ROOT)
     args = ap.parse_args(argv)

@@ -1,0 +1,51 @@
+{"id": "person:loz", "type": "person", "label": "Loz"}
+{"id": "person:krish", "type": "person", "label": "Krish"}
+{"id": "place:new-york", "type": "place", "label": "New York"}
+{"id": "place:australia", "type": "place", "label": "Australia"}
+{"id": "place:england", "type": "place", "label": "England"}
+{"id": "diet:gluten-free", "type": "diet", "label": "Gluten free"}
+{"id": "category:food", "type": "category", "label": "Food"}
+{"id": "category:decor", "type": "category", "label": "Decor"}
+{"id": "category:homewares", "type": "category", "label": "Homewares"}
+{"id": "category:jewellery", "type": "category", "label": "Jewellery"}
+{"id": "category:fashion", "type": "category", "label": "Clothes"}
+{"id": "category:music", "type": "category", "label": "Music"}
+{"id": "category:experience", "type": "category", "label": "Experiences"}
+{"id": "category:books", "type": "category", "label": "Books"}
+{"id": "category:stationery", "type": "category", "label": "Stationery"}
+{"id": "category:travel", "type": "category", "label": "Travel"}
+{"id": "category:wellness", "type": "category", "label": "Rest and wellness"}
+{"id": "category:drink", "type": "category", "label": "Drink"}
+{"id": "category:beauty", "type": "category", "label": "Beauty"}
+{"id": "trait:playful", "type": "trait", "label": "Playful, interactive"}
+{"id": "trait:hands-on", "type": "trait", "label": "Making things with her hands"}
+{"id": "trait:hosting", "type": "trait", "label": "Hosting, bringing people together"}
+{"id": "trait:design-led", "type": "trait", "label": "Design-led"}
+{"id": "trait:detail", "type": "trait", "label": "The details most people never see"}
+{"id": "trait:cared-for", "type": "trait", "label": "Being seen and cared for"}
+{"id": "trait:belonging", "type": "trait", "label": "A sense of belonging"}
+{"id": "trait:directness", "type": "trait", "label": "Gets to the point"}
+{"id": "trait:ambition", "type": "trait", "label": "Drive"}
+{"id": "interest:creator-economy", "type": "interest", "label": "The creator economy"}
+{"id": "interest:media-business", "type": "interest", "label": "How media businesses work"}
+{"id": "interest:live-events", "type": "interest", "label": "Live events"}
+{"id": "interest:beauty-industry", "type": "interest", "label": "The beauty industry"}
+{"id": "interest:hospitality", "type": "interest", "label": "Hospitality"}
+{"id": "interest:brand-storytelling", "type": "interest", "label": "Brand storytelling"}
+{"id": "interest:experience-design", "type": "interest", "label": "Experience design"}
+{"id": "event:engagement-party", "type": "event", "label": "Their engagement party, 5 Sep 2026"}
+{"id": "material:coloured-glass", "type": "material", "label": "Coloured glass"}
+{"id": "colour:green", "type": "colour", "label": "Green"}
+{"id": "brand:catbird", "type": "brand", "label": "Catbird"}
+{"id": "food:kinder-chocolate", "type": "food", "label": "Kinder chocolate"}
+{"id": "material:stainless-steel", "type": "material", "label": "Stainless steel"}
+{"id": "object:disco-ball", "type": "object", "label": "Disco ball"}
+{"id": "era:1970s", "type": "era", "label": "The 1970s"}
+{"id": "style:disco", "type": "style", "label": "Disco"}
+{"id": "work:chase", "type": "work", "label": "Chase by Giorgio Moroder"}
+{"id": "artist:giorgio-moroder", "type": "artist", "label": "Giorgio Moroder"}
+{"id": "work:midnight-express-soundtrack", "type": "work", "label": "Midnight Express soundtrack (1978)"}
+{"id": "brand:st-agni", "type": "brand", "label": "St Agni"}
+{"id": "style:minimal", "type": "style", "label": "Minimal, pared back"}
+{"id": "style:block-colour", "type": "style", "label": "Block colours"}
+{"id": "brand:anine-bing", "type": "brand", "label": "Anine Bing", "note": "https://www.aninebing.com/ (Krish confirmed the label, 21 Dec 2026)"}
