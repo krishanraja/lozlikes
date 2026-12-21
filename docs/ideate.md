@@ -2,7 +2,7 @@
 
 Krish asks for ideas when he needs them: by running the scheduled task
 "lozlikes: ideas now" from his routines page, or by asking any Claude session
-to fire it. It wakes the session "lozlikes: weekly feed" to do one pass of
+to fire it. It wakes the session "lozlikes: ideas (main)" to do one pass of
 this, and then stops.
 
 ## The ceiling

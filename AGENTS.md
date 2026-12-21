@@ -21,9 +21,10 @@ add them, and run `python -m lozlikes check` before you push to `main`.
 
 Objective (Krish, 2026-12-21): "build a graph of Loz that gets more powerful
 over time, not just be a library of my ideas. The graph should be able to
-power IDEATION." Only Krish sets the number. Proposed for him: first-hand
-links from her (GRAPH.md, `first_hand` in state/history.jsonl), 32 on
-21 December 2026, to 100 by 31 March 2027.
+power IDEATION." Only Krish sets the number, and they have not set one yet.
+Proposed: first-hand links from her (`first_hand` in state/history.jsonl) to 100
+by 31 March 2027. The latest reading is in NOW.md. Work that adds a first-hand
+fact about her, or turns one into a gift Krish gives, comes before everything else.
 
 ## Walls (these outrank everything else here)
 
