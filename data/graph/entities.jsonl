@@ -106,3 +106,5 @@
 {"id": "brand:altea-gallery", "type": "brand", "label": "Altea Gallery, antique maps, Mayfair"}
 {"id": "portrait:artsy-retro", "type": "portrait", "label": "A specific, artsy, retro eye"}
 {"id": "portrait:keeps-the-story", "type": "portrait", "label": "Keeps what carries a story"}
+{"id": "style:compartments", "type": "style", "label": "Compartments"}
+{"id": "object:costume-jewellery", "type": "object", "label": "Gaudy gold or costume jewellery", "note": "The gaudy, costume look only. Fine gold is not ruled out: she likes Catbird."}

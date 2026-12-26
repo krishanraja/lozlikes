@@ -48,3 +48,5 @@
 {"id": "ks-keeps", "observed": "2026-12-21", "source": "krish-said", "kind": "like", "text": "She keeps notes, cards and letters, clothes with a story, and objects from their trips.", "evidence": "Krish, in a Claude session, 21 Dec 2026"}
 {"id": "ks-treats", "observed": "2026-12-21", "source": "krish-said", "kind": "like", "text": "When she treats herself it is something to wear, a great meal or bottle, beauty or wellbeing, or something for home.", "evidence": "Krish, in a Claude session, 21 Dec 2026"}
 {"id": "ks-no-record-player", "observed": "2026-12-21", "source": "krish-said", "kind": "fact", "text": "She does not have a record player.", "evidence": "Krish, in a Claude session, 21 Dec 2026"}
+{"id": "ks-bag-compartments", "observed": "2026-12-26", "source": "krish-said", "kind": "like", "text": "She likes bags with compartments.", "evidence": "Krish, in a Claude session, 26 Dec 2026"}
+{"id": "ks-no-gaudy-jewellery", "observed": "2026-12-26", "source": "krish-said", "kind": "dislike", "text": "She does not like gaudy gold or costume jewellery.", "evidence": "Krish, in a Claude session, 26 Dec 2026"}

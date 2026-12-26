@@ -183,3 +183,6 @@
 {"src": "object:letters", "rel": "signals", "dst": "portrait:keeps-the-story", "basis": "confirmed", "evidence": ["ks-keeps"], "confidence": 0.9, "added": "2026-12-21"}
 {"src": "category:travel", "rel": "signals", "dst": "portrait:keeps-the-story", "basis": "interpreted", "evidence": ["She keeps objects from their trips"], "confidence": 0.75, "added": "2026-12-21"}
 {"src": "object:handbag", "rel": "signals", "dst": "portrait:keeps-the-story", "basis": "interpreted", "evidence": ["A bag carried every day becomes part of her story"], "confidence": 0.4, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "style:compartments", "basis": "observed", "evidence": ["ks-bag-compartments"], "confidence": 1.0, "added": "2026-12-26", "context": "object:handbag"}
+{"src": "person:loz", "rel": "dislikes", "dst": "object:costume-jewellery", "basis": "observed", "evidence": ["ks-no-gaudy-jewellery"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "object:costume-jewellery", "rel": "is_a", "dst": "category:jewellery", "basis": "observed", "evidence": ["ks-no-gaudy-jewellery"], "confidence": 1.0, "added": "2026-12-26"}

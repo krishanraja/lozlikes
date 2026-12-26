@@ -2,61 +2,7 @@
 
 # Brief: gift ideas for Loz
 
-As of 2026-12-21. Generated from the graph each week. If you are an AI tool helping Krish choose a gift for his wife Loz, this file is all you need: read it, then suggest ideas by the rules below. It is private: do not repeat it anywhere public, and never search the web for her (searching for things she likes is fine).
-
-## Right now: Christmas Day 2026
-
-Written 2026-12-21 from what Krish told a Claude session on 21 December 2026. Valid until 2026-12-25. If Krish asks for gift help before then, this is the job.
-
-- Krish is shopping in London on Tuesday 22 and Wednesday 23 December 2026 and can go anywhere in the city. On 21 December he was around London Bridge.
-- She opens it on Christmas Day in London, in front of Krish's whole family. She will have a present for him, so there must be something to unwrap, not only a card or a booking.
-- She flies home to New York the following week, already carrying a lot of luggage.
-- Budget: a few hundred pounds in total, ideally a couple of things: one to wear, one that means something.
-- He wants it deeply meaningful and valuable, and not obvious. He has turned down ideas for being obvious (Ben Böhmer tickets) and for depending on other people (a family-drawn tablecloth, a spice tin filled by his mother).
-
-**Every pick must:**
-
-- Be small, light and unbreakable: it flies to New York in her luggage. No glass, ceramics, bottles, homewares or anything bulky.
-- Stand on its own: nothing that relies on other people's effort or many moving parts to land.
-- Not be jewellery of any kind: the next jewellery Krish gives her will be an engagement ring.
-- Be gluten free if it is food.
-- Be buyable in person in London on 22 or 23 December. Online orders will not arrive by Christmas Day.
-- Serve who she is (the section below), not just a thing she likes. Never glue two of her likes into one object.
-
-**Already decided:**
-
-- Something to wear: Krish is going to Anine Bing, 3 Grosvenor Street, Mayfair, on 22 December. The leading pick is the Scott silk-blend shirt in champagne, size S; her sizes are further down.
-- Kept for later, not for Christmas Day: Ben Böhmer live in Athens on 27 June 2027. Greece would be their 26th country.
-
-**The shortlist for this trip** (Claude's research so far; improve on it):
-
-- Anine Bing's Scott silk-blend shirt in champagne, size S, from Anine Bing at 3 Grosvenor Street, Mayfair. https://www.aninebing.com/ Champagne matches the sheen her wardrobe keeps returning to (a champagne satin top with crystal buttons, gold lurex thread). If it is not right, any one Anine Bing piece in her size; a knit in M.
-- An original antique map of the Balearics showing Ibiza (spelled Yvice on the old maps), from Altea Gallery in Mayfair: Vandermaelen 1827 at £220 or Santini 1784 at £650, unframed in a folder so it flies flat, to frame in New York. https://www.alteagallery.com/product/vandermaelen-balearics-21116/ Claude's lead for the meaningful one: the island where they met, as a two-hundred-year-old object she keeps. Five minutes' walk from Anine Bing. On the card: 'Where it started', then their 25 countries and three homes, with a blank line for number 26.
-- A short handwritten note from Krish saying plainly the three things he most admires in her, no gushing, to go with whichever gift he picks. Goes with whatever he buys. She runs a consultancy called Cut the Crap: say it straight.
-- Over-ear headphones with a retro, steel-and-leather design for the flight to New York, warm on cold ears. He says what she listens on could be better than AirPods; over-ears keep her ears warm (she is often cold) and suit the flight. UK price and stock not checked.
-- A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York. https://www.libertylondon.com/ Light, warm, a print (her wardrobe is full of them), and a piece of London she takes home. Could be tied on her bag: she is known as the bag lady. Prices not checked.
-- A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols. https://www.selfridges.com/GB/en/cat/bec-bridge/ An Australian label she already wears, UK 8, as the fallback for the clothing piece.
-- An envelope to open on Christmas Day: her arrival in New York next week, handled. A car booked to meet her at the airport and take her and all her luggage home, and a table booked for her first night at a gluten-free-friendly restaurant she has wanted to try. Weightless and caring, but not something she would treasure for years. Needs her flight details.
-
-**Good ideas that do not fit this occasion:**
-
-- A piece of green coloured glass for the home: a vase, carafe or set of tumblers: glass breaks in luggage; keep for a gift delivered in New York
-- The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon: glass, bulky and far over budget
-- A disco ball for the home: she already has one, and it is bulky
-- Georg Jensen's Arne Jacobsen cutlery in matte stainless steel, the pared-back mid-century Danish design: heavy homewares for her luggage
-- The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder: she has no record player
-- A Ben Böhmer album on vinyl, wrapped for Christmas Day, with the two Athens tickets and a note tucked inside the sleeve: country 26: she has no record player, and Krish found the Ben Böhmer idea obvious
-- A bottle from an Australian maker to open together: a bottle in her luggage
-
-**Shops already looked at:**
-
-- **Anine Bing**. 3 Grosvenor Street, Mayfair, W1 (Bond Street station), its only UK store. Open 11am to 7pm on 21 December; check 22 and 23 December. For: The clothing piece. Checked: 21 Dec 2026, store page. https://www.aninebing.com/
-- **Altea Gallery**. 35 St George Street, London W1S 2FN. Normally Monday to Friday 10am to 6pm, Saturday 10am to 4pm; Christmas hours not confirmed, phone first. For: Antique maps of the Balearics with Ibiza. On its website on 21 Dec: Vandermaelen 1827 Balearics and Sardinia £220 (stock 21116); Santini 1784 Majorque, Minorque et Yvice £650 (20247); Lotter 1760 £950 (22199); Seutter 1741 £980 (23095). Checked: 21 Dec 2026, its website. https://www.alteagallery.com/?s=balearic&post_type=product
-- **The Map House**. Knightsbridge. For: London's oldest antique map dealer (since 1907), a second place to look for Ibiza or the Balearics. Checked: 21 Dec 2026: website only; address, hours and stock not checked. https://www.themaphouse.com/
-- **Selfridges**. 400 Oxford Street, W1 (Bond Street station). For: Bec + Bridge clothing and St Agni bags, both labels she wears. Checked: Dec 2026: the brands' Selfridges pages; stock not checked. https://www.selfridges.com/GB/en/cat/bec-bridge/
-- **Liberty**. Regent Street, W1 (Oxford Circus station). For: Liberty print silk scarves. Checked: Dec 2026: prices and stock not checked. https://www.libertylondon.com/
-
-**What Krish wants from you:** Plan his shopping for 22 December. Give him a route, starting from Anine Bing or ending there, and the one or two things to buy. For each, give the shop, address, item, price in pounds, the part of 'Who she is' it serves, what to phone ahead to check, and a fallback if it has gone. Improve on the shortlist if you can, but only with real items in real London shops; check prices, stock and Christmas opening hours on the web, and say plainly what you could not check. End with a few plain lines for the card, which Krish will write himself in his own words.
+As of 2026-12-26. Generated from the graph each week. If you are an AI tool helping Krish choose a gift for his wife Loz, this file is all you need: read it, then suggest ideas by the rules below. It is private: do not repeat it anywhere public, and never search the web for her (searching for things she likes is fine).
 
 ## Who she is
 
@@ -114,6 +60,7 @@ From Krish's photos of her wardrobe labels, 21 Dec 2026.
 - Lurex thread (in Clothes only): She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Satin (in Clothes only): She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns an ivory satin blouse with black polka dots from Zara, size S
 - Decaf coffee: She loves the taste of coffee, but caffeine makes her jittery, so she drinks a lot of decaf coffee pods
+- Compartments (in Handbags and canvas bags only): She likes bags with compartments
 - Seersucker (in Clothes only): She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Bold multicoloured print (in Clothes only): She owns a button-front piece in a bold, multicoloured patchwork print / She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
 - Cashmere (in Clothes only): She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A)
@@ -231,6 +178,8 @@ Each line is one observation, in our words (Krish's own notes are paraphrased, n
 - The next jewellery Krish gives her should be an engagement ring, so no other jewellery for now.
 - They travel the world together: 25 countries so far, and they have lived in three countries together.
 - When she treats herself it is something to wear, a great meal or bottle, beauty or wellbeing, or something for home.
+- She likes bags with compartments.
+- She does not like gaudy gold or costume jewellery.
 
 **Labels and pieces in her wardrobe, photographed by Krish** (weight 0.9):
 

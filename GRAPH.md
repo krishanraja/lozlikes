@@ -2,7 +2,9 @@
 
 # The graph of Loz
 
-As of 2026-12-21: 108 nodes, 185 links (confirmed 2, inferred 20, interpreted 48, observed 85, researched 30), 62 first-hand links from her, 50 observations.
+As of 2026-12-26: 110 nodes, 188 links (confirmed 2, inferred 20, interpreted 48, observed 88, researched 30), 64 first-hand links from her, 52 observations.
+
+Since 2026-12-21: nodes 108 to 110, links 185 to 188, first-hand 62 to 64.
 
 ## Who she is
 
@@ -150,7 +152,7 @@ Solid lines are first hand (her, or Krish). Dotted lines are researched or infer
 | St Agni | Brand or maker | 0.93 | She likes clothes from St Agni, the Australian label |
 | Disco ball | Kind of thing | 0.92 | She likes disco balls |
 | Music | Gift category | 0.92 | They both love music |
-| Catbird | Brand or maker | 0.90 | She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece |
+| Catbird | Brand or maker | 0.87 | She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece |
 | Kinder chocolate | Food or drink | 0.85 | She likes Kinder chocolate |
 | Shimmer and sheen | Style | 0.83 | She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S |
 | Ben Böhmer | Artist | 0.83 | They met in Ibiza, watching Ben Böhmer play |
