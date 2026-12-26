@@ -110,3 +110,11 @@
 {"id": "object:costume-jewellery", "type": "object", "label": "Gaudy gold or costume jewellery", "note": "The gaudy, costume look only. Fine gold is not ruled out: she likes Catbird."}
 {"id": "object:quinn-blazer", "type": "object", "label": "Anine Bing Quinn blazer in black", "note": "Given by Krish, Christmas 2026. She has it: do not suggest it again."}
 {"id": "colour:black", "type": "colour", "label": "Black"}
+{"id": "object:craft-materials", "type": "object", "label": "Artisan craft and journaling materials", "note": "She is very specific about these: find out exactly what she uses before buying."}
+{"id": "experience:journaling", "type": "experience", "label": "Journaling"}
+{"id": "brand:choosing-keeping", "type": "brand", "label": "Choosing Keeping"}
+{"id": "place:london", "type": "place", "label": "London"}
+{"id": "place:covent-garden", "type": "place", "label": "Covent Garden"}
+{"id": "object:choosing-keeping-notepad", "type": "object", "label": "The Choosing Keeping notepad", "note": "Given by Krish, Christmas 2026. Her reaction is not on file yet."}
+{"id": "object:mechanical-pen", "type": "object", "label": "Mechanical pen", "note": "Given by Krish, Christmas 2026. Her reaction is not on file yet."}
+{"id": "object:london-magnet", "type": "object", "label": "London fridge magnet", "note": "Given by Krish, Christmas 2026. Her reaction is not on file yet."}

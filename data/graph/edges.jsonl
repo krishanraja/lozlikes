@@ -190,3 +190,12 @@
 {"src": "object:quinn-blazer", "rel": "by", "dst": "brand:anine-bing", "basis": "observed", "evidence": ["ks-gift-quinn-blazer"], "confidence": 1.0, "added": "2026-12-26"}
 {"src": "object:quinn-blazer", "rel": "is_a", "dst": "category:fashion", "basis": "observed", "evidence": ["ks-gift-quinn-blazer"], "confidence": 1.0, "added": "2026-12-26"}
 {"src": "object:quinn-blazer", "rel": "has", "dst": "colour:black", "basis": "observed", "evidence": ["ks-gift-quinn-blazer"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "person:loz", "rel": "likes", "dst": "object:craft-materials", "basis": "observed", "evidence": ["ks-craft-materials"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "object:craft-materials", "rel": "relates_to", "dst": "experience:journaling", "basis": "observed", "evidence": ["ks-craft-materials"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "object:craft-materials", "rel": "relates_to", "dst": "category:stationery", "basis": "inferred", "evidence": ["Journaling materials are stationery"], "confidence": 0.9, "added": "2026-12-26"}
+{"src": "object:choosing-keeping-notepad", "rel": "is_a", "dst": "object:notepad", "basis": "observed", "evidence": ["ks-gift-stationery"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "object:choosing-keeping-notepad", "rel": "from", "dst": "brand:choosing-keeping", "basis": "observed", "evidence": ["ks-gift-stationery"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "brand:choosing-keeping", "rel": "from", "dst": "place:covent-garden", "basis": "observed", "evidence": ["ks-gift-stationery"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "place:covent-garden", "rel": "part_of", "dst": "place:london", "basis": "inferred", "evidence": ["Covent Garden is in London"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "object:mechanical-pen", "rel": "relates_to", "dst": "category:stationery", "basis": "inferred", "evidence": ["A pen is stationery"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "object:london-magnet", "rel": "from", "dst": "place:london", "basis": "observed", "evidence": ["ks-gift-magnet"], "confidence": 1.0, "added": "2026-12-26"}

@@ -20,9 +20,10 @@ As of 2026-12-26. Generated from the graph each week. If you are an AI tool help
 
 ## Her sizes
 
-Fitted pieces: UK 8, AU 8, US 4 to 6, EU 36. Shirts and blouses: S. Relaxed knits: M. Chinese size tags 165/84A and 165/88A suggest a frame of about 165 cm.
+Fitted pieces: UK 8, AU 8, US 4 to 6, EU 36. Shirts and blouses: S. Relaxed knits: M. Anine Bing tailoring: XS (the Quinn blazer, which fits). Chinese size tags 165/84A and 165/88A suggest a frame of about 165 cm.
 
 - Anine Bing, cashmere knit: M (165/88A)
+- Anine Bing, Quinn blazer in black: XS (fits)
 - Bec + Bridge, seersucker pinstripe piece: AU 8, UK 8, US 4
 - Camilla and Marc, honeycomb print piece: 8
 - Blanca, seersucker lurex-stripe shirt: S
@@ -31,7 +32,7 @@ Fitted pieces: UK 8, AU 8, US 4 to 6, EU 36. Shirts and blouses: S. Relaxed knit
 - H&M, check coat: EUR 36, US 6 (165/84A)
 - Cachet, champagne satin top: US 10 (an outlier; US eveningwear sizing)
 
-From Krish's photos of her wardrobe labels, 21 Dec 2026.
+From Krish's photos of her wardrobe labels, 21 Dec 2026; the Quinn blazer from Krish, 26 Dec 2026.
 
 ## What she loves, as named
 
@@ -51,10 +52,11 @@ From Krish's photos of her wardrobe labels, 21 Dec 2026.
 - Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
 - Green (in Coloured glass only): She likes coloured glass, green most of all
 - Block colours (in Clothes only): In clothes she goes for block colours
+- Artisan craft and journaling materials: She is very specific about her artisan craft materials, for things like journaling
 - Handbags and canvas bags: She is known as the bag lady: she always has a canvas bag or a small handbag on her
 - Bec + Bridge: She owns a navy seersucker piece with white pinstripes by Bec + Bridge, made in Australia, AU 8 / UK 8 / US 4
-- Notes, cards and letters: She keeps notes, cards and letters, clothes with a story, and objects from their trips
 - Blanca: She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
+- Notes, cards and letters: She keeps notes, cards and letters, clothes with a story, and objects from their trips
 - Artsy retro: Her taste is specific, artsy and retro, the way her notepads are
 - Camilla and Marc: She owns a Camilla and Marc piece in a cream, black and gold honeycomb print, size 8
 - Notepads: Her taste is specific, artsy and retro, the way her notepads are
@@ -180,7 +182,11 @@ Each line is one observation, in our words (Krish's own notes are paraphrased, n
 - They travel the world together: 25 countries so far, and they have lived in three countries together.
 - When she treats herself it is something to wear, a great meal or bottle, beauty or wellbeing, or something for home.
 - She likes bags with compartments.
+- The Anine Bing Quinn blazer Krish gave her was an XS, and it fits.
+- She is very specific about her artisan craft materials, for things like journaling.
+- For Christmas 2026 Krish also gave her a London fridge magnet.
 - Krish gave her the Anine Bing Quinn blazer in black for Christmas 2026 and she absolutely loved it.
+- For Christmas 2026 Krish also gave her a notepad from Choosing Keeping in Covent Garden, with a mechanical pen.
 - She does not like gaudy gold or costume jewellery.
 
 **Labels and pieces in her wardrobe, photographed by Krish** (weight 0.9):

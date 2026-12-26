@@ -2,9 +2,9 @@
 
 # The graph of Loz
 
-As of 2026-12-26: 112 nodes, 192 links (confirmed 2, inferred 20, interpreted 48, observed 92, researched 30), 65 first-hand links from her, 53 observations.
+As of 2026-12-26: 120 nodes, 201 links (confirmed 2, inferred 23, interpreted 48, observed 98, researched 30), 66 first-hand links from her, 57 observations.
 
-Since 2026-12-21: nodes 108 to 112, links 185 to 192, first-hand 62 to 65.
+Since 2026-12-21: nodes 108 to 120, links 185 to 201, first-hand 62 to 66.
 
 ## Who she is
 
@@ -83,7 +83,6 @@ graph LR
   brand_anine_bing["Anine Bing"]
   brand_bec_and_bridge["Bec + Bridge"]
   brand_blanca["Blanca"]
-  brand_camilla_and_marc["Camilla and Marc"]
   brand_catbird["Catbird"]
   brand_st_agni["St Agni"]
   category_fashion["Clothes"]
@@ -94,6 +93,7 @@ graph LR
   food_kinder_chocolate["Kinder chocolate"]
   material_coloured_glass["Coloured glass"]
   material_stainless_steel["Stainless steel"]
+  object_craft_materials["Artisan craft and journaling materials"]
   object_disco_ball["Disco ball"]
   object_handbag["Handbags and canvas bags"]
   object_letters["Notes, cards and letters"]
@@ -123,8 +123,6 @@ graph LR
   person_loz -->|likes| style_shimmer
   person_loz -->|likes| brand_bec_and_bridge
   brand_bec_and_bridge -->|is_a| category_fashion
-  person_loz -->|likes| brand_camilla_and_marc
-  brand_camilla_and_marc -->|is_a| category_fashion
   person_loz -->|likes| brand_blanca
   brand_blanca -->|is_a| category_fashion
   person_loz -->|likes| artist_ben_bohmer
@@ -139,6 +137,7 @@ graph LR
   person_loz -->|likes| object_quinn_blazer
   object_quinn_blazer -->|by| brand_anine_bing
   object_quinn_blazer -->|is_a| category_fashion
+  person_loz -->|likes| object_craft_materials
 ```
 
 Solid lines are first hand (her, or Krish). Dotted lines are researched or inferred.
@@ -167,12 +166,12 @@ Solid lines are first hand (her, or Krish). Dotted lines are researched or infer
 
 - **Clothes**: Anine Bing, Bec + Bridge, Blanca, Camilla and Marc, St Agni, Handbags and canvas bags, Anine Bing Quinn blazer in black, Block colours
 - **Australia**: Bec + Bridge, Blanca, Camilla and Marc, St Agni
+- **Stationery**: Artisan craft and journaling materials, Notes, cards and letters, Notepads
 - **Music**: Ben Böhmer, Chase by Giorgio Moroder
 - **Shimmer and sheen**: Lurex thread, Satin
 - **Decor**: Coloured glass, Disco ball
 - **Homewares**: Coloured glass, Stainless steel
 - **The 1970s**: Disco ball, Chase by Giorgio Moroder
-- **Disco**: Disco ball, Chase by Giorgio Moroder
 
 ## Research next (only when Krish asks for ideas)
 
@@ -181,8 +180,8 @@ High-affinity things the graph knows least about. The on-demand idea run (docs/i
 - Decaf coffee (food:decaf-coffee): 1 known links
 - Seersucker (material:seersucker): 1 known links
 - Cashmere (material:cashmere): 1 known links
+- Artisan craft and journaling materials (object:craft-materials): 2 known links
 - Crochet (material:crochet): 1 known links
-- Notes, cards and letters (object:letters): 2 known links
 
 ## Questions only Krish can answer
 

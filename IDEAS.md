@@ -10,7 +10,7 @@ Serves: Things that catch the light, Quality pieces, worn with personality. Size
 
 A label she already wears, in the champagne sheen her wardrobe keeps returning to.
 
-About €295 in Europe; check stock and the UK price in store.
+About €295 in Europe; check stock and the UK price in store. Check S against XS: her Anine Bing Quinn blazer is an XS and fits.
 
 Evidence:
 - Anine Bing: She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A) / Krish gave her the Anine Bing Quinn blazer in black for Christmas 2026 and she absolutely loved it
@@ -19,7 +19,7 @@ Evidence:
 
 ## 2. Over-ear headphones with a retro, steel-and-leather design for the flight to New York, warm on cold ears
 
-Serves: A specific, artsy, retro eye, Travel, music and food, together. Size: medium. Score 1.19.
+Serves: A specific, artsy, retro eye, Travel, music and food, together. Size: medium. Score 1.18.
 
 She is always listening and Krish thinks she could do better than AirPods; over-ears also keep her warm.
 
