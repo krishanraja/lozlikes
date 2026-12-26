@@ -35,12 +35,13 @@ From Krish's photos of her wardrobe labels, 21 Dec 2026.
 
 ## What she loves, as named
 
+- Anine Bing: She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A) / Krish gave her the Anine Bing Quinn blazer in black for Christmas 2026 and she absolutely loved it
 - Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
-- Anine Bing: She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A)
 - Coloured glass: She likes coloured glass, green most of all
 - St Agni: She likes clothes from St Agni, the Australian label
 - Disco ball: She likes disco balls
 - Music: They both love music
+- Anine Bing Quinn blazer in black: Krish gave her the Anine Bing Quinn blazer in black for Christmas 2026 and she absolutely loved it
 - Catbird: She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece
 - Kinder chocolate: She likes Kinder chocolate
 - Shimmer and sheen: She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
@@ -179,6 +180,7 @@ Each line is one observation, in our words (Krish's own notes are paraphrased, n
 - They travel the world together: 25 countries so far, and they have lived in three countries together.
 - When she treats herself it is something to wear, a great meal or bottle, beauty or wellbeing, or something for home.
 - She likes bags with compartments.
+- Krish gave her the Anine Bing Quinn blazer in black for Christmas 2026 and she absolutely loved it.
 - She does not like gaudy gold or costume jewellery.
 
 **Labels and pieces in her wardrobe, photographed by Krish** (weight 0.9):

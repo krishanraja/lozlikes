@@ -6,20 +6,20 @@ As of 2026-12-26. Every idea serves something true about who she is (GRAPH.md, W
 
 ## 1. Anine Bing's Scott silk-blend shirt in champagne, size S, from Anine Bing at 3 Grosvenor Street, Mayfair
 
-Serves: Things that catch the light, Quality pieces, worn with personality. Size: medium. Score 1.60. [Link](https://www.aninebing.com/)
+Serves: Things that catch the light, Quality pieces, worn with personality. Size: medium. Score 1.52. [Link](https://www.aninebing.com/)
 
 A label she already wears, in the champagne sheen her wardrobe keeps returning to.
 
 About €295 in Europe; check stock and the UK price in store.
 
 Evidence:
-- Anine Bing: She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A)
+- Anine Bing: She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A) / Krish gave her the Anine Bing Quinn blazer in black for Christmas 2026 and she absolutely loved it
 - Shimmer and sheen: She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S
 - Clothes: Clothes includes St Agni, and She likes clothes from St Agni, the Australian label
 
 ## 2. Over-ear headphones with a retro, steel-and-leather design for the flight to New York, warm on cold ears
 
-Serves: A specific, artsy, retro eye, Travel, music and food, together. Size: medium. Score 1.33.
+Serves: A specific, artsy, retro eye, Travel, music and food, together. Size: medium. Score 1.19.
 
 She is always listening and Krish thinks she could do better than AirPods; over-ears also keep her warm.
 
@@ -32,7 +32,7 @@ Evidence:
 
 ## 3. A Bec + Bridge top or shirt in a print or stripe, UK 8, from Selfridges or Harvey Nichols
 
-Serves: Australian roots, Print, stripe and texture. Size: medium. Score 1.29. [Link](https://www.selfridges.com/GB/en/cat/bec-bridge/)
+Serves: Australian roots, Print, stripe and texture. Size: medium. Score 1.17. [Link](https://www.selfridges.com/GB/en/cat/bec-bridge/)
 
 An Australian label already in her wardrobe, in the kind of pattern she actually wears.
 
@@ -43,7 +43,7 @@ Evidence:
 
 ## 4. The JH Bobine glass lamp in soft green, mouth-blown and handmade in Portland, Oregon
 
-Serves: Things that catch the light. Size: big. Score 1.24. [Link](https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green)
+Serves: Things that catch the light. Size: big. Score 1.11. [Link](https://www.jhinteriordesign.com/lighting/bobine-glass-soft-green)
 
 A lamp is green glass doing what she loves it for: light passing through colour, at home.
 
@@ -56,7 +56,7 @@ Evidence:
 
 ## 5. A 1970s disco night at home for the two of them: a mirror ball and the Midnight Express soundtrack, Chase cued up
 
-Serves: Simplicity with an edge, Playful, and makes others play. Size: small. Score 1.23.
+Serves: Simplicity with an edge, Playful, and makes others play. Size: small. Score 1.10.
 
 Evidence:
 - Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack
@@ -65,7 +65,7 @@ Evidence:
 
 ## 6. A St Agni piece in a block colour
 
-Serves: Quality pieces, worn with personality. Size: medium. Score 1.04.
+Serves: Quality pieces, worn with personality. Size: medium. Score 0.94.
 
 Evidence:
 - St Agni: She likes clothes from St Agni, the Australian label
@@ -74,7 +74,7 @@ Evidence:
 
 ## 7. A stash of plain Kinder Chocolate bars, the Maxi ones, tucked somewhere she will find them
 
-Serves: Playful, and makes others play. Size: small. Score 0.93. [Link](https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us)
+Serves: Playful, and makes others play. Size: small. Score 0.83. [Link](https://spoonfulapp.com/products/kinder-maxi-bars-6-x-20g/MDcyMTg2NTgwOTY5OQ==/gluten_free_us)
 
 A small, unpretentious joy chosen exactly right, with a wink in how she finds it.
 
@@ -86,7 +86,7 @@ Evidence:
 
 ## 8. Two tickets to see Ben Böhmer live at the open-air Vrachon Theater in Athens on Sunday 27 June 2027, given in London as a card, with Krish planning the trip and the food around it
 
-Serves: Travel, music and food, together, Simplicity with an edge, Designs for others, rarely the guest. Size: small. Score 0.86. [Link](https://ra.co/events/2612621)
+Serves: Travel, music and food, together, Simplicity with an edge, Designs for others, rarely the guest. Size: small. Score 0.77. [Link](https://ra.co/events/2612621)
 
 The artist they met to, on a summer night outdoors, in a new place: the next chapter of how they started, with nothing to pack or break.
 
@@ -99,7 +99,7 @@ Evidence:
 
 ## 9. A well made stainless steel homewares piece: a cutlery set or serving plates
 
-Serves: Quality pieces, worn with personality. Size: medium. Score 0.74.
+Serves: Quality pieces, worn with personality. Size: medium. Score 0.66.
 
 Evidence:
 - Stainless steel: She likes stainless steel at home: cutlery, plates and other homewares
@@ -108,7 +108,7 @@ Evidence:
 
 ## 10. A mid-century Murano sommerso vase with green layered through clear glass
 
-Serves: Things that catch the light. Size: medium. Score 0.67. [Link](https://www.originalmuranoglass.com/sommerso-collections/results,89-168/)
+Serves: Things that catch the light. Size: medium. Score 0.59. [Link](https://www.originalmuranoglass.com/sommerso-collections/results,89-168/)
 
 Evidence:
 - Coloured glass: She likes coloured glass, green most of all
@@ -117,7 +117,7 @@ Evidence:
 
 ## 11. A silk scarf in a bold Liberty print from Liberty London, Great Marlborough Street, chosen as a piece of London for her to take back to New York
 
-Serves: Print, stripe and texture. Size: medium. Score 0.65. [Link](https://www.libertylondon.com/)
+Serves: Print, stripe and texture. Size: medium. Score 0.59. [Link](https://www.libertylondon.com/)
 
 Print is how she dresses, silk is light and unbreakable, and Liberty is London in one object.
 
@@ -129,7 +129,7 @@ Evidence:
 
 ## 12. The Midnight Express soundtrack on vinyl, for Chase by Giorgio Moroder
 
-Serves: Simplicity with an edge. Size: small. Score 0.57.
+Serves: Simplicity with an edge. Size: small. Score 0.51.
 
 Evidence:
 - Chase by Giorgio Moroder: She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack

@@ -108,3 +108,5 @@
 {"id": "portrait:keeps-the-story", "type": "portrait", "label": "Keeps what carries a story"}
 {"id": "style:compartments", "type": "style", "label": "Compartments"}
 {"id": "object:costume-jewellery", "type": "object", "label": "Gaudy gold or costume jewellery", "note": "The gaudy, costume look only. Fine gold is not ruled out: she likes Catbird."}
+{"id": "object:quinn-blazer", "type": "object", "label": "Anine Bing Quinn blazer in black", "note": "Given by Krish, Christmas 2026. She has it: do not suggest it again."}
+{"id": "colour:black", "type": "colour", "label": "Black"}

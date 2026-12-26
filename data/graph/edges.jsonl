@@ -52,7 +52,7 @@
 {"src": "brand:st-agni", "rel": "has", "dst": "style:minimal", "basis": "inferred", "evidence": ["St Agni is known for minimal, pared-back design"], "confidence": 0.7, "added": "2026-12-21"}
 {"src": "person:loz", "rel": "likes", "dst": "style:block-colour", "basis": "observed", "evidence": ["orb-0402f8df-47a"], "confidence": 1.0, "added": "2026-12-21", "context": "category:fashion"}
 {"src": "style:block-colour", "rel": "relates_to", "dst": "category:fashion", "basis": "observed", "evidence": ["orb-0402f8df-47a"], "confidence": 1.0, "added": "2026-12-21"}
-{"src": "person:loz", "rel": "likes", "dst": "brand:anine-bing", "basis": "observed", "evidence": ["orb-04ae5283-ef6", "wd-anine-bing-cashmere"], "confidence": 1.0, "added": "2026-12-21"}
+{"src": "person:loz", "rel": "likes", "dst": "brand:anine-bing", "basis": "observed", "evidence": ["orb-04ae5283-ef6", "wd-anine-bing-cashmere", "ks-gift-quinn-blazer"], "confidence": 1.0, "added": "2026-12-21"}
 {"src": "brand:anine-bing", "rel": "is_a", "dst": "category:fashion", "basis": "researched", "evidence": ["https://www.aninebing.com/"], "confidence": 1.0, "added": "2026-12-21"}
 {"src": "brand:catbird", "rel": "has", "dst": "material:gold", "basis": "researched", "evidence": ["https://halfmelt.com/blogs/journal/best-affordable-jewelry-brands"], "confidence": 0.8, "added": "2026-12-21"}
 {"src": "brand:catbird", "rel": "similar_to", "dst": "brand:mejuri", "basis": "researched", "evidence": ["https://www.purewow.com/stories/brands-like-mejuri-for-chic-jewelry/"], "confidence": 0.8, "added": "2026-12-21"}
@@ -186,3 +186,7 @@
 {"src": "person:loz", "rel": "likes", "dst": "style:compartments", "basis": "observed", "evidence": ["ks-bag-compartments"], "confidence": 1.0, "added": "2026-12-26", "context": "object:handbag"}
 {"src": "person:loz", "rel": "dislikes", "dst": "object:costume-jewellery", "basis": "observed", "evidence": ["ks-no-gaudy-jewellery"], "confidence": 1.0, "added": "2026-12-26"}
 {"src": "object:costume-jewellery", "rel": "is_a", "dst": "category:jewellery", "basis": "observed", "evidence": ["ks-no-gaudy-jewellery"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "person:loz", "rel": "likes", "dst": "object:quinn-blazer", "basis": "observed", "evidence": ["ks-gift-quinn-blazer"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "object:quinn-blazer", "rel": "by", "dst": "brand:anine-bing", "basis": "observed", "evidence": ["ks-gift-quinn-blazer"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "object:quinn-blazer", "rel": "is_a", "dst": "category:fashion", "basis": "observed", "evidence": ["ks-gift-quinn-blazer"], "confidence": 1.0, "added": "2026-12-26"}
+{"src": "object:quinn-blazer", "rel": "has", "dst": "colour:black", "basis": "observed", "evidence": ["ks-gift-quinn-blazer"], "confidence": 1.0, "added": "2026-12-26"}

@@ -19,10 +19,10 @@ BRIEF.md.
 
 Objective (Krish, 2026-12-21): a graph of Loz that gets more powerful over
 time and powers ideation. Krish has not set a number. The one proposed in
-AGENTS.md, first-hand links, reads 64 on 26 December 2026
+AGENTS.md, first-hand links, reads 65 on 26 December 2026
 (`first_hand` in state/history.jsonl).
 
-Live on `main`: 52 observations, 110 nodes, 188 links, an eleven-statement
+Live on `main`: 53 observations, 112 nodes, 192 links, an eleven-statement
 portrait of who she is, a critic, 54 ideas (12 ruled out with reasons), and
 BRIEF.md, the one file any AI tool reads with no code. The
 Christmas section left BRIEF.md after 25 December 2026. The weekly feed adds Krish's orb notes every Monday;
@@ -30,9 +30,11 @@ ideas run only when he asks.
 
 ## What is next and what is waiting on Krish
 
-- Next (2026-12-26): Krish says what he gave her for Christmas and how she
-  reacted; a session records it as a link on each gift's node, then removes or
-  replaces data/occasion.json. Proof: the links are in data/graph/edges.jsonl.
+- Done (2026-12-26): the first gift reaction is in. The Anine Bing Quinn blazer
+  in black, given for Christmas 2026, was absolutely loved.
+- Next (2026-12-26): Krish tells a session the size of the blazer, for
+  data/sizes.json, and any other gift he gave her with how she reacted.
+  data/occasion.json has expired; the next gift moment replaces it.
 - Hold: the number. Krish clears it by saying yes to the proposal in AGENTS.md or
   naming another; a session then records the ruling there.
 - Hold: the questions at the end of GRAPH.md. Krish clears each by telling the

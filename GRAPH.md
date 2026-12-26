@@ -2,9 +2,9 @@
 
 # The graph of Loz
 
-As of 2026-12-26: 110 nodes, 188 links (confirmed 2, inferred 20, interpreted 48, observed 88, researched 30), 64 first-hand links from her, 52 observations.
+As of 2026-12-26: 112 nodes, 192 links (confirmed 2, inferred 20, interpreted 48, observed 92, researched 30), 65 first-hand links from her, 53 observations.
 
-Since 2026-12-21: nodes 108 to 110, links 185 to 188, first-hand 62 to 64.
+Since 2026-12-21: nodes 108 to 112, links 185 to 192, first-hand 62 to 65.
 
 ## Who she is
 
@@ -97,7 +97,7 @@ graph LR
   object_disco_ball["Disco ball"]
   object_handbag["Handbags and canvas bags"]
   object_letters["Notes, cards and letters"]
-  object_notepad["Notepads"]
+  object_quinn_blazer["Anine Bing Quinn blazer in black"]
   person_loz["Loz"]
   portrait_print_and_texture["Print, stripe and texture"]
   style_artsy_retro["Artsy retro"]
@@ -133,10 +133,12 @@ graph LR
   person_loz -->|likes| category_music
   person_loz -->|likes| category_food
   person_loz -->|likes| object_handbag
-  person_loz -->|likes| object_notepad
   person_loz -->|likes| style_artsy_retro
   person_loz -->|likes| object_letters
   object_handbag -.->|relates_to| category_fashion
+  person_loz -->|likes| object_quinn_blazer
+  object_quinn_blazer -->|by| brand_anine_bing
+  object_quinn_blazer -->|is_a| category_fashion
 ```
 
 Solid lines are first hand (her, or Krish). Dotted lines are researched or inferred.
@@ -145,25 +147,25 @@ Solid lines are first hand (her, or Krish). Dotted lines are researched or infer
 
 | Node | Kind | Affinity | Why |
 |---|---|---|---|
-| Chase by Giorgio Moroder | Song, album, book or film | 1.00 | She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack |
-| Anine Bing | Brand or maker | 0.99 | She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A) |
-| Coloured glass | Material | 0.95 | She likes coloured glass, green most of all |
-| Print, stripe and texture | Who she is | 0.94 | Print, stripe and texture links to Polka dots, and She owns an ivory satin blouse with black polka dots from Zara, size S |
-| St Agni | Brand or maker | 0.93 | She likes clothes from St Agni, the Australian label |
-| Disco ball | Kind of thing | 0.92 | She likes disco balls |
-| Music | Gift category | 0.92 | They both love music |
-| Catbird | Brand or maker | 0.87 | She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece |
-| Kinder chocolate | Food or drink | 0.85 | She likes Kinder chocolate |
-| Shimmer and sheen | Style | 0.83 | She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S |
-| Ben Böhmer | Artist | 0.83 | They met in Ibiza, watching Ben Böhmer play |
-| Travel | Gift category | 0.81 | They travel the world together: 25 countries so far, and they have lived in three countries together |
-| Food | Gift category | 0.80 | They are both serious foodies |
-| Stainless steel | Material | 0.79 | She likes stainless steel at home: cutlery, plates and other homewares |
-| Green | Colour | 0.79 | She likes coloured glass, green most of all |
+| Anine Bing | Brand or maker | 1.00 | She likes clothes from Anine Bing / She owns a 100% cashmere Anine Bing knit in red-raspberry, size M (165/88A) / Krish gave her the Anine Bing Quinn blazer in black for Christmas 2026 and she absolutely loved it |
+| Chase by Giorgio Moroder | Song, album, book or film | 0.89 | She likes the track Chase by Giorgio Moroder, from the 1978 Midnight Express soundtrack |
+| Coloured glass | Material | 0.85 | She likes coloured glass, green most of all |
+| Print, stripe and texture | Who she is | 0.84 | Print, stripe and texture links to Polka dots, and She owns an ivory satin blouse with black polka dots from Zara, size S |
+| St Agni | Brand or maker | 0.83 | She likes clothes from St Agni, the Australian label |
+| Disco ball | Kind of thing | 0.82 | She likes disco balls |
+| Music | Gift category | 0.82 | They both love music |
+| Anine Bing Quinn blazer in black | Kind of thing | 0.79 | Krish gave her the Anine Bing Quinn blazer in black for Christmas 2026 and she absolutely loved it |
+| Catbird | Brand or maker | 0.77 | She likes jewellery from Catbird, the jeweller / She has bought Catbird bracelets as gifts for Krish's niece |
+| Kinder chocolate | Food or drink | 0.76 | She likes Kinder chocolate |
+| Shimmer and sheen | Style | 0.74 | She owns a champagne crinkled-satin top by Cachet with crystal buttons, US size 10 / She owns a brown seersucker shirt with pink stripes and gold lurex thread by Blanca, size S |
+| Ben Böhmer | Artist | 0.74 | They met in Ibiza, watching Ben Böhmer play |
+| Travel | Gift category | 0.73 | They travel the world together: 25 countries so far, and they have lived in three countries together |
+| Food | Gift category | 0.72 | They are both serious foodies |
+| Stainless steel | Material | 0.71 | She likes stainless steel at home: cutlery, plates and other homewares |
 
 ## Themes she keeps returning to
 
-- **Clothes**: Anine Bing, Bec + Bridge, Blanca, Camilla and Marc, St Agni, Handbags and canvas bags, Block colours
+- **Clothes**: Anine Bing, Bec + Bridge, Blanca, Camilla and Marc, St Agni, Handbags and canvas bags, Anine Bing Quinn blazer in black, Block colours
 - **Australia**: Bec + Bridge, Blanca, Camilla and Marc, St Agni
 - **Music**: Ben Böhmer, Chase by Giorgio Moroder
 - **Shimmer and sheen**: Lurex thread, Satin
