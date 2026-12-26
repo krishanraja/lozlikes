@@ -85,6 +85,10 @@ Add the observation, then its nodes and links (see docs/weekly-run.md, step
 1), run `pytest -q` and `python -m lozlikes build`, commit. A reaction to a gift
 he gave is a `likes` or `dislikes` link on that gift's node.
 
+When Krish tells a session a fact about her, merge it into `main` once the tests
+and `python -m lozlikes check` pass, without asking (Krish, 26 Dec 2026). This
+covers facts about her only; changes to code or rules still need their yes.
+
 ## Close out
 
 Before a session that changed this repository ends, write
