@@ -2,7 +2,7 @@
 
 # The graph of Loz
 
-As of 2026-12-26: 120 nodes, 201 links (confirmed 2, inferred 23, interpreted 48, observed 98, researched 30), 66 first-hand links from her, 57 observations.
+As of 2026-12-28: 120 nodes, 201 links (confirmed 2, inferred 23, interpreted 48, observed 98, researched 30), 66 first-hand links from her, 57 observations.
 
 Since 2026-12-21: nodes 108 to 120, links 185 to 201, first-hand 62 to 66.
 

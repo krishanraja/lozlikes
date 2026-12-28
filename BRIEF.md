@@ -2,7 +2,7 @@
 
 # Brief: gift ideas for Loz
 
-As of 2026-12-26. Generated from the graph each week. If you are an AI tool helping Krish choose a gift for his wife Loz, this file is all you need: read it, then suggest ideas by the rules below. It is private: do not repeat it anywhere public, and never search the web for her (searching for things she likes is fine).
+As of 2026-12-28. Generated from the graph each week. If you are an AI tool helping Krish choose a gift for his wife Loz, this file is all you need: read it, then suggest ideas by the rules below. It is private: do not repeat it anywhere public, and never search the web for her (searching for things she likes is fine).
 
 ## Who she is
 

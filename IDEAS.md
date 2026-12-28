@@ -2,7 +2,7 @@
 
 # Gift ideas for Loz
 
-As of 2026-12-26. Every idea serves something true about who she is (GRAPH.md, Who she is), and passes the critic: no mash-ups, likes kept in their context, her rules kept. Ranked by how close it sits to her in the graph.
+As of 2026-12-28. Every idea serves something true about who she is (GRAPH.md, Who she is), and passes the critic: no mash-ups, likes kept in their context, her rules kept. Ranked by how close it sits to her in the graph.
 
 ## 1. Anine Bing's Scott silk-blend shirt in champagne, size S, from Anine Bing at 3 Grosvenor Street, Mayfair
 
